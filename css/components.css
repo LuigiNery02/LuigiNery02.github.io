@@ -45,10 +45,54 @@
 }
 
 .project-card-technologies img {
-    width: 10cqi;
-    height: 10cqi;
+    width: 11cqi;
+    height: 11cqi;
+    padding: 1.5cqi;
     object-fit: contain;
     flex-shrink: 0;
+    background-color: rgba(30, 32, 40, 0.75);
+    border-radius: 2cqi;
+}
+
+.project-card-badge {
+    position: absolute;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 10cqi;
+    height: 10cqi;
+    color: #ffffff;
+    background-color: rgba(10, 10, 14, 0.7);
+    border-radius: 50%;
+    box-shadow: 0 0.5cqi 2cqi rgba(0, 0, 0, 0.4);
+}
+
+.project-card-status[data-status="working"] {
+    color: #fbbf24;
+}
+
+
+.project-card-badge-icon {
+    width: 5.5cqi;
+    height: 5.5cqi;
+    background-color: currentColor;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+}
+
+.project-card-status {
+    top: 5cqi;
+    right: 5cqi;
+}
+
+.project-card-playable {
+    right: 5cqi;
+    bottom: 5cqi;
 }
 
 .project-card-info {
@@ -113,8 +157,10 @@
     align-items: center;
     justify-content: center;
     margin: 0;
+    padding-inline: 8cqi;
     font-size: 8cqi;
     text-align: center;
+    color: #ffffff;
     opacity: 0;
     transition: opacity 0.3s ease;
 }
@@ -124,7 +170,7 @@
 }
 
 .project-card:hover .project-card-image>img {
-    filter: brightness(0.5);
+    filter: brightness(0.3);
 }
 
 .side-panel {
@@ -257,34 +303,96 @@
 .contributions {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 28px;
 }
 
 .contribution-group {
-    padding: 16px;
-    border: 1px solid var(--secondary-color);
-    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.contribution-group-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    padding: 7px 16px 6px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--primary-color);
+    background-color: var(--area-color, var(--secondary-color));
+    border-radius: 8px 8px 0 0;
+}
+
+.contribution-group-count {
+    padding: 1px 7px;
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 999px;
 }
 
 .contribution-items {
     display: flex;
     flex-direction: column;
-    margin: 12px 0 0;
+    align-self: stretch;
+    margin: 0;
     padding: 0;
     list-style: none;
+    overflow: hidden;
+    border: 1px solid var(--secondary-color);
+    border-top: 2px solid var(--area-color, var(--secondary-color));
+    border-radius: 0 10px 10px 10px;
 }
 
 .contribution-item {
     position: relative;
-    padding: 14px;
-    margin-inline: -14px;
-    border-top: 1px solid var(--secondary-color);
-    border-radius: 8px;
+    padding: 16px 20px;
     transition: background-color 0.2s ease;
 }
 
-.contribution-item:last-child {
-    margin-bottom: -14px;
+.contribution-item + .contribution-item {
+    border-top: 1px solid var(--secondary-color);
+}
+
+.contribution-item[hidden] {
+    display: none;
+}
+
+.contribution-group-collapsible .contribution-items {
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+.contribution-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    align-self: stretch;
+    padding: 12px 20px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: var(--area-color, var(--secondary-color));
+    border: none;
+    border-radius: 0 0 10px 10px;
+    cursor: pointer;
+    transition: filter 0.2s ease;
+}
+
+.contribution-toggle i {
+    font-size: 11px;
+}
+
+.contribution-toggle:hover,
+.contribution-toggle:focus-visible {
+    filter: brightness(1.15);
 }
 
 .contribution-item-expandable:hover {
@@ -323,6 +431,7 @@
     list-style: none;
 }
 
+.rich-link-button,
 .contribution-link {
     display: inline-flex;
     align-items: center;
@@ -336,11 +445,14 @@
     transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
+.rich-link-button i,
 .contribution-link i {
     font-size: 11px;
     opacity: 0.7;
 }
 
+.rich-link-button:hover,
+.rich-link-button:focus-visible,
 .contribution-link:hover,
 .contribution-link:focus-visible {
     background-color: rgba(255, 255, 255, 0.08);
@@ -375,7 +487,6 @@
     content: "";
     position: absolute;
     inset: 0;
-    border-radius: 8px;
 }
 
 .contribution-hint {
@@ -971,6 +1082,83 @@
     aspect-ratio: 16 / 9;
 }
 
+.contribution-media-item img,
+.contribution-media-item video {
+    width: auto;
+    max-width: 100%;
+    max-height: min(65svh, 640px);
+    margin-inline: auto;
+}
+
+.contribution-media-frame {
+    position: relative;
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+}
+
+.contribution-media-expandable {
+    cursor: zoom-in;
+}
+
+.contribution-media-expand {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    font-size: 14px;
+    color: var(--primary-color);
+    background-color: rgba(0, 0, 0, 0.6);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.contribution-media-frame:hover .contribution-media-expand,
+.contribution-media-expand:focus-visible {
+    opacity: 1;
+}
+
+.contribution-media-expand:hover {
+    background-color: rgba(0, 0, 0, 0.85);
+}
+
+.contribution-lightbox-stage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contribution-lightbox .gallery-caption {
+    margin-top: 12px;
+}
+
+.contribution-media-audio,
+.gallery-audio {
+    margin: 0;
+    padding: 12px 16px;
+    border: 1px solid var(--secondary-color);
+    border-radius: 8px;
+}
+
+.contribution-media-audio audio,
+.gallery-audio audio {
+    display: block;
+    width: 100%;
+    height: 40px;
+}
+
+.contribution-media-audio figcaption,
+.gallery-audio figcaption {
+    margin-top: 8px;
+}
+
 .gallery-video video,
 .gallery-video iframe {
     display: block;
@@ -1005,10 +1193,21 @@
 }
 
 .gallery-image {
+    position: relative;
     display: block;
     width: 100%;
     height: 100%;
+    object-fit: contain;
+}
+
+.gallery-backdrop {
+    position: absolute;
+    inset: -10%;
+    width: 120%;
+    height: 120%;
     object-fit: cover;
+    filter: blur(24px) brightness(0.45);
+    pointer-events: none;
 }
 
 .gallery-nav {

@@ -2,6 +2,53 @@ import { createAreaTag } from "./area-tag.js";
 import { createContributionModal, getContributionTabs } from "./contribution-modal.js";
 import { formatInline, isSafeUrl, isExternalUrl } from "../systems/rich-text.js";
 
+const VISIBLE_CONTRIBUTIONS = 5;
+
+let listCount = 0;
+
+function createExpandToggle(items, list) {
+    const hiddenItems = items.slice(VISIBLE_CONTRIBUTIONS);
+    let expanded = false;
+
+    listCount++;
+    list.id = `contribution-items-${listCount}`;
+
+    const button = document.createElement("button");
+    button.type = "button";
+    button.classList.add("contribution-toggle", "code-texts");
+    button.setAttribute("aria-controls", list.id);
+
+    const label = document.createElement("span");
+    const icon = document.createElement("i");
+    icon.setAttribute("aria-hidden", "true");
+    button.append(label, icon);
+
+    function update() {
+        hiddenItems.forEach(item => {
+            item.hidden = !expanded;
+        });
+
+        button.setAttribute("aria-expanded", String(expanded));
+        label.textContent = expanded
+            ? "// Show less"
+            : `// Show all (${items.length})`;
+        icon.className = `fa-solid ${expanded ? "fa-chevron-up" : "fa-chevron-down"}`;
+    }
+
+    button.addEventListener("click", () => {
+        expanded = !expanded;
+        update();
+
+        if (!expanded) {
+            list.closest(".contribution-group").scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+    });
+
+    update();
+
+    return button;
+}
+
 function groupByPrimaryArea(contributions, areas) {
     const groups = new Map();
 
@@ -80,7 +127,7 @@ function createContributionItem(contribution, areas, skillDefinitions, modal) {
     const item = document.createElement("li");
     item.classList.add("contribution-item");
 
-    const title = document.createElement("h3");
+    const title = document.createElement("h4");
     title.classList.add("contribution-title", "secondary-texts");
     title.textContent = contribution.title;
     item.appendChild(title);
@@ -147,20 +194,39 @@ export function createContributionList(contributions, areas, skillDefinitions = 
     const modal = createContributionModal(areas);
 
     groupByPrimaryArea(contributions, areas).forEach(([areaId, entries]) => {
-        const group = document.createElement("div");
+        const group = document.createElement("section");
         group.classList.add("contribution-group");
 
         const area = areas.find(item => item.id === areaId);
 
         if (area) {
-            group.appendChild(createAreaTag(area, "primary"));
+            group.style.setProperty("--area-color", area.color);
         }
+
+        const tab = document.createElement("h3");
+        tab.classList.add("contribution-group-tab");
+        tab.textContent = area?.name ?? areaId;
+
+        const count = document.createElement("span");
+        count.classList.add("contribution-group-count", "code-texts");
+        count.textContent = String(entries.length).padStart(2, "0");
+        tab.appendChild(count);
+
+        group.appendChild(tab);
 
         const list = document.createElement("ul");
         list.classList.add("contribution-items");
-        entries.forEach(entry => list.appendChild(createContributionItem(entry, areas, skillDefinitions, modal)));
+
+        const items = entries.map(entry => createContributionItem(entry, areas, skillDefinitions, modal));
+        items.forEach(item => list.appendChild(item));
 
         group.appendChild(list);
+
+        if (items.length > VISIBLE_CONTRIBUTIONS) {
+            group.classList.add("contribution-group-collapsible");
+            group.appendChild(createExpandToggle(items, list));
+        }
+
         container.appendChild(group);
     });
 

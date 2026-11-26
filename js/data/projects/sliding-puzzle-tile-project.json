@@ -1,0 +1,138 @@
+{
+  "id": "sliding-puzzle-tile-project",
+  "title": "Sliding Puzzle Tile Project (Temp Name)",
+  "cover": "assets/projects/work-in-progress-cover.png",
+  "classification": {
+    "type": "personal",
+    "subtype": ""
+  },
+  "organization": {
+    "name": "LuigiGames"
+  },
+  "general": {
+    "year": 2026,
+    "status": "working",
+    "technologies": [
+      "unity",
+      "csharp"
+    ],
+    "platforms": [
+      "pc"
+    ],
+    "genres": [
+      "strategy"
+    ],
+    "teamSize": 1
+  },
+  "order": 13,
+  "details": {
+    "about": [],
+    "contributions": [
+      {
+        "title": "Puzzle Logic",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Player Input.",
+        "tabs": [
+          {
+            "title": "Puzzle Logic",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Puzzle Logic.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/sliding-puzzle-tile-project/puzzle-logic/PuzzleLogic.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Sliding Tile Logic",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Sliding Tile Logic.",
+        "tabs": [
+          {
+            "title": "Sliding Tile Logic",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Puzzle Logic.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Click/Tap",
+                  "Drag",
+                  "AdjacentTiles"
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/sliding-puzzle-tile-project/sliding-tile-logic/SlidingTileLogic.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Grid Selection",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Grid Selection.",
+        "tabs": [
+          {
+            "title": "Grid Selection",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Grid Selection.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/sliding-puzzle-tile-project/grid-selection/GridSelection.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Player Input",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Player Input.",
+        "tabs": []
+      }
+    ],
+    "learnings": []
+  },
+  "gallery": []
+}

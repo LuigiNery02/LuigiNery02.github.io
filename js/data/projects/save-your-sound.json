@@ -1,7 +1,7 @@
 {
   "id": "save-your-sound",
   "title": "Save Your Sound",
-  "cover": "assets/projects/saigo-no-shunkan/cover.png",
+  "cover": "assets/projects/save-your-sound/cover.png",
   "classification": {
     "type": "academic",
     "subtype": ""
@@ -12,16 +12,813 @@
   "general": {
     "year": 2022,
     "status": "completed",
-    "technologies": ["unity"],
-    "platforms": ["pc"],
-    "genres": ["action-adventure"],
+    "technologies": [
+      "unity"
+    ],
+    "platforms": [
+      "pc"
+    ],
+    "genres": [
+      "action-adventure"
+    ],
     "teamSize": 8
   },
+  "playLinks": [
+    { "store": "itch-io", "href": "https://luiginery.itch.io/save-your-sound" }
+  ],
   "order": 7,
   "details": {
     "about": [],
-    "contributions": [],
+    "contributions": [
+      {
+        "title": "Character Controller",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the character controller.",
+        "tabs": [
+          {
+            "title": "Character Controller",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Character Controller.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Movement",
+                  "Jump",
+                  "Shoot"
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/character-controller/CharacterController.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Third-Person Camera",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Third-Person Camera.",
+        "tabs": [
+          {
+            "title": "Third-Person Camera",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Third-Person Camera.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/camera/Camera.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Level System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Level System.",
+        "tabs": [
+          {
+            "title": "Level System",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Level System.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/level-system/LevelSystem.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Enemies",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Enemies.",
+        "tabs": [
+          {
+            "title": "Enemies",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Enemies.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Sound Eater 1",
+                  "Sound Eater 2",
+                  "Sound Eater 3",
+                  "Sound Eater Boss 1",
+                  "Sound Eater Boss 2"
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/enemies/Enemies.mp4",
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Sound Eater 1",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Sound Eater 1.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/enemies/SoundEater1.mp4",
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Sound Eater 2",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Sound Eater 2.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/enemies/SoundEater2.mp4",
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Sound Eater 3",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Sound Eater 3.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/enemies/SoundEater3.mp4",
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Sound Eater Boss 1",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Sound Eater Boss 1.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/enemies/SoundEaterBoss1.mp4",
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Sound Eater Boss 2",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Sound Eater Boss 2.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/enemies/SoundEaterBoss2.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Score System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Score System.",
+        "tabs": [
+          {
+            "title": "Score System",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Score System.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/save-your-sound/score-system/ScoreSystem2.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/save-your-sound/score-system/ScoreSystem1.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Audio System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Audio System.",
+        "tabs": [
+          {
+            "title": "Audio System",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Audio System.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/audio-system/AudioSystem.mp4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Game Settings",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Game Settings.",
+        "tabs": [
+          {
+            "title": "Game Settings",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Game Settings.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/game-settings/GameSettings.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Object Pooling",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Object Pooling."
+      },
+      {
+        "title": "3D Art",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Developed the 3D Art.",
+        "tabs": [
+          {
+            "title": "Main Character",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Main Character.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "link",
+                "label": "View on Sketchfab",
+                "href": "https://sketchfab.com/3d-models/beeth-4566606178f145a8ae70ba14df9b7473"
+              }
+            ],
+            "media": [
+              {
+                "type": "sketchfab",
+                "src": "https://sketchfab.com/3d-models/beeth-4566606178f145a8ae70ba14df9b7473"
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/game-art/beeth/Beeth1.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/save-your-sound/game-art/beeth/Beeth2.png"
+              }
+            ]
+          },
+          {
+            "title": "Sound Eater 1",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Sound Eater 1.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/game-art/sound-eater-1/SoundEater1.mp4",
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Sound Eater 2",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Sound Eater 2.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/game-art/sound-eater-2/SoundEater2.mp4",
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Sound Eater 3",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Sound Eater 3.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/game-art/sound-eater-3/SoundEater3.mp4",
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Sound Eater Boss 1",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Sound Eater Boss 1.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/game-art/sound-eater-boss-1/SoundEaterBoss1.mp4",
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Sound Eater Boss 2",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Sound Eater Boss 2.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/game-art/sound-eater-boss-2/SoundEaterBoss2.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cover Art",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Developed all the Cover Art.",
+        "tabs": [
+          {
+            "title": "Cover Art",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Cover Art.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/save-your-sound/cover.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Particles",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Developed Particles.",
+        "tabs": [
+          {
+            "title": "Particles",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Particles.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/game-art/particles/Particles.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Game Music",
+        "primaryArea": "audio",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Developed Game Music.",
+        "tabs": [
+          {
+            "title": "Game Music",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Game Music.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/game-music/MenuMusic.mp3",
+                "caption": "Menu Music"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/game-music/GameMusic.mp3",
+                "caption": "Game Music"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Sound Effects",
+        "primaryArea": "audio",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Developed Sound Effects.",
+        "tabs": [
+          {
+            "title": "Chords",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Sound Effects.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/chords/ChordAm.wav",
+                "caption": "ChordAm"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/chords/ChordB.wav",
+                "caption": "ChordB"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/chords/ChordC.wav",
+                "caption": "ChordC"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/chords/ChordEm.wav",
+                "caption": "ChordEm"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/chords/ChordF.wav",
+                "caption": "ChordF"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/chords/ChordFm.wav",
+                "caption": "ChordFm"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/chords/ChordG.wav",
+                "caption": "ChordG"
+              }
+            ]
+          },
+          {
+            "title": "Notes",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Sound Effects.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/notes/NoteA3.wav",
+                "caption": "NoteA3"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/notes/NoteA5.wav",
+                "caption": "NoteA5"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/notes/NoteC3.wav",
+                "caption": "NoteC3"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/notes/NoteC4.wav",
+                "caption": "NoteC4"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/notes/NoteC5.wav",
+                "caption": "NoteC5"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/notes/NoteC6.wav",
+                "caption": "NoteC6"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/notes/NoteD3.wav",
+                "caption": "NoteD3"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/notes/NoteD5.wav",
+                "caption": "NoteD5"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/notes/NoteE3.wav",
+                "caption": "NoteE3"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/notes/NoteE5.wav",
+                "caption": "NoteE5"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/notes/NoteG3.wav",
+                "caption": "NoteG3"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/notes/NoteG5.wav",
+                "caption": "NoteG5"
+              }
+            ]
+          },
+          {
+            "title": "UI",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Sound Effects.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/ui/UI_C.wav",
+                "caption": "UI Note C SFX"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/ui/UI_D.wav",
+                "caption": "UI Note D SFX"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/ui/UI_E.wav",
+                "caption": "UI Note E SFX"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/ui/UI_G.wav",
+                "caption": "UI Note G SFX"
+              }
+            ]
+          },
+          {
+            "title": "Battle Sound Effects",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Sound Effects.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/gameplay/Boss1Attack.wav",
+                "caption": "Boss 1 Attack"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/gameplay/Boss1Explosion2.wav",
+                "caption": "Boss 1 Explosion"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/gameplay/Boss2Attack.wav",
+                "caption": "Boss 2 Attack"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/gameplay/Boss2Upgrade.wav",
+                "caption": "Boss 2 Upgrade"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/gameplay/Death.wav",
+                "caption": "Death"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/gameplay/WrongNote.wav",
+                "caption": "Hit"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/save-your-sound/sfx/gameplay/WrongNote2.wav",
+                "caption": "Hit Version 2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Audio Style",
+        "primaryArea": "game-design",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Developed Audio Style.",
+        "tabs": [
+          {
+            "title": "Audio Style",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Audio Style.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "learnings": []
   },
-  "gallery": []
+  "gallery": [
+    {
+      "type": "youtube",
+      "src": "https://youtu.be/lYqQZiyygS8",
+      "caption": "[Placeholder] Gameplay"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/save-your-sound/screenshots/Screenshot1.png",
+      "caption": "[Placeholder] Screenshot 1"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/save-your-sound/screenshots/Screenshot2.png",
+      "caption": "[Placeholder] Screenshot 2"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/save-your-sound/screenshots/Screenshot3.png",
+      "caption": "[Placeholder] Screenshot 3"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/save-your-sound/screenshots/Screenshot4.png",
+      "caption": "[Placeholder] Screenshot 4"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/save-your-sound/screenshots/Screenshot5.png",
+      "caption": "[Placeholder] Screenshot 5"
+    }
+  ]
 }

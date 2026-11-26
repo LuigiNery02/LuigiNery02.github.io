@@ -1,7 +1,7 @@
 {
   "id": "gatinhos-travessos-edopro-mod",
   "title": "Gatinhos Travessos (MOD EdroPRO)",
-  "cover": "assets/projects/nova-heights/cover.png",
+  "cover": "assets/side-projects/gatinhos-travessos-mod-edopro/cover.png",
   "classification": {
     "type": "personal",
     "subtype": ""
@@ -23,15 +23,370 @@
     ],
     "contributions": [
       {
-        "title": "[Placeholder] Modeling and UV Mapping",
-        "primaryArea": "3d-modeling",
+        "title": "Cards Programming",
+        "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props."
+        "summary": "cards"
+      },
+      {
+        "title": "Effect Monsters Cards Design",
+        "primaryArea": "game-design",
+        "relatedAreas": [],
+        "summary": "cards",
+        "tabs":[
+          {
+            "title": "Gatinhos-Travessos Loki",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosLoki.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos Hela",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosHela.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos Poseidon",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosPoseidon.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos Maya",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosMaya.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos Dionísio",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosDionisio.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos Erébo",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosErebo.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos Thor",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosThor.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos Hórus",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosHorus.png"
+              }
+            ]
+          }
+        ]
+      },
+       {
+        "title": "Pendulum Cards Design",
+        "primaryArea": "game-design",
+        "relatedAreas": [],
+        "summary": "cards",
+        "tabs":[
+          {
+            "title": "Helena, dos Gatos Lendários",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/pendulums/HelenaGatosLendarios.png"
+              }
+            ]
+          },
+          {
+            "title": "Selene, dos Gatos Lendários",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/pendulums/SeleneGatosLendarios.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Spell Cards Design",
+        "primaryArea": "game-design",
+        "relatedAreas": [],
+        "summary": "cards",
+        "tabs":[
+          {
+            "title": "Gatinhos-Travessos, Renascimento",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosRenascimento.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos, Evolucao",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosEvolucao.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos, Miau Miau",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosMiauMiau.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos, da Noite",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosDaNoite.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Trap Cards Design",
+        "primaryArea": "game-design",
+        "relatedAreas": [],
+        "summary": "cards",
+        "tabs":[
+          {
+            "title": "Gatinhos-Travessos, Traquinagem",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosTraquinagem.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos, Super Fofos",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosSuperFofos.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos, ao Ataque",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosAoAtaque.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos, Poder Felino",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosPoderFelino.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Synchro Cards Design",
+        "primaryArea": "game-design",
+        "relatedAreas": [],
+        "summary": "cards",
+        "tabs":[
+          {
+            "title": "Gatinhos-Travessos Afrodite",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/synchro/GatinhosTravessosAfrodite.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos Zeus",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/synchro/GatinhosTravessosZeus.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Xyz Cards Design",
+        "primaryArea": "game-design",
+        "relatedAreas": [],
+        "summary": "cards",
+        "tabs":[
+          {
+            "title": "Gatinhos-Travessos Tártaro",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/xyz/GatinhosTravessosTartaro.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos Hades",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/xyz/GatinhosTravessosHades.png"
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos Rá",
+            "content":[
+              "Effect"
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/xyz/GatinhosTravessosRa.png"
+              }
+            ]
+          }
+        ]
       }
     ],
     "learnings": [
       "[Placeholder] Keeping a consistent style across many small assets."
     ]
   },
-  "gallery": []
+  "gallery": [
+    {
+      "type": "youtube",
+      "src": "https://youtu.be/cddqkMQZUEU",
+      "caption": "[Placeholder] Gameplay"
+    },
+    {
+      "type": "image",
+      "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot1.png",
+      "caption": "[Placeholder] Screenshot 1"
+    },
+    {
+      "type": "image",
+      "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot2.png",
+      "caption": "[Placeholder] Screenshot 2"
+    },
+    {
+      "type": "image",
+      "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot3.png",
+      "caption": "[Placeholder] Screenshot 3"
+    },
+    {
+      "type": "image",
+      "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot4.png",
+      "caption": "[Placeholder] Screenshot 3"
+    },
+    {
+      "type": "image",
+      "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot5.png",
+      "caption": "[Placeholder] Screenshot 3"
+    }
+  ]
 }

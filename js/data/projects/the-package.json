@@ -1,7 +1,7 @@
 {
   "id": "the-package",
   "title": "The Package",
-  "cover": "assets/projects/saigo-no-shunkan/cover.png",
+  "cover": "assets/projects/the-package/cover.png",
   "classification": {
     "type": "academic",
     "subtype": ""
@@ -17,11 +17,74 @@
     "genres": ["action-adventure"],
     "teamSize": 8
   },
+  "playLinks": [
+    {
+      "store": "itch-io",
+      "href": "https://luiginery.itch.io/the-package"
+    }
+  ],
   "order": 10,
   "details": {
     "about": [],
-    "contributions": [],
+    "contributions": [
+      {
+        "title": "Save System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "[Placeholder] Developed a save system."
+      },
+      {
+        "title": "Checkpoint System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Checkpoint System."
+      },
+      {
+        "title": "Video Editing",
+        "primaryArea": "video-editing",
+        "relatedAreas": [],
+        "skills": [],
+        "summary": "I created the game trailer."
+      }
+    ],
     "learnings": []
   },
-  "gallery": []
+  "gallery": [
+    {
+      "type": "youtube",
+      "src": "https://www.youtube.com/watch?v=IezBvzx7nkg",
+      "caption": "[Placeholder] Gameplay trailer"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/the-package/screenshots/Screenshot1.png",
+      "caption": "[Placeholder] Screenshot 1"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/the-package/screenshots/Screenshot2.png",
+      "caption": "[Placeholder] Screenshot 2"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/the-package/screenshots/Screenshot3.png",
+      "caption": "[Placeholder] Screenshot 3"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/the-package/screenshots/Screenshot4.png",
+      "caption": "[Placeholder] Screenshot 4"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/the-package/screenshots/Screenshot5.png",
+      "caption": "[Placeholder] Screenshot 5"
+    }
+  ]
 }

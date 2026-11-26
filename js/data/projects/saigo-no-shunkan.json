@@ -17,11 +17,536 @@
     "genres": ["action-adventure"],
     "teamSize": 8
   },
+  "playLinks": [
+    { "store": "itch-io", "href": "https://luiginery.itch.io/saigo-no-shunkan" }
+  ],
   "order": 5,
   "details": {
     "about": [],
-    "contributions": [],
+    "contributions": [
+      {
+        "title": "Character Controller",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Character Controller.",
+        "tabs": [
+          {
+            "title": "Behaviours",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the behaviours.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Idle",
+                  "Walk",
+                  "Running",
+                  "Jumping",
+                  "Crouch",
+                  "Cutscene Movement",
+                  "Dying"
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/character-controller/Idle.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/character-controller/Walking.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/character-controller/Running.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/character-controller/Jumping.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/character-controller/Crouch.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/character-controller/CutsceneMovement.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/character-controller/Dying.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Third-Person Camera",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Third-Person Camera.",
+        "tabs": [
+          {
+            "title": "Third-Person Camera",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Third-Person Camera.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/camera/Camera.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Main Character",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Main Character.",
+        "tabs": [
+          {
+            "title": "Modelling",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Character Modelling.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt13.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt14.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt15.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt16.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt17.png"
+              }
+            ]
+          },
+          {
+            "title": "Texturing",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Character Texturing.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt21.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt24.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt22.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt23.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt25.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Kimiko",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Kimiko.",
+        "tabs": [
+          {
+            "title": "Modelling",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Character Modelling.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt4.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt5.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt2.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt3.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt6.png"
+              }
+            ]
+          },
+          {
+            "title": "InGame",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Character InGame.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt26.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Helicopter",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Helicopter.",
+        "tabs": [
+          {
+            "title": "Helicopter",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Helicopter.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt27.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ],
+         "links": [
+          { "label": "3D Model", "href": "https://sketchfab.com/3d-models/helicopter-da03525d5939445bae6e3dd2877826f7" }
+        ]
+      },
+      {
+        "title": "Scenary Objects",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Scenary Objects.",
+        "tabs": [
+          {
+            "title": "Modelling",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Modelling.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Houses",
+                  "Debris",
+                  "Enviromental Objects"
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt1.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt7.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt8.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt9.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt10.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt11.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt12.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt18.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt19.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt20.png"
+              }
+            ]
+          },
+          {
+            "title": "InGame",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the InGame.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt28.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt29.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt30.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt31.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/saigo-no-shunkan/game-art/GameArt32.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Hiding Mechanic",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Hiding Mechanic.",
+        "tabs": [
+          {
+            "title": "Hiding Mechanic",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Hiding Mechanic.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/hiding/Hiding.mp4",
+                "autoplay": true
+              }
+             
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Water Ducts",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Water Ducts.",
+        "tabs": [
+          {
+            "title": "Water Ducts",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Water Ducts.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/water-ducts/WaterDucts.mp4",
+                "autoplay": true
+              }
+             
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3D Texts",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "3D Texts.",
+        "tabs": [
+          {
+            "title": "Water Ducts",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the 3D Texts.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/3d-texts/3DTexts.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Checkpoint System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Checkpoint System.",
+        "tabs": [
+          {
+            "title": "Checkpoint System",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Checkpoint System.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/checkpoint/Checkpoint.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Video Editing",
+        "primaryArea": "video-editing",
+        "relatedAreas": [],
+        "skills": [],
+        "summary": "I created the game trailer, including video editing and remixing one of the game's tracks in a trailer-style version."
+      }
+    ],
     "learnings": []
   },
-  "gallery": []
+  "gallery": [
+    {
+      "type": "youtube",
+      "src": "https://www.youtube.com/watch?v=MZLffwaTIi4",
+      "caption": "[Placeholder] Gameplay trailer"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/saigo-no-shunkan/screenshots/Screenshot1.png",
+      "caption": "[Placeholder] Screenshot 1"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/saigo-no-shunkan/screenshots/Screenshot2.png",
+      "caption": "[Placeholder] Screenshot 2"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/saigo-no-shunkan/screenshots/Screenshot3.png",
+      "caption": "[Placeholder] Screenshot 3"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/saigo-no-shunkan/screenshots/Screenshot4.png",
+      "caption": "[Placeholder] Screenshot 4"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/saigo-no-shunkan/screenshots/Screenshot5.png",
+      "caption": "[Placeholder] Screenshot 5"
+    }
+  ]
 }

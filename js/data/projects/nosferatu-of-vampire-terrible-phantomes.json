@@ -1,7 +1,7 @@
 {
   "id": "nosferatu-of-vampire-terrible-phantomes",
   "title": "Nosferatu of Vampire Terrible Phantomes",
-  "cover": "assets/projects/saigo-no-shunkan/cover.png",
+  "cover": "assets/projects/nosferatu/cover.png",
   "classification": {
     "type": "academic",
     "subtype": ""
@@ -12,16 +12,337 @@
   "general": {
     "year": 2022,
     "status": "completed",
-    "technologies": ["unity"],
-    "platforms": ["pc"],
-    "genres": ["action-adventure"],
+    "technologies": [
+      "unity"
+    ],
+    "platforms": [
+      "pc"
+    ],
+    "genres": [
+      "action-adventure"
+    ],
     "teamSize": 8
   },
+  "playLinks": [
+    {
+      "store": "itch-io",
+      "href": "https://luiginery.itch.io/nosferatu-of-vampire-terrible-phantomes"
+    }
+  ],
   "order": 6,
   "details": {
     "about": [],
-    "contributions": [],
+    "contributions": [
+      {
+        "title": "Character Controller",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Character Controller.",
+        "tabs": [
+          {
+            "title": "Behaviours",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the behaviours.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Idle",
+                  "Walk",
+                  "Running"
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/nosferatu/character-controller/Idle.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/nosferatu/character-controller/Walking.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/nosferatu/character-controller/Running.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Chair Puzzle",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Chair Puzzle.",
+        "tabs": [
+          {
+            "title": "Chair Puzzle",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Chair Puzzle.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/nosferatu/chair-puzzle/ChairPuzzle.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Checkpoint",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Checkpoint.",
+        "tabs": [
+          {
+            "title": "Checkpoint",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Checkpoint.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/nosferatu/checkpoint/Checkpoint.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Save System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "[Placeholder] Developed a save system."
+      },
+      {
+        "title": "Henry (Main Character)",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "[Placeholder] Developed the main character",
+        "tabs": [
+          {
+            "title": "Modelling",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Modelling."
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/henry/Henry1.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/henry/Henry2.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/henry/Henry3.png"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "3D Model",
+            "href": "https://sketchfab.com/3d-models/henry-8282a4efccf64edf898d17fbfc67dd26"
+          }
+        ]
+      },
+      {
+        "title": "Nosferatu",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "[Placeholder] Developed the Nosferatu",
+        "tabs": [
+          {
+            "title": "Modelling",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Modelling."
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/nosferatu/Nosferatu4.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/nosferatu/Nosferatu2.png"
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/nosferatu/game-art/nosferatu/Nosferatu3.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/nosferatu/Nosferatu1.png"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "3D Model",
+            "href": "https://sketchfab.com/3d-models/nosferatu-438cc3544c4d4cf7b92d90186cbe2c97"
+          }
+        ]
+      },
+      {
+        "title": "Rat",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "[Placeholder] Developed the Rat",
+        "tabs": [
+          {
+            "title": "Modelling",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Modelling."
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/rat/Rat1.png"
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/nosferatu/game-art/rat/Rat2.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Furniture and Props",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "[Placeholder] Developed Furniture and Props",
+        "tabs": [
+          {
+            "title": "Modelling",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Modelling."
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects1.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects2.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects3.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects4.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects5.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects6.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects7.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects8.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Video Editing",
+        "primaryArea": "video-editing",
+        "relatedAreas": [],
+        "skills": [],
+        "summary": "I created the game trailer."
+      }
+    ],
     "learnings": []
   },
-  "gallery": []
+  "gallery": [
+    {
+      "type": "youtube",
+      "src": "https://www.youtube.com/watch?v=TstXEQ7cR3I",
+      "caption": "[Placeholder] Gameplay trailer"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/nosferatu/screenshots/Screenshot1.png",
+      "caption": "[Placeholder] Screenshot 1"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/nosferatu/screenshots/Screenshot2.png",
+      "caption": "[Placeholder] Screenshot 2"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/nosferatu/screenshots/Screenshot3.png",
+      "caption": "[Placeholder] Screenshot 3"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/nosferatu/screenshots/Screenshot4.png",
+      "caption": "[Placeholder] Screenshot 4"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/nosferatu/screenshots/Screenshot5.png",
+      "caption": "[Placeholder] Screenshot 5"
+    }
+  ]
 }

@@ -1,0 +1,40 @@
+{
+  "id": "lost-planet-project",
+  "title": "Lost Planet (Temp Name)",
+  "cover": "assets/projects/lost-planet-project/cover.png",
+  "classification": {
+    "type": "personal",
+    "subtype": ""
+  },
+  "organization": {
+    "name": "LuigiGames"
+  },
+  "general": {
+    "year": 2026,
+    "status": "working",
+    "technologies": [
+      "unity",
+      "csharp"
+    ],
+    "platforms": [
+      "pc"
+    ],
+    "genres": [
+      "strategy"
+    ],
+    "teamSize": 4
+  },
+  "order": 14,
+  "details": {
+    "about": [
+    ],
+    "contributions": [
+      {
+      }
+    ],
+    "learnings": [
+    ]
+  },
+  "gallery": [
+  ]
+}

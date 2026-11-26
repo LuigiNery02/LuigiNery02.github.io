@@ -4,7 +4,7 @@
         "name": "Unity",
         "category": "engine",
         "area": "programming",
-        "icon": "assets/icons/unity.svg",
+        "icon": "assets/icons/unity-white-flat.svg",
         "order": 1,
         "xp": {
             "enabled": true,

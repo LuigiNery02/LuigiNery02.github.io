@@ -5,7 +5,7 @@ import {
     loadPlatforms,
     loadSkillDefinitions
 } from "../systems/data-loader.js";
-import { getProjectAreas, getProjectSkills } from "../systems/project-data.js";
+import { getProjectAreas, getProjectSkills, isProjectPlayable } from "../systems/project-data.js";
 import { createProjectCard } from "../components/project-card.js";
 import { createProjectFilter } from "../components/project-filter.js";
 import "../components/navigation.js";
@@ -24,7 +24,7 @@ function buildOptions(projects, getValues, source) {
     if (!source) {
         return [...counts.keys()].sort().map(id => ({
             id,
-            name: id.charAt(0).toUpperCase() + id.slice(1),
+            name: (id.charAt(0).toUpperCase() + id.slice(1)).replace(/-/g, " "),
             count: counts.get(id)
         }));
     }
@@ -90,6 +90,18 @@ async function initializeProjectsPage() {
             label: "Type",
             source: null,
             getValues: project => [project.classification.type]
+        },
+        {
+            key: "status",
+            label: "Status",
+            source: null,
+            getValues: project => [project.general.status].filter(Boolean)
+        },
+        {
+            key: "availability",
+            label: "Availability",
+            source: [{ id: "playable", name: "Playable" }],
+            getValues: project => isProjectPlayable(project) ? ["playable"] : []
         },
         {
             key: "platform",

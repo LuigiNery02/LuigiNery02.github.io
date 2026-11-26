@@ -1,7 +1,7 @@
 {
   "id": "clickling-star",
   "title": "Clickling Star",
-  "cover": "assets/projects/saigo-no-shunkan/cover.png",
+  "cover": "assets/projects/clickling-star/cover.png",
   "classification": {
     "type": "academic",
     "subtype": ""
@@ -12,16 +12,244 @@
   "general": {
     "year": 2022,
     "status": "completed",
-    "technologies": ["unity"],
-    "platforms": ["pc"],
-    "genres": ["action-adventure"],
-    "teamSize": 8
+    "technologies": [
+      "scratch"
+    ],
+    "platforms": [
+      "pc"
+    ],
+    "genres": [
+      "action-adventure"
+    ],
+    "teamSize": 1
   },
+  "playLinks": [
+    {
+      "store": "scratch",
+      "href": "https://scratch.mit.edu/projects/1394378719/"
+    }
+  ],
   "order": 9,
   "details": {
     "about": [],
-    "contributions": [],
+    "contributions": [
+      {
+        "title": "Click System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the click system.",
+        "tabs": [
+          {
+            "title": "Click System",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Click System.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/clickling-star/click-system/ClickSystem.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Clicks Per Second System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Clicks Per Second System.",
+        "tabs": [
+          {
+            "title": "Click System",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Clicks Per Second System.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/clickling-star/clicks-per-second-system/ClicksPerSecondSystem.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Game Art",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Game Art.",
+        "tabs": [
+          {
+            "title": "Game Art",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Game Art.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/clickling-star/game-art/Star.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/clickling-star/game-art/ColdStar.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/clickling-star/game-art/Light.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/clickling-star/game-art/Background.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/clickling-star/game-art/Button.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/clickling-star/game-art/Bar.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/clickling-star/game-art/Tab.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/clickling-star/game-art/EnergyIcon.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/clickling-star/game-art/ClicksPerSecondIcon.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/clickling-star/game-art/Arrow.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Design",
+        "primaryArea": "game-design",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Design."
+      },
+      {
+        "title": "Game Music",
+        "primaryArea": "audio",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Developed Game Music.",
+        "tabs": [
+          {
+            "title": "Game Music",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Game Music.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "audio",
+                "src": "assets/projects/clickling-star/audio/music/StarTheme.mp3",
+                "caption": "Game Music"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Sound Effects",
+        "primaryArea": "audio",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Developed Sound Effects.",
+        "tabs": [
+          {
+            "title": "Sound Effects",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Sound Effects.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "audio",
+                "src": "assets/projects/clickling-star/audio/sound-effects/StarSFX.wav",
+                "caption": "Star Click Sound Effect"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/clickling-star/audio/sound-effects/ArrowSFX.wav",
+                "caption": "Switch Tab Sound Effect"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/clickling-star/audio/sound-effects/B1.wav",
+                "caption": "Button Positive Sound Effect"
+              },
+              {
+                "type": "audio",
+                "src": "assets/projects/clickling-star/audio/sound-effects/B2.wav",
+                "caption": "Button Negative Sound Effect"
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "learnings": []
   },
-  "gallery": []
+  "gallery": [
+    {
+      "type": "image",
+      "src": "assets/projects/clickling-star/screenshots/Screenshot1.png",
+      "caption": "[Placeholder] Screenshot 1"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/clickling-star/screenshots/Screenshot2.png",
+      "caption": "[Placeholder] Screenshot 2"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/clickling-star/screenshots/Screenshot3.png",
+      "caption": "[Placeholder] Screenshot 3"
+    }
+  ]
 }

@@ -7,7 +7,7 @@
     "subtype": "freelance"
   },
   "organization": {
-    "name": "New Art Studio"
+    "name": "New Art Studios"
   },
   "general": {
     "year": 2026,
@@ -600,6 +600,50 @@
                 "caption": "Round System"
               }
             ]
+          }
+        ]
+      },
+      {
+        "title": "[Placeholder] Inventory System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "[Placeholder] Developed the inventory system.",
+        "tabs": [
+          {
+            "title": "Inventory System",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the inventory system.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": []
+          }
+        ]
+      },
+      {
+        "title": "[Placeholder] Input Drag System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "[Placeholder] Developed the input drag system.",
+        "tabs": [
+          {
+            "title": "Input Drag System",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the input drag system.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": []
           }
         ]
       },

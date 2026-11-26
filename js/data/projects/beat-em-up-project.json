@@ -1,0 +1,498 @@
+{
+  "id": "beat-em-up-project",
+  "title": "Beat'em Up Game (Temp Name)",
+  "cover": "assets/projects/work-in-progress-cover.png",
+  "classification": {
+    "type": "personal",
+    "subtype": ""
+  },
+  "organization": {
+    "name": "LuigiGames"
+  },
+  "general": {
+    "year": 2026,
+    "status": "working",
+    "technologies": [
+      "unity",
+      "csharp"
+    ],
+    "platforms": [
+      "pc"
+    ],
+    "genres": [
+      "strategy"
+    ],
+    "teamSize": 1
+  },
+  "order": 12,
+  "details": {
+    "about": [],
+    "contributions": [
+      {
+        "title": "Character Controller",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Character Controller.",
+        "tabs": [
+          {
+            "title": "Character State Machine",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Character State Machine.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Free",
+                  "Attacking",
+                  "Attacking Finisher",
+                  "Dodging",
+                  "Blocking",
+                  "Stunned",
+                  "Parrying",
+                  "Hurt",
+                  "Fall",
+                  "Dead"
+                ]
+              }
+            ],
+            "media": []
+          },
+          {
+            "title": "Free State",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Free State.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Idle",
+                  "Walking",
+                  "Running",
+                  "Jumping"
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/character-controller/Idle.mp4",
+                "autoplay": true,
+                "caption": "Idle"
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/character-controller/Walking.mp4",
+                "autoplay": true,
+                "caption": "Walking"
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/character-controller/Running.mp4",
+                "autoplay": true,
+                "caption": "Running"
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/character-controller/Jumping.mp4",
+                "autoplay": true,
+                "caption": "Jumping"
+              }
+            ]
+          },
+          {
+            "title": "Attacking States",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Free State.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Attacking",
+                  "Attacking Finisher"
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/character-controller/Attacking.mp4",
+                "autoplay": true,
+                "caption": "Attacking"
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/character-controller/AttackingFinisher.mp4",
+                "autoplay": true,
+                "caption": "Attacking Finisher"
+              }
+            ]
+          },
+          {
+            "title": "Dodging State",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Free State.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/character-controller/Dodging.mp4",
+                "autoplay": true,
+                "caption": "Dodging"
+              }
+            ]
+          },
+          {
+            "title": "Blocking State",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Free State.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/character-controller/Blocking.mp4",
+                "autoplay": true,
+                "caption": "Blocking"
+              }
+            ]
+          },
+          {
+            "title": "Stunned State",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Free State.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/character-controller/Stunned.mp4",
+                "autoplay": true,
+                "caption": "Stunned"
+              }
+            ]
+          },
+          {
+            "title": "Parrying State",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Free State.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/character-controller/Parrying.mp4",
+                "autoplay": true,
+                "caption": "Parrying"
+              }
+            ]
+          },
+          {
+            "title": "Damage State",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Free State.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Hurt",
+                  "Fall",
+                  "Dead"
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/character-controller/Hurt.mp4",
+                "autoplay": true,
+                "caption": "Hurt"
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/character-controller/Fall.mp4",
+                "autoplay": true,
+                "caption": "Fall"
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/character-controller/Dead.mp4",
+                "autoplay": true,
+                "caption": "Dead"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Combat System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "[Placeholder] Developed a combat system.",
+        "tabs": [
+          {
+            "title": "Combo System",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Combo System.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Light Attack",
+                  "Heavy Attack"
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/combat-system/LightAttack1.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/combat-system/LightAttack2.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/combat-system/HeavyAttack.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/combat-system/ComboSettings.mp4"
+              }
+            ]
+          },
+          {
+            "title": "Encounters",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Encounters.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/combat-system/Encounter1.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/beat-em-up-project/combat-system/Encounter2.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Weapon System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Weapon System.",
+        "tabs": [
+          {
+            "title": "Weapon System",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Weapon System.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/weapon-system/WeaponSystem1.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/beat-em-up-project/weapon-system/WeaponSystem2.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Enemy AI",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "[Placeholder] Developed Enemy AI.",
+        "tabs": [
+          {
+            "title": "Combo System",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Enemy AI.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/enemy-ai/EnemyAI.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Skill Tree",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "[Placeholder] Developed Skill Tree.",
+        "tabs": [
+          {
+            "title": "Combo System",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Skill Tree.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+               {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/skill-tree/SkillTree.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Player Input",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Player Input.",
+        "tabs": []
+      },
+      {
+        "title": "Object Pooling",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Object Pooling."
+      },
+      {
+        "title": "FMOD",
+        "primaryArea": "audio",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "FMOD.",
+        "tabs": [
+          {
+            "title": "Battle Music",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Battle Music.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/beat-em-up-project/audio/fmod/FmodMusic.png"
+              }
+            ]
+          },
+          {
+            "title": "SFX",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the SFX.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/audio/fmod/FmodSFX.mp4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Game Music",
+        "primaryArea": "audio",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Developed the Game Music.",
+        "links": [
+          {
+            "label": "[Placeholder] Listen",
+            "href": "https://soundcloud.com/luiginery/sets/beat-em-up-project-soundtrack"
+          }
+        ]
+      }
+    ],
+    "learnings": []
+  },
+  "gallery": []
+}

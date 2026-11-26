@@ -12,13 +12,25 @@ import {
     loadExperience,
     loadAbout
 } from "../systems/data-loader.js";
-import { getYouTubeId } from "../systems/youtube.js";
+import { getEmbedId, EMBED_TYPES } from "../systems/embeds.js";
 import { isSafeUrl } from "../systems/rich-text.js";
 
 const problems = [];
 const fileChecks = [];
 
-const MEDIA_TYPES = ["image", "video"];
+const MEDIA_TYPES = ["image", "video", "audio"];
+
+function getMediaFileType(src) {
+    if (/\.(mp4|webm|mov|ogv)$/i.test(src)) {
+        return "video";
+    }
+
+    if (/\.(mp3|wav|ogg|oga|m4a|aac|flac)$/i.test(src)) {
+        return "audio";
+    }
+
+    return "image";
+}
 const MONTH_PATTERN = /^\d{4}-(0[1-9]|1[0-2])$/;
 const COLOR_PATTERN = /^#[0-9a-fA-F]{6}$/;
 
@@ -78,27 +90,27 @@ function checkMedia(file, items, description) {
     items.forEach((item, index) => {
         const label = `${description} #${index + 1}`;
 
-        if (item.type === "youtube") {
-            if (!getYouTubeId(item.src)) {
-                error(file, `${label}: "${item.src}" is not a valid YouTube link.`);
+        if (EMBED_TYPES.includes(item.type)) {
+            const service = item.type === "youtube" ? "YouTube" : "Sketchfab";
+
+            if (!getEmbedId(item)) {
+                error(file, `${label}: "${item.src}" is not a valid ${service} link.`);
             }
 
             if (item.autoplay || item.poster) {
-                warning(file, `${label}: "autoplay" and "poster" do not work on YouTube videos.`);
+                warning(file, `${label}: "autoplay" and "poster" do not work on ${service} embeds.`);
             }
 
             return;
         }
 
         if (!MEDIA_TYPES.includes(item.type)) {
-            error(file, `${label}: "type" must be "image", "video" or "youtube".`);
+            error(file, `${label}: "type" must be "image", "video", "audio", "youtube" or "sketchfab".`);
         } else if (isText(item.src)) {
-            const isVideoFile = /\.(mp4|webm|mov|ogv)$/i.test(item.src);
+            const fileType = getMediaFileType(item.src);
 
-            if (isVideoFile && item.type !== "video") {
-                error(file, `${label}: "${item.src}" is a video file, so "type" must be "video".`);
-            } else if (!isVideoFile && item.type === "video") {
-                error(file, `${label}: "${item.src}" is not a video file, so "type" must be "image".`);
+            if (fileType !== item.type) {
+                error(file, `${label}: "${item.src}" is ${fileType === "audio" ? "an" : "a"} ${fileType} file, so "type" must be "${fileType}".`);
             }
         }
 

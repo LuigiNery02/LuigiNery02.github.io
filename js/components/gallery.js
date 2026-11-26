@@ -1,6 +1,6 @@
-import { createYouTubeEmbed } from "../systems/youtube.js";
+import { createEmbed, EMBED_TYPES } from "../systems/embeds.js";
 
-const VIDEO_TYPES = ["video", "youtube"];
+const VIDEO_TYPES = ["video", ...EMBED_TYPES];
 
 function createElement(tag, className) {
     const element = document.createElement(tag);
@@ -27,8 +27,8 @@ function createIconButton(className, label, icon) {
 function createVideo(item) {
     const figure = createElement("figure", "gallery-video");
 
-    if (item.type === "youtube") {
-        const embed = createYouTubeEmbed(item);
+    if (EMBED_TYPES.includes(item.type)) {
+        const embed = createEmbed(item);
 
         if (!embed) {
             return null;
@@ -74,6 +74,24 @@ function createVideo(item) {
     return figure;
 }
 
+function createAudio(item) {
+    const figure = createElement("figure", "gallery-audio");
+
+    const audio = createElement("audio");
+    audio.src = item.src;
+    audio.controls = true;
+    audio.preload = "metadata";
+    figure.appendChild(audio);
+
+    if (item.caption) {
+        const caption = createElement("figcaption", "gallery-caption secondary-texts");
+        caption.textContent = item.caption;
+        figure.appendChild(caption);
+    }
+
+    return figure;
+}
+
 function createCarousel(images) {
     let currentIndex = 0;
     const hasMultiple = images.length > 1;
@@ -89,8 +107,12 @@ function createCarousel(images) {
     openButton.type = "button";
     openButton.setAttribute("aria-label", "Expand image");
 
+    const backdrop = createElement("img", "gallery-backdrop");
+    backdrop.alt = "";
+    backdrop.setAttribute("aria-hidden", "true");
+
     const image = createElement("img", "gallery-image");
-    openButton.appendChild(image);
+    openButton.append(backdrop, image);
 
     const previousButton = createIconButton("gallery-nav gallery-previous", "Previous image", "fa-chevron-left");
     const nextButton = createIconButton("gallery-nav gallery-next", "Next image", "fa-chevron-right");
@@ -137,6 +159,7 @@ function createCarousel(images) {
         const item = images[currentIndex];
         const alt = item.caption ?? `Project image ${currentIndex + 1}`;
 
+        backdrop.src = item.src;
         image.src = item.src;
         image.alt = alt;
         lightboxImage.src = item.src;
@@ -209,6 +232,10 @@ export function createGallery(items) {
     if (images.length > 0) {
         gallery.appendChild(createCarousel(images));
     }
+
+    items
+        .filter(item => item.type === "audio")
+        .forEach(item => gallery.appendChild(createAudio(item)));
 
     return gallery;
 }

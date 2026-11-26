@@ -34,6 +34,42 @@ export function formatInline(text) {
         .replace(/(^|[^\w/])\*(?!\s)(.+?)\*/g, "$1<em>$2</em>");
 }
 
+function getLinkLabel(href) {
+    try {
+        return new URL(href).hostname.replace(/^www\./, "");
+    } catch {
+        return href;
+    }
+}
+
+function createLinkBlock(block) {
+    const href = block.href ?? block.src;
+    const wrapper = document.createElement("p");
+    wrapper.classList.add("rich-link-block");
+
+    if (!isSafeUrl(href)) {
+        return wrapper;
+    }
+
+    const anchor = document.createElement("a");
+    anchor.classList.add("rich-link-button", "code-texts");
+    anchor.href = href;
+    anchor.textContent = block.label ?? getLinkLabel(href);
+
+    if (isExternalUrl(href)) {
+        anchor.target = "_blank";
+        anchor.rel = "noopener noreferrer";
+    }
+
+    const icon = document.createElement("i");
+    icon.className = "fa-solid fa-arrow-up-right-from-square";
+    icon.setAttribute("aria-hidden", "true");
+    anchor.appendChild(icon);
+
+    wrapper.appendChild(anchor);
+    return wrapper;
+}
+
 function createBlock(block) {
     if (typeof block === "string") {
         block = { type: "paragraph", text: block };
@@ -43,6 +79,10 @@ function createBlock(block) {
         const heading = document.createElement("h4");
         heading.innerHTML = formatInline(block.text);
         return heading;
+    }
+
+    if (block.type === "link") {
+        return createLinkBlock(block);
     }
 
     if (block.type === "list") {

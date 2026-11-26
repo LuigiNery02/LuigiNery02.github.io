@@ -12,16 +12,113 @@
   "general": {
     "year": 2021,
     "status": "completed",
-    "technologies": ["unity"],
-    "platforms": ["android"],
-    "genres": ["puzzle"],
+    "technologies": [
+      "unity"
+    ],
+    "platforms": [
+      "android"
+    ],
+    "genres": [
+      "puzzle"
+    ],
     "teamSize": 4
   },
+  "playLinks": [
+    {
+      "store": "itch-io",
+      "href": "https://luiginery.itch.io/capito-sade"
+    }
+  ],
   "order": 11,
   "details": {
     "about": [],
-    "contributions": [],
-    "learnings": []
+    "contributions": [
+      {
+        "title": "Battle System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Battle System.",
+        "tabs": [
+          {
+            "title": "Battle System",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Battle System.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/capitao-saude/battle-system/BattleSystem.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Save System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "[Placeholder] Developed a save system."
+      },
+      {
+        "title": "Game Music",
+        "primaryArea": "audio",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Developed all the Game Music.",
+        "links": [
+          {
+            "label": "[Placeholder] Listen to all songs",
+            "href": "https://soundcloud.com/luiginery/sets/capitao-saude-game-soundtrack"
+          }
+        ]
+      }
+    ],
+    "learnings": [
+    ]
   },
-  "gallery": []
+  "gallery": [
+    {
+        "type": "youtube",
+        "src": "https://www.youtube.com/watch?v=Qg2eoMXX-zU",
+        "caption": "[Placeholder] Gameplay"
+      },
+      {
+        "type": "image",
+        "src": "assets/projects/capitao-saude/screenshots/Screenshot1.png",
+        "caption": "[Placeholder] Screenshot 1"
+      },
+      {
+        "type": "image",
+        "src": "assets/projects/capitao-saude/screenshots/Screenshot2.png",
+        "caption": "[Placeholder] Screenshot 2"
+      },
+      {
+        "type": "image",
+        "src": "assets/projects/capitao-saude/screenshots/Screenshot3.png",
+        "caption": "[Placeholder] Screenshot 3"
+      },
+      {
+        "type": "image",
+        "src": "assets/projects/capitao-saude/screenshots/Screenshot4.png",
+        "caption": "[Placeholder] Screenshot 4"
+      },
+      {
+        "type": "image",
+        "src": "assets/projects/capitao-saude/screenshots/Screenshot5.png",
+        "caption": "[Placeholder] Screenshot 5"
+      }
+  ]
 }

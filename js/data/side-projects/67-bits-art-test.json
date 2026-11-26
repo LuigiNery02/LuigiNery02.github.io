@@ -1,7 +1,7 @@
 {
   "id": "67-bits-art-test",
   "title": "67 Bits Art Test",
-  "cover": "assets/projects/nova-heights/cover.png",
+  "cover": "assets/side-projects/67-bits-test/cover.jpg",
   "classification": {
     "type": "test",
     "subtype": ""
@@ -12,8 +12,12 @@
   "general": {
     "year": 2025,
     "status": "completed",
-    "technologies": ["unity"],
-    "platforms": ["pc"],
+    "technologies": [
+      "unity"
+    ],
+    "platforms": [
+      "pc"
+    ],
     "teamSize": 1
   },
   "order": 1,
@@ -23,15 +27,219 @@
     ],
     "contributions": [
       {
-        "title": "[Placeholder] Modeling and UV Mapping",
-        "primaryArea": "3d-modeling",
+        "title": "Main Character",
+        "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props."
+        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props.",
+        "tabs": [
+          {
+            "title": "Modelling and Texturing",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Modelling and Texturing."
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/side-projects/67-bits-test/main-character/Modelling.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Scenary Objects",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props.",
+        "tabs": [
+          {
+            "title": "Scenary Objects",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Scenary Objects."
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/side-projects/67-bits-test/scenary-objects/ScenaryObjects.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2D Art",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props.",
+        "tabs": [
+          {
+            "title": "2D Art",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the 2D Art."
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/67-bits-test/cover.jpg"
+              },
+              {
+                "type": "image",
+                "src": "assets/side-projects/67-bits-test/2d-art/UI.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Animations",
+        "primaryArea": "animation",
+        "relatedAreas": [],
+        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props.",
+        "tabs": [
+          {
+            "title": "Main Character",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the 2D Art."
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/side-projects/67-bits-test/animation/Rigging.mp4",
+                "autoplay": true,
+                "caption": "Rigging"
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/67-bits-test/animation/Idle.mp4",
+                "autoplay": true,
+                "caption": "Idle"
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/67-bits-test/animation/Walking.mp4",
+                "autoplay": true,
+                "caption": "Walking"
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/67-bits-test/animation/Running.mp4",
+                "autoplay": true,
+                "caption": "Running"
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/67-bits-test/animation/Mining.mp4",
+                "autoplay": true,
+                "caption": "Mining"
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/67-bits-test/animation/Building.mp4",
+                "autoplay": true,
+                "caption": "Building"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Buildable and Collectable",
+        "primaryArea": "animation",
+        "relatedAreas": [],
+        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props.",
+        "tabs": [
+          {
+            "title": "Buildable and Collectable",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Buildable and Collectable."
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/side-projects/67-bits-test/animation/BuildableCollectable.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Layer",
+        "primaryArea": "game-design",
+        "relatedAreas": [],
+        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props.",
+        "tabs": [
+          {
+            "title": "Layer",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Layer."
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/side-projects/67-bits-test/layer/Layer.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Music",
+        "primaryArea": "audio",
+        "relatedAreas": [],
+        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props.",
+        "tabs": [
+          {
+            "title": "Layer",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Music."
+            ],
+            "media": [
+              {
+                "type": "audio",
+                "src": "assets/side-projects/67-bits-test/music/Music.mp3"
+              }
+            ]
+          }
+        ]
       }
     ],
     "learnings": [
       "[Placeholder] Keeping a consistent style across many small assets."
     ]
   },
-  "gallery": []
+  "gallery": [
+    {
+      "type": "video",
+      "src": "assets/side-projects/67-bits-test/gallery/Video67BitsArtTest.mp4"
+    },
+    {
+      "type": "image",
+      "src": "assets/side-projects/67-bits-test/gallery/Screenshot1.png",
+      "caption": "[Placeholder] Screenshot 1"
+    },
+    {
+      "type": "image",
+      "src": "assets/side-projects/67-bits-test/gallery/Screenshot2.png",
+      "caption": "[Placeholder] Screenshot 2"
+    },
+    {
+      "type": "image",
+      "src": "assets/side-projects/67-bits-test/gallery/Screenshot3.png",
+      "caption": "[Placeholder] Screenshot 3"
+    },
+    {
+      "type": "image",
+      "src": "assets/side-projects/67-bits-test/gallery/Screenshot4.png",
+      "caption": "[Placeholder] Screenshot 4"
+    },
+    {
+      "type": "image",
+      "src": "assets/side-projects/67-bits-test/gallery/Screenshot5.png",
+      "caption": "[Placeholder] Screenshot 5"
+    }
+  ]
 }

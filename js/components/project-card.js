@@ -1,13 +1,55 @@
 import { fitTextToWidth } from "../systems/fit-text.js";
-import { getProjectAreas } from "../systems/project-data.js";
+import { getProjectAreas, isProjectPlayable } from "../systems/project-data.js";
+
+const STATUS_ICONS = {
+    completed: { image: "assets/icons/status/completed.svg", label: "Completed" },
+    working: { image: "assets/icons/status/working.svg", label: "In development" },
+    abandoned: { image: "assets/icons/status/abandoned.svg", label: "Discontinued" }
+};
+
+const PLAYABLE_ICON = "assets/icons/status/playable.svg";
+
+const ENGINE_CATEGORY = "engine";
+const LANGUAGE_CATEGORY = "language programming";
+
+function createBadge(className, label, image) {
+    const badge = document.createElement("span");
+    badge.classList.add("project-card-badge", className);
+    badge.title = label;
+    badge.setAttribute("aria-hidden", "true");
+
+    const icon = document.createElement("span");
+    icon.classList.add("project-card-badge-icon");
+    icon.style.setProperty("-webkit-mask-image", `url("${image}")`);
+    icon.style.setProperty("mask-image", `url("${image}")`);
+    badge.appendChild(icon);
+
+    return badge;
+}
+
+function getCardTechnologies(project, technologies) {
+    const projectTechnologies = project.general.technologies
+        .map(id => technologies.find(item => item.id === id))
+        .filter(technology => technology?.icon);
+
+    const engine = projectTechnologies.find(technology => technology.category === ENGINE_CATEGORY)
+        ?? projectTechnologies.find(technology => technology.category !== LANGUAGE_CATEGORY);
+    const language = projectTechnologies.find(technology => technology.category === LANGUAGE_CATEGORY);
+
+    return [engine, language].filter(Boolean);
+}
 
 export function createProjectCard(project, technologies, areas) {
     const card = document.createElement("article");
     const projectLink = document.createElement("a");
     projectLink.href = `project.html?id=${project.id}`;
+    const status = STATUS_ICONS[project.general.status];
+    const isPlayable = isProjectPlayable(project);
+    const labelDetails = [status?.label, isPlayable ? "Playable" : null].filter(Boolean);
+
     projectLink.setAttribute(
         "aria-label",
-        `View details of ${project.title}`
+        `View details of ${project.title}${labelDetails.length > 0 ? ` (${labelDetails.join(", ")})` : ""}`
     );
 
     card.classList.add("project-card");
@@ -18,18 +60,14 @@ export function createProjectCard(project, technologies, areas) {
     const technologyContainer = document.createElement("div");
     technologyContainer.classList.add("project-card-technologies");
 
-    const mainTechnology = project.general.technologies
-        .map(technologyId => technologies.find(item => item.id === technologyId))
-        .find(technology => technology?.icon);
-
-    if (mainTechnology) {
+    getCardTechnologies(project, technologies).forEach(technology => {
         const icon = document.createElement("img");
-        icon.src = mainTechnology.icon;
-        icon.alt = mainTechnology.name;
-        icon.title = mainTechnology.name;
+        icon.src = technology.icon;
+        icon.alt = technology.name;
+        icon.title = technology.name;
 
         technologyContainer.appendChild(icon);
-    }
+    });
 
     const infoContainer = document.createElement("div");
     infoContainer.classList.add("project-card-info");
@@ -81,6 +119,16 @@ export function createProjectCard(project, technologies, areas) {
     overlayTitle.setAttribute("aria-hidden", "true");
 
     imageContainer.append(image, technologyContainer, overlayTitle);
+
+    if (status) {
+        const badge = createBadge("project-card-status", status.label, status.image);
+        badge.dataset.status = project.general.status;
+        imageContainer.appendChild(badge);
+    }
+
+    if (isPlayable) {
+        imageContainer.appendChild(createBadge("project-card-playable", "Playable", PLAYABLE_ICON));
+    }
 
     infoContainer.append(title, metaContainer, areaContainer);
 

@@ -44,6 +44,12 @@ function showSection(name) {
     document.querySelector(`[data-section="${name}"]`).hidden = false;
 }
 
+function showComingSoon(name) {
+    const section = document.querySelector(`[data-section="${name}"]`);
+    section.appendChild(createElement("p", "project-coming-soon code-texts", "// Coming soon"));
+    section.hidden = false;
+}
+
 function renderHeading(project) {
     const cover = document.querySelector(".project-cover img");
     cover.src = project.cover;
@@ -102,6 +108,7 @@ function renderAbout(project) {
     const paragraphs = project.details.about;
 
     if (paragraphs.length === 0) {
+        showComingSoon("about");
         return;
     }
 
@@ -113,6 +120,7 @@ function renderContributions(project, areas, skillDefinitions) {
     const contributions = project.details.contributions;
 
     if (contributions.length === 0) {
+        showComingSoon("contributions");
         return;
     }
 
@@ -127,6 +135,7 @@ function renderLearnings(project) {
     const learnings = project.details.learnings;
 
     if (learnings.length === 0) {
+        showComingSoon("learnings");
         return;
     }
 
@@ -165,7 +174,9 @@ function addInfoRow(list, label, content) {
 }
 
 function renderInfo(project, data) {
-    const list = document.querySelector(".project-info");
+    const list = document.querySelector('[data-info="project"] .project-info');
+    const workGroup = document.querySelector('[data-info="work"]');
+    const workList = workGroup.querySelector(".project-info");
     const general = project.general;
 
     addInfoRow(list, "Year", general.year);
@@ -195,7 +206,7 @@ function renderInfo(project, data) {
     if (areas.length > 0) {
         const container = createElement("div", "project-areas");
         areas.forEach(area => container.appendChild(createAreaTag(area)));
-        addInfoRow(list, "Areas", container);
+        addInfoRow(workList, "Areas", container);
     }
 
     const technologies = general.technologies
@@ -206,7 +217,7 @@ function renderInfo(project, data) {
         const container = createElement("div", "project-technologies");
 
         technologies.forEach(technology => {
-            const item = createElement("span", "project-technology");
+            const item = createElement("span", "project-tag project-technology");
 
             if (technology.icon) {
                 const icon = createElement("img");
@@ -219,7 +230,7 @@ function renderInfo(project, data) {
             container.appendChild(item);
         });
 
-        addInfoRow(list, "Technologies", container);
+        addInfoRow(workList, "Technologies", container);
     }
 
     const skills = getProjectSkills(project)
@@ -227,8 +238,12 @@ function renderInfo(project, data) {
         .filter(Boolean);
 
     if (skills.length > 0) {
-        addInfoRow(list, "Skills", skills.map(skill => skill.name).join(", "));
+        const container = createElement("div", "project-tags");
+        skills.forEach(skill => container.appendChild(createElement("span", "project-tag", skill.name)));
+        addInfoRow(workList, "Skills", container);
     }
+
+    workGroup.hidden = workList.children.length === 0;
 }
 
 function showNotFound() {

@@ -32,6 +32,13 @@
     "order": 4
   },
   {
+    "id": "production",
+    "name": "Production",
+    "color": "#B979D8",
+    "group": "game-development",
+    "order": 5
+  },
+  {
     "id": "video-editing",
     "name": "Video Editing",
     "color": "#E25A6E",

@@ -1,7 +1,7 @@
 {
   "id": "who-am-i",
   "title": "Who Am I?",
-  "cover": "assets/projects/saigo-no-shunkan/cover.png",
+  "cover": "assets/projects/who-am-i/cover.png",
   "classification": {
     "type": "academic",
     "subtype": ""
@@ -17,11 +17,455 @@
     "genres": ["action-adventure"],
     "teamSize": 8
   },
+  "playLinks": [
+    { "store": "itch-io", "href": "https://luiginery.itch.io/whoami" }
+  ],
   "order": 8,
   "details": {
     "about": [],
-    "contributions": [],
+    "contributions": [
+      {
+        "title": "Character Controller",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Character Controller.",
+        "tabs": [
+          {
+            "title": "Behaviours",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the behaviours.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Walk",
+                  "Running",
+                  "Crouch"
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/character-controller/Walking.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/character-controller/Running.mp4",
+                "autoplay": true
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/character-controller/Crouch.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "First-Person Camera",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "First-Person Camera.",
+        "tabs": [
+          {
+            "title": "First-Person Camera",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the First-Person Camera.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/camera/Camera.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Interact",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Interact.",
+        "tabs": [
+          {
+            "title": "Modelling",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Interact.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/interact/Interact.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Enemies",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Enemies.",
+        "tabs": [
+          {
+            "title": "Enemies",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Enemies.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/enemy-ai/Patrolling.mp4",
+                "autoplay": true,
+                "caption": "Patrolling"
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/enemy-ai/Chasing.mp4",
+                "autoplay": true,
+                "caption": "Chasing"
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/enemy-ai/Jumpscare.mp4",
+                "autoplay": true,
+                "caption": "Jumpscare"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Puzzle",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Puzzle.",
+        "tabs": [
+          {
+            "title": "Puzzle",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Puzzle.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/puzzle/Puzzle.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Mask",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Mask.",
+        "tabs": [
+          {
+            "title": "Mask",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Mask.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/mask/Mask.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Inventory",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Inventory.",
+        "tabs": [
+          {
+            "title": "Inventory",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Inventory.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/who-am-i/inventory/Inventory.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Player Input",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Player Input.",
+        "tabs": [
+          {
+            "title": "Player Input",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Player Input.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/player-input/PlayerInput.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Game Settings",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Game Settings.",
+        "tabs": [
+          {
+            "title": "Game Settings",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Game Settingst.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/game-settings/GameSettings.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Save System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "[Placeholder] Developed a save system."
+      },
+      {
+        "title": "Characters",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Characters.",
+        "tabs": [
+          {
+            "title": "Enemy 1",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Characters.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/who-am-i/game-art/characters/Enemy1.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/who-am-i/game-art/characters/Enemy12.png"
+              }
+            ]
+          },
+          {
+            "title": "Enemy 2",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Characters.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/who-am-i/game-art/characters/Enemy2.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/who-am-i/game-art/characters/Enemy22.png"
+              }
+            ]
+          },
+          {
+            "title": "Main Character",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Characters.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/who-am-i/game-art/characters/MainCharacter.jpg"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/who-am-i/game-art/characters/MainCharacter2.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Scenary",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Scenary.",
+        "tabs": [
+          {
+            "title": "Scenary",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Scenary.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/game-art/scenary/Scenary.mp4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Design",
+        "primaryArea": "game-design",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Design."
+      },
+      {
+        "title": "Music Theme",
+        "primaryArea": "audio",
+        "relatedAreas": [],
+        "skills": ["music-composition"],
+        "summary": "[Placeholder] Developed a save system with three save slots, encryption, and checkpoint support.",
+        "links": [
+          { "label": "[Placeholder] Listen to the theme", "href": "https://soundcloud.com/luiginery/sets/who-am-i" }
+        ]
+      }
+    ],
     "learnings": []
   },
-  "gallery": []
+  "gallery": [
+    {
+      "type": "youtube",
+      "src": "https://www.youtube.com/watch?v=MrUbAadsoMQ",
+      "caption": "[Placeholder] Gameplay trailer"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/who-am-i/screenshots/Screenshot1.png",
+      "caption": "[Placeholder] Screenshot 1"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/who-am-i/screenshots/Screenshot2.png",
+      "caption": "[Placeholder] Screenshot 2"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/who-am-i/screenshots/Screenshot3.png",
+      "caption": "[Placeholder] Screenshot 3"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/who-am-i/screenshots/Screenshot4.png",
+      "caption": "[Placeholder] Screenshot 4"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/who-am-i/screenshots/Screenshot5.png",
+      "caption": "[Placeholder] Screenshot 5"
+    }
+  ]
 }

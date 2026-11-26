@@ -42,5 +42,21 @@
   {
     "id": "capitao-saude",
     "order": 11
+  },
+  {
+    "id": "beat-em-up-project",
+    "order": 12
+  },
+  {
+    "id": "sliding-puzzle-tile-project",
+    "order": 13
+  },
+  {
+    "id": "fire-vs-water-project",
+    "order": 14
+  },
+  {
+    "id": "lost-planet-project",
+    "order": 15
   }
 ]

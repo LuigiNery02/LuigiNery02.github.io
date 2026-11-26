@@ -17,11 +17,385 @@
     "genres": ["puzzle"],
     "teamSize": 1
   },
+  "playLinks": [
+    { "store": "google-play", "href": "https://play.google.com/store/apps/details?id=com.luigigames.mathcubes" }
+  ],
   "order": 4,
   "details": {
-    "about": [],
-    "contributions": [],
+    "about": [
+      "[Placeholder] Math Cubes Description",
+      "[Placeholder] Space Cube Github"
+    ],
+    "contributions": [
+      {
+        "title": "Cube Combination",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed a cube combination system.",
+        "tabs": [
+          {
+            "title": "Cube Combination",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Cube Combination.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/math-cubes/cube-combination/CubeCombination.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Special Cubes",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the special cubes.",
+        "tabs": [
+          {
+            "title": "X Cube",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the X Cube.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/math-cubes/special-cube/SpecialCube1.mp4",
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Explosive Cube",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Explosive Cube.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/math-cubes/special-cube/SpecialCube2.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Shop",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the shop.",
+        "tabs": [
+          {
+            "title": "Shop",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Shop.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/math-cubes/shop/Shop.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Challenge Mode",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Challenge Mode.",
+        "tabs": [
+          {
+            "title": "Challenge Mode",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Challenge Mode.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/math-cubes/challenge-mode/ChallengeMode.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+       {
+        "title": "Ad System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Ad System.",
+        "tabs": [
+          {
+            "title": "Ad System",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Ad System.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/math-cubes/ad-system/AdSystem.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Daily Reward System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Daily Reward System.",
+        "tabs": [
+          {
+            "title": "Daily Reward System",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Daily Reward System.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/math-cubes/daily-reward-system/DailyRewardSystem.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Game Settings",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Game Settings.",
+        "tabs": [
+          {
+            "title": "Game Settings",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Game Settings.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/math-cubes/game-settings/GameSettings.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Save System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Save System."
+      },
+      {
+        "title": "Push Notifications",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Push Notifications."
+      },
+      {
+        "title": "Object Pooling",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Object Pooling."
+      },
+      {
+        "title": "Game Art",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Developed the Game Art.",
+        "tabs": [
+          {
+            "title": "Game Art",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Game Art.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/math-cubes/game-art/GameArt0.jpg"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/math-cubes/game-art/GameArt1.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/math-cubes/game-art/GameArt2.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/math-cubes/game-art/GameArt3.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/math-cubes/game-art/GameArt4.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/math-cubes/game-art/GameArt5.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/math-cubes/game-art/GameArt6.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/math-cubes/game-art/GameArt7.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/math-cubes/game-art/GameArt8.png"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/math-cubes/game-art/GameArt9.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Game Music",
+        "primaryArea": "audio",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Developed all the Game Music.",
+        "links": [
+          { "label": "[Placeholder] Listen to all songs", "href": "https://soundcloud.com/luiginery/sets/math-cubes-game-soundtrack" }
+        ]
+      },
+      {
+        "title": "Publishing",
+        "primaryArea": "production",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Publishing the Game on Play Store."
+      },
+      {
+        "title": "Landing Page",
+        "primaryArea": "web-development",
+        "relatedAreas": [],
+        "skills": [
+          ""
+        ],
+        "summary": "Landing Page.",
+         "links": [
+          { "label": "Landing Page", "href": "https://mathcubeslandingpage.netlify.app" }
+        ]
+      }
+    ],
     "learnings": []
   },
-  "gallery": []
+  "gallery": [
+    {
+      "type": "youtube",
+      "src": "https://www.youtube.com/watch?v=T9NBHQYlNEg",
+      "caption": "[Placeholder] Gameplay trailer"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/math-cubes/screenshots/Screenshot1.png",
+      "caption": "[Placeholder] Screenshot 1"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/math-cubes/screenshots/Screenshot2.png",
+      "caption": "[Placeholder] Screenshot 2"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/math-cubes/screenshots/Screenshot3.png",
+      "caption": "[Placeholder] Screenshot 3"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/math-cubes/screenshots/Screenshot4.png",
+      "caption": "[Placeholder] Screenshot 4"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/math-cubes/screenshots/Screenshot5.png",
+      "caption": "[Placeholder] Screenshot 5"
+    }
+  ]
 }

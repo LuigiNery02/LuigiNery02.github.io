@@ -1,0 +1,38 @@
+{
+  "id": "fire-vs-water-project",
+  "title": "Fire vs Water Project (Temp Name)",
+  "cover": "assets/projects/work-in-progress-cover.png",
+  "classification": {
+    "type": "personal",
+    "subtype": ""
+  },
+  "organization": {
+    "name": "LuigiGames"
+  },
+  "general": {
+    "year": 2026,
+    "status": "working",
+    "technologies": [
+      "unity",
+      "csharp"
+    ],
+    "platforms": [
+      "pc"
+    ],
+    "genres": [
+      "strategy"
+    ],
+    "teamSize": 1
+  },
+  "order": 14,
+  "details": {
+    "about": [
+    ],
+    "contributions": [
+    ],
+    "learnings": [
+    ]
+  },
+  "gallery": [
+  ]
+}
