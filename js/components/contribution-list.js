@@ -1,6 +1,8 @@
 import { createAreaTag } from "./area-tag.js";
 import { createContributionModal, getContributionTabs } from "./contribution-modal.js";
-import { formatInline, isSafeUrl, isExternalUrl } from "../systems/rich-text.js";
+import { formatInline, isSafeUrl, isExternalUrl, renderRichContent } from "../systems/rich-text.js";
+import { getContributionSkills } from "../systems/project-data.js";
+import { createSkillTags } from "./skill-tags.js";
 
 const VISIBLE_CONTRIBUTIONS = 5;
 
@@ -15,7 +17,7 @@ function createExpandToggle(items, list) {
 
     const button = document.createElement("button");
     button.type = "button";
-    button.classList.add("contribution-toggle", "code-texts");
+    button.classList.add("contribution-toggle", "secondary-texts");
     button.setAttribute("aria-controls", list.id);
 
     const label = document.createElement("span");
@@ -30,8 +32,8 @@ function createExpandToggle(items, list) {
 
         button.setAttribute("aria-expanded", String(expanded));
         label.textContent = expanded
-            ? "// Show less"
-            : `// Show all (${items.length})`;
+            ? "Show less"
+            : `Show all (${items.length})`;
         icon.className = `fa-solid ${expanded ? "fa-chevron-up" : "fa-chevron-down"}`;
     }
 
@@ -65,27 +67,8 @@ function groupByPrimaryArea(contributions, areas) {
     return [...groups.entries()].sort(([a], [b]) => orderOf(a) - orderOf(b));
 }
 
-function createSkillList(contribution, skillDefinitions) {
-    const skills = (contribution.skills ?? [])
-        .map(id => skillDefinitions.find(skill => skill.id === id))
-        .filter(Boolean);
-
-    if (skills.length === 0) {
-        return null;
-    }
-
-    const list = document.createElement("ul");
-    list.classList.add("contribution-skills");
-    list.setAttribute("aria-label", "Skills used");
-
-    skills.forEach(skill => {
-        const item = document.createElement("li");
-        item.classList.add("contribution-skill", "code-texts");
-        item.textContent = skill.name;
-        list.appendChild(item);
-    });
-
-    return list;
+function createSkillList(contribution, skillDefinitions, areas) {
+    return createSkillTags(getContributionSkills(contribution), skillDefinitions, areas);
 }
 
 function createLinkList(contribution) {
@@ -102,7 +85,7 @@ function createLinkList(contribution) {
         const item = document.createElement("li");
 
         const anchor = document.createElement("a");
-        anchor.classList.add("contribution-link", "code-texts");
+        anchor.classList.add("contribution-link", "secondary-texts");
         anchor.href = link.href;
         anchor.textContent = link.label;
 
@@ -127,10 +110,13 @@ function createContributionItem(contribution, areas, skillDefinitions, modal) {
     const item = document.createElement("li");
     item.classList.add("contribution-item");
 
+    const header = document.createElement("div");
+    header.classList.add("contribution-header");
+
     const title = document.createElement("h4");
     title.classList.add("contribution-title", "secondary-texts");
     title.textContent = contribution.title;
-    item.appendChild(title);
+    header.appendChild(title);
 
     const relatedAreas = (contribution.relatedAreas ?? [])
         .map(id => areas.find(area => area.id === id))
@@ -139,9 +125,11 @@ function createContributionItem(contribution, areas, skillDefinitions, modal) {
     if (relatedAreas.length > 0) {
         const tags = document.createElement("div");
         tags.classList.add("contribution-related");
-        relatedAreas.forEach(area => tags.appendChild(createAreaTag(area, "related")));
-        item.appendChild(tags);
+        relatedAreas.forEach(area => tags.appendChild(createAreaTag(area, "primary")));
+        header.appendChild(tags);
     }
+
+    item.appendChild(header);
 
     if (contribution.summary) {
         const summary = document.createElement("p");
@@ -156,7 +144,7 @@ function createContributionItem(contribution, areas, skillDefinitions, modal) {
         item.appendChild(linkList);
     }
 
-    const skillList = createSkillList(contribution, skillDefinitions);
+    const skillList = createSkillList(contribution, skillDefinitions, areas);
 
     if (skillList) {
         item.appendChild(skillList);
@@ -167,31 +155,93 @@ function createContributionItem(contribution, areas, skillDefinitions, modal) {
 
         const trigger = document.createElement("button");
         trigger.type = "button";
-        trigger.classList.add("contribution-trigger", "code-texts");
+        trigger.classList.add("contribution-trigger", "secondary-texts");
         trigger.setAttribute("aria-label", `View details: ${contribution.title}`);
         trigger.addEventListener("click", () => modal.open(contribution));
 
-        const hint = document.createElement("span");
-        hint.classList.add("contribution-hint");
-        hint.textContent = "// View details";
+        const label = document.createElement("span");
+        label.textContent = "View details";
 
         const icon = document.createElement("i");
-        icon.className = "fa-solid fa-up-right-and-down-left-from-center";
+        icon.className = "fa-solid fa-up-right-and-down-left-from-center contribution-trigger-icon";
         icon.setAttribute("aria-hidden", "true");
 
-        hint.appendChild(icon);
-        trigger.appendChild(hint);
+        trigger.append(label, icon);
         item.appendChild(trigger);
+
+        item.addEventListener("click", event => {
+            if (!event.target.closest("a, button")) {
+                modal.open(contribution);
+            }
+        });
     }
 
     return item;
 }
 
-export function createContributionList(contributions, areas, skillDefinitions = []) {
+function getAreaOverview(overviews, areaId) {
+    const content = overviews?.[areaId];
+
+    if (typeof content === "string") {
+        return content.trim() ? [content] : [];
+    }
+
+    return Array.isArray(content) ? content : [];
+}
+
+function createOverviewToggle(group, tab, areaName, overview, toggle) {
+    const panel = document.createElement("div");
+    panel.classList.add("contribution-overview", "secondary-texts");
+    panel.appendChild(renderRichContent(overview));
+    panel.hidden = true;
+
+    const button = document.createElement("button");
+    button.type = "button";
+    button.classList.add("contribution-overview-button");
+    button.setAttribute("aria-label", `About my ${areaName} work`);
+    button.setAttribute("aria-pressed", "false");
+    button.title = `About my ${areaName} work`;
+
+    const icon = document.createElement("i");
+    icon.className = "fa-solid fa-info";
+    icon.setAttribute("aria-hidden", "true");
+    button.appendChild(icon);
+
+    function setOpen(open) {
+        panel.hidden = !open;
+        group.querySelector(".contribution-items").hidden = open;
+
+        if (toggle) {
+            toggle.hidden = open;
+        }
+
+        group.classList.toggle("contribution-group-overview-open", open);
+        button.setAttribute("aria-pressed", String(open));
+        tab.setAttribute("aria-pressed", String(!open));
+    }
+
+    button.addEventListener("click", () => setOpen(panel.hidden));
+
+    tab.classList.add("contribution-group-tab-button");
+    tab.tabIndex = 0;
+    tab.setAttribute("role", "button");
+    tab.setAttribute("aria-pressed", "true");
+    tab.addEventListener("click", () => setOpen(false));
+    tab.addEventListener("keydown", event => {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            setOpen(false);
+        }
+    });
+
+    return { button, panel };
+}
+
+export function createContributionList(contributions, areas, skillDefinitions = [], overviews = {}) {
     const container = document.createElement("div");
     container.classList.add("contributions");
 
-    const modal = createContributionModal(areas);
+    const modal = createContributionModal(areas, skillDefinitions);
 
     groupByPrimaryArea(contributions, areas).forEach(([areaId, entries]) => {
         const group = document.createElement("section");
@@ -208,11 +258,14 @@ export function createContributionList(contributions, areas, skillDefinitions = 
         tab.textContent = area?.name ?? areaId;
 
         const count = document.createElement("span");
-        count.classList.add("contribution-group-count", "code-texts");
+        count.classList.add("contribution-group-count", "secondary-texts");
         count.textContent = String(entries.length).padStart(2, "0");
         tab.appendChild(count);
 
-        group.appendChild(tab);
+        const groupHeader = document.createElement("div");
+        groupHeader.classList.add("contribution-group-header");
+        groupHeader.appendChild(tab);
+        group.appendChild(groupHeader);
 
         const list = document.createElement("ul");
         list.classList.add("contribution-items");
@@ -222,9 +275,20 @@ export function createContributionList(contributions, areas, skillDefinitions = 
 
         group.appendChild(list);
 
+        let toggle = null;
+
         if (items.length > VISIBLE_CONTRIBUTIONS) {
             group.classList.add("contribution-group-collapsible");
-            group.appendChild(createExpandToggle(items, list));
+            toggle = createExpandToggle(items, list);
+            group.appendChild(toggle);
+        }
+
+        const overview = getAreaOverview(overviews, areaId);
+
+        if (overview.length > 0) {
+            const { button, panel } = createOverviewToggle(group, tab, area?.name ?? areaId, overview, toggle);
+            groupHeader.appendChild(button);
+            list.after(panel);
         }
 
         container.appendChild(group);

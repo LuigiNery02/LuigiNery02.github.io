@@ -8,6 +8,10 @@
 	--background-color: #242424;
 	--primary-color: #ffffff;
 	--secondary-color: #525252;
+	--card-background-color: #303030;
+	--card-border-color: #6b6b6b;
+	--accent-color: #ba1c1e;
+	--accent-dark-color: #3f0a0b;
 	--tags-border-bottom: 1px solid #ffffff;
 	--header-height: 104px;
 	--code-class-color: #4EC9B0;
@@ -17,6 +21,7 @@
 }
 
 body {
+	font-family: 'Inter', sans-serif;
 	background-color: var(--background-color);
 	display: flex;
 	flex-direction: column;
@@ -46,6 +51,9 @@ footer {
 }
 
 header {
+	position: sticky;
+	top: 0;
+	z-index: 100;
 	display: flex;
 	flex-direction: column;
 	border-bottom: var(--tags-border-bottom);
@@ -152,6 +160,16 @@ main .video-section {
 	flex: 0 0 auto;
 	height: calc(100vh - var(--header-height));
 	height: calc(100svh - var(--header-height));
+	border-bottom: var(--tags-border-bottom);
+}
+
+main .video-section::after {
+	content: "";
+	position: absolute;
+	inset: auto 0 0;
+	height: 30%;
+	background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.6));
+	pointer-events: none;
 }
 
 .video {
@@ -239,25 +257,6 @@ main .video-section {
 	text-transform: uppercase;
 }
 
-.title-section .title-links {
-	display: inline-flex;
-	align-items: center;
-	gap: 8px;
-	text-decoration: none;
-	color: var(--code-texts-commentary-color);
-	font-size: 12px;
-}
-
-.title-section .title-links .icon-link {
-	color: var(--code-texts-commentary-color);
-	vertical-align: middle;
-	transition: transform 0.2s ease;
-}
-
-.title-section .title-links:hover .icon-link {
-	animation: icon-bounce 0.2s ease-in-out infinite alternate;
-}
-
 @keyframes icon-bounce {
 	0% {
 		transform: translateY(0) scale(1);
@@ -275,6 +274,7 @@ footer {
 	padding: 24px 20px;
 	text-align: center;
 	color: var(--primary-color);
+	border-top: var(--tags-border-bottom);
 }
 
 footer p {
@@ -289,10 +289,6 @@ footer p {
 
 	.main-section {
 		padding-inline: 20px;
-	}
-
-	.title-section .title-links {
-		font-size: 15px;
 	}
 }
 
@@ -355,8 +351,8 @@ footer p {
 	}
 
 	.main-section {
-		min-height: 100vh;
-		min-height: 100svh;
+		min-height: calc(100vh - var(--header-height));
+		min-height: calc(100svh - var(--header-height));
 		display: flex;
 		flex-direction: column;
 		padding-inline: 40px;

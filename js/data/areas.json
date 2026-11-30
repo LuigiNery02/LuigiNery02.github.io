@@ -1,55 +1,113 @@
 [
   {
-    "id": "programming",
-    "name": "Programming",
-    "color": "#4A90E2",
+    "id": "game-engines",
+    "name": "Game Engines",
+    "color": "#6C6FE0",
     "group": "game-development",
     "order": 1
+  },
+  {
+    "id": "programming",
+    "name": "Programming",
+    "links": [
+      {
+        "name": "Github",
+        "url": "https://github.com/LuigiNery02",
+        "icon": "fa-brands fa-github"
+      },
+      {
+        "name": "CodinGame",
+        "url": "https://www.codingame.com/profile/9227a01d5f607209efe3ccd79aeca39e6307567",
+        "icon": "assets/icons/codingame.svg"
+      }
+    ],
+    "color": "#4A90E2",
+    "group": "game-development",
+    "order": 2
   },
   {
     "id": "game-design",
     "name": "Game Design",
     "color": "#E2A04A",
     "group": "game-development",
-    "order": 2
+    "order": 3
   },
   {
     "id": "art",
     "name": "Art",
+    "links": [
+      {
+        "name": "ArtStation",
+        "url": "https://luiginery.artstation.com",
+        "icon": "fa-brands fa-artstation"
+      },
+      {
+        "name": "Sketchfab",
+        "url": "https://sketchfab.com/LuigiNery",
+        "icon": "assets/icons/sketchfab.svg"
+      }
+    ],
     "color": "#52A879",
     "group": "game-development",
-    "order": 3,
+    "order": 4,
     "subareas": [
-      { "id": "2d-art", "name": "2D Art" },
-      { "id": "3d-art", "name": "3D Art" }
+      {
+        "id": "2d-art",
+        "name": "2D Art"
+      },
+      {
+        "id": "3d-art",
+        "name": "3D Art"
+      }
     ]
+  },
+  {
+    "id": "animation",
+    "name": "Animation",
+    "color": "#E27AB8",
+    "group": "game-development",
+    "order": 5
   },
   {
     "id": "audio",
     "name": "Audio",
+    "links": [
+      {
+        "name": "SoundCloud",
+        "url": "https://soundcloud.com/luiginery/albums",
+        "icon": "fa-brands fa-soundcloud"
+      }
+    ],
     "color": "#A879D8",
     "group": "game-development",
-    "order": 4
+    "order": 6
   },
   {
     "id": "production",
     "name": "Production",
-    "color": "#B979D8",
+    "color": "#F2C94C",
     "group": "game-development",
-    "order": 5
+    "order": 7
   },
   {
     "id": "video-editing",
     "name": "Video Editing",
     "color": "#E25A6E",
     "group": "additional-skills",
-    "order": 5
+    "order": 8,
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/channel/UCNpZW3v7US-Zy6HmD-0cvtg",
+        "icon": "fa-brands fa-youtube"
+      }
+    ]
   },
   {
     "id": "web-development",
     "name": "Web Development",
     "color": "#3FBFB4",
     "group": "additional-skills",
-    "order": 6
+    "order": 9
   }
 ]

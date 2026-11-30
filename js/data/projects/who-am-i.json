@@ -3,22 +3,36 @@
   "title": "Who Am I?",
   "cover": "assets/projects/who-am-i/cover.png",
   "classification": {
-    "type": "academic",
+    "type": "personal",
     "subtype": ""
   },
   "organization": {
-    "name": "Universidade Anhembi Morumbi"
+    "name": "Luigi Games"
   },
   "general": {
     "year": 2022,
     "status": "completed",
-    "technologies": ["unity"],
-    "platforms": ["pc"],
-    "genres": ["action-adventure"],
-    "teamSize": 8
+    "technologies": [
+      "unity",
+      "csharp",
+      "zbrush",
+      "blender",
+      "substance-painter",
+      "cubase"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "genres": [
+      "action-adventure"
+    ],
+    "teamSize": 1
   },
   "playLinks": [
-    { "store": "itch-io", "href": "https://luiginery.itch.io/whoami" }
+    {
+      "store": "itch-io",
+      "href": "https://luiginery.itch.io/whoami"
+    }
   ],
   "order": 8,
   "details": {
@@ -28,15 +42,16 @@
         "title": "Character Controller",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Character Controller.",
         "tabs": [
           {
             "title": "Behaviours",
+            "skills": [
+              "gameplay-programming",
+              "audio-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the behaviours.",
+              "Explain the **purpose** of the behaviours.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -75,15 +90,15 @@
         "title": "First-Person Camera",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "First-Person Camera.",
         "tabs": [
           {
             "title": "First-Person Camera",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the First-Person Camera.",
+              "Explain the **purpose** of the First-Person Camera.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -103,15 +118,15 @@
         "title": "Interact",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Interact.",
         "tabs": [
           {
             "title": "Modelling",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Interact.",
+              "Explain the **purpose** of the Interact.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -131,15 +146,17 @@
         "title": "Enemies",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Enemies.",
         "tabs": [
           {
             "title": "Enemies",
+            "skills": [
+              "ai-programming",
+              "gameplay-programming",
+              "animation-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Enemies.",
+              "Explain the **purpose** of the Enemies.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -172,15 +189,15 @@
         "title": "Puzzle",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Puzzle.",
         "tabs": [
           {
             "title": "Puzzle",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Puzzle.",
+              "Explain the **purpose** of the Puzzle.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -200,15 +217,16 @@
         "title": "Mask",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Mask.",
         "tabs": [
           {
             "title": "Mask",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Mask.",
+              "Explain the **purpose** of the Mask.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -228,15 +246,16 @@
         "title": "Inventory",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Inventory.",
         "tabs": [
           {
             "title": "Inventory",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Inventory.",
+              "Explain the **purpose** of the Inventory.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -255,15 +274,15 @@
         "title": "Player Input",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Player Input.",
         "tabs": [
           {
             "title": "Player Input",
+            "skills": [
+              "input-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Player Input.",
+              "Explain the **purpose** of the Player Input.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -283,15 +302,15 @@
         "title": "Game Settings",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Game Settings.",
         "tabs": [
           {
             "title": "Game Settings",
+            "skills": [
+              "systems-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Game Settingst.",
+              "Explain the **purpose** of the Game Settingst.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -312,23 +331,27 @@
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
-          "gameplay-programming"
+          "systems-programming"
         ],
-        "summary": "[Placeholder] Developed a save system."
+        "summary": "Developed a save system."
       },
       {
         "title": "Characters",
         "primaryArea": "art",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Characters.",
         "tabs": [
           {
             "title": "Enemy 1",
+            "skills": [
+              "3d-character-art",
+              "sculpting",
+              "3d-modeling",
+              "retopology",
+              "texturing"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Characters.",
+              "Explain the **purpose** of the Characters.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -347,8 +370,15 @@
           },
           {
             "title": "Enemy 2",
+            "skills": [
+              "3d-character-art",
+              "sculpting",
+              "3d-modeling",
+              "retopology",
+              "texturing"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Characters.",
+              "Explain the **purpose** of the Characters.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -367,8 +397,15 @@
           },
           {
             "title": "Main Character",
+            "skills": [
+              "3d-character-art",
+              "sculpting",
+              "3d-modeling",
+              "retopology",
+              "texturing"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Characters.",
+              "Explain the **purpose** of the Characters.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -398,11 +435,21 @@
         "tabs": [
           {
             "title": "Scenary",
+            "skills": [
+              "3d-modeling",
+              "enviroment-art",
+              "texturing",
+              "technical-art"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Scenary.",
+              "Explain the **purpose** of the Scenary.",
               {
                 "type": "heading",
                 "text": "Implementation"
+              },
+              {
+                "type": "heading",
+                "text": "LOD"
               }
             ],
             "media": [
@@ -415,22 +462,68 @@
         ]
       },
       {
-        "title": "Design",
+        "title": "Art Direction",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "summary": "Art Direction.",
+        "tabs": [
+          {
+            "title": "Art Direction",
+            "skills": [
+              "art-direction"
+            ],
+            "content": [
+              "Explain the **purpose** of the Art Direction.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": []
+          }
+        ]
+      },
+      {
+        "title": "Gameplay Design",
         "primaryArea": "game-design",
         "relatedAreas": [],
         "skills": [
-          ""
+          "gameplay-design"
         ],
-        "summary": "Design."
+        "summary": "Gameplay Design."
+      },
+      {
+        "title": "Level Design",
+        "primaryArea": "game-design",
+        "relatedAreas": [],
+        "skills": [
+          "level-design"
+        ],
+        "summary": "Level Design & Environmental Layout."
+      },
+      {
+        "title": "Environmental & Implicit Narrative Design",
+        "primaryArea": "game-design",
+        "relatedAreas": [],
+        "skills": [
+          "narrative-design"
+        ],
+        "summary": "Environmental & Implicit Narrative Design."
       },
       {
         "title": "Music Theme",
         "primaryArea": "audio",
         "relatedAreas": [],
-        "skills": ["music-composition"],
-        "summary": "[Placeholder] Developed a save system with three save slots, encryption, and checkpoint support.",
+        "skills": [
+          "music-composition",
+          "music-production"
+        ],
+        "summary": "Developed a save system with three save slots, encryption, and checkpoint support.",
         "links": [
-          { "label": "[Placeholder] Listen to the theme", "href": "https://soundcloud.com/luiginery/sets/who-am-i" }
+          {
+            "label": "Listen to the theme",
+            "href": "https://soundcloud.com/luiginery/sets/who-am-i"
+          }
         ]
       }
     ],

@@ -29,28 +29,51 @@
           ]
         }
       ]
+    },
+    {
+      "photo": "assets/website/LuigiGamesLogo.png",
+      "title": "[Placeholder] Support My Work",
+      "content": [
+        "[Placeholder] If you enjoy my games and want to help me keep creating, you can support me on one of the platforms below.",
+        "[Placeholder] Supporters get **early access** to builds, *behind-the-scenes* devlogs and a say in what comes next.",
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "[Placeholder] **Patreon** — monthly support with exclusive rewards",
+            "[Placeholder] **Ko-fi** — a one-time tip, like buying me a coffee",
+            "[Placeholder] **itch.io** — pay what you want for my games"
+          ]
+        },
+        { "type": "link", "label": "[Placeholder] Patreon", "href": "https://www.patreon.com/" },
+        { "type": "link", "label": "[Placeholder] Ko-fi", "href": "https://ko-fi.com/" }
+      ]
     }
   ],
-  "contacts": [
+  "linkGroups": [
+    { "id": "contact", "title": "Contact", "order": 1 },
+    { "id": "profiles", "title": "Profiles", "order": 2 }
+  ],
+  "links": [
     {
+      "group": "contact",
+      "order": 1,
       "label": "Email",
       "value": "[Placeholder] your@email.com",
       "href": "mailto:your@email.com",
       "icon": "fa-solid fa-envelope"
     },
     {
+      "group": "contact",
+      "order": 2,
       "label": "LinkedIn",
       "value": "[Placeholder] /in/your-profile",
       "href": "https://www.linkedin.com/",
       "icon": "fa-brands fa-linkedin"
     },
     {
-      "label": "GitHub",
-      "value": "LuigiNery02",
-      "href": "https://github.com/LuigiNery02",
-      "icon": "fa-brands fa-github"
-    },
-    {
+      "group": "profiles",
+      "order": 1,
       "label": "itch.io",
       "value": "[Placeholder] your-profile.itch.io",
       "href": "https://itch.io/",
@@ -59,6 +82,9 @@
   ],
   "resume": {
     "label": "Download CV",
-    "href": "assets/website/cv.pdf"
+    "files": [
+      { "label": "EN", "href": "assets/website/cv-en.pdf", "language": "en" },
+      { "label": "PT-BR", "href": "assets/website/cv-pt-br.pdf", "language": "pt-BR" }
+    ]
   }
 }

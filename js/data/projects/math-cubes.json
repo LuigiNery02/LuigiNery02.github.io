@@ -12,34 +12,49 @@
   "general": {
     "year": 2024,
     "status": "completed",
-    "technologies": ["unity"],
-    "platforms": ["android"],
-    "genres": ["puzzle"],
+    "technologies": [
+      "unity",
+      "csharp",
+      "blender",
+      "photoshop",
+      "cubase",
+      "html",
+      "css"
+    ],
+    "platforms": [
+      "android"
+    ],
+    "genres": [
+      "puzzle"
+    ],
     "teamSize": 1
   },
   "playLinks": [
-    { "store": "google-play", "href": "https://play.google.com/store/apps/details?id=com.luigigames.mathcubes" }
+    {
+      "store": "google-play",
+      "href": "https://play.google.com/store/apps/details?id=com.luigigames.mathcubes"
+    }
   ],
   "order": 4,
   "details": {
     "about": [
-      "[Placeholder] Math Cubes Description",
-      "[Placeholder] Space Cube Github"
+      "Math Cubes Description",
+      "Space Cube Github"
     ],
     "contributions": [
       {
         "title": "Cube Combination",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
         "summary": "Developed a cube combination system.",
         "tabs": [
           {
             "title": "Cube Combination",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Cube Combination.",
+              "Explain the **purpose** of the Cube Combination.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -59,15 +74,15 @@
         "title": "Special Cubes",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
         "summary": "Developed the special cubes.",
         "tabs": [
           {
             "title": "X Cube",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the X Cube.",
+              "Explain the **purpose** of the X Cube.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -83,8 +98,11 @@
           },
           {
             "title": "Explosive Cube",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Explosive Cube.",
+              "Explain the **purpose** of the Explosive Cube.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -104,13 +122,13 @@
         "title": "Shop",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
         "summary": "Developed the shop.",
         "tabs": [
           {
             "title": "Shop",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
               "[Placeholder] Explain the **purpose** of the Shop.",
               {
@@ -132,13 +150,13 @@
         "title": "Challenge Mode",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
         "summary": "Developed the Challenge Mode.",
         "tabs": [
           {
             "title": "Challenge Mode",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
               "[Placeholder] Explain the **purpose** of the Challenge Mode.",
               {
@@ -156,17 +174,17 @@
           }
         ]
       },
-       {
+      {
         "title": "Ad System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
         "summary": "Developed the Ad System.",
         "tabs": [
           {
             "title": "Ad System",
+            "skills": [
+              "systems-programming"
+            ],
             "content": [
               "[Placeholder] Explain the **purpose** of the Ad System.",
               {
@@ -185,16 +203,38 @@
         ]
       },
       {
+        "title": "Input Drag System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Developed the input drag system.",
+        "tabs": [
+          {
+            "title": "Input Drag System",
+            "skills": [
+              "gameplay-programming"
+            ],
+            "content": [
+              "Explain the **purpose** of the input drag system.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": []
+          }
+        ]
+      },
+      {
         "title": "Daily Reward System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
         "summary": "Developed the Daily Reward System.",
         "tabs": [
           {
             "title": "Daily Reward System",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
               "[Placeholder] Explain the **purpose** of the Daily Reward System.",
               {
@@ -223,8 +263,12 @@
         "tabs": [
           {
             "title": "Game Settings",
+            "skills": [
+              "systems-programming",
+              "ui-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Game Settings.",
+              "Explain the **purpose** of the Game Settings.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -245,7 +289,7 @@
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
-          "gameplay-programming"
+          "systems-programming"
         ],
         "summary": "Developed the Save System."
       },
@@ -254,7 +298,7 @@
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
-          "gameplay-programming"
+          "systems-programming"
         ],
         "summary": "Developed the Push Notifications."
       },
@@ -263,7 +307,7 @@
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
-          "gameplay-programming"
+          "systems-programming"
         ],
         "summary": "Developed the Object Pooling."
       },
@@ -271,15 +315,19 @@
         "title": "Game Art",
         "primaryArea": "art",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Developed the Game Art.",
         "tabs": [
           {
             "title": "Game Art",
+            "skills": [
+              "3d-modeling",
+              "enviroment-art",
+              "digital-illustration",
+              "ui-art",
+              "visual-effects"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Game Art.",
+              "Explain the **purpose** of the Game Art.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -331,23 +379,59 @@
         ]
       },
       {
+        "title": "Art Direction",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "summary": "Art Direction.",
+        "tabs": [
+          {
+            "title": "Art Direction",
+            "skills": [
+              "art-direction"
+            ],
+            "content": [
+              "Explain the **purpose** of the Art Direction.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+            ]
+          }
+        ]
+      },
+      {
         "title": "Game Music",
         "primaryArea": "audio",
         "relatedAreas": [],
         "skills": [
-          ""
+          "music-composition",
+          "music-production"
         ],
         "summary": "Developed all the Game Music.",
         "links": [
-          { "label": "[Placeholder] Listen to all songs", "href": "https://soundcloud.com/luiginery/sets/math-cubes-game-soundtrack" }
+          {
+            "label": "[Placeholder] Listen to all songs",
+            "href": "https://soundcloud.com/luiginery/sets/math-cubes-game-soundtrack"
+          }
         ]
       },
       {
-        "title": "Publishing",
+        "title": "Game Design",
+        "primaryArea": "game-design",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-design"
+        ],
+        "summary": "Developed all the Game Design."
+      },
+      {
+        "title": "PlayStore Publishing",
         "primaryArea": "production",
         "relatedAreas": [],
         "skills": [
-          ""
+          "publishing"
         ],
         "summary": "Publishing the Game on Play Store."
       },
@@ -356,11 +440,14 @@
         "primaryArea": "web-development",
         "relatedAreas": [],
         "skills": [
-          ""
+          "frontend-development"
         ],
         "summary": "Landing Page.",
-         "links": [
-          { "label": "Landing Page", "href": "https://mathcubeslandingpage.netlify.app" }
+        "links": [
+          {
+            "label": "Landing Page",
+            "href": "https://mathcubeslandingpage.netlify.app"
+          }
         ]
       }
     ],
@@ -370,32 +457,32 @@
     {
       "type": "youtube",
       "src": "https://www.youtube.com/watch?v=T9NBHQYlNEg",
-      "caption": "[Placeholder] Gameplay trailer"
+      "caption": "Gameplay trailer"
     },
     {
       "type": "image",
       "src": "assets/projects/math-cubes/screenshots/Screenshot1.png",
-      "caption": "[Placeholder] Screenshot 1"
+      "caption": "Screenshot 1"
     },
     {
       "type": "image",
       "src": "assets/projects/math-cubes/screenshots/Screenshot2.png",
-      "caption": "[Placeholder] Screenshot 2"
+      "caption": "Screenshot 2"
     },
     {
       "type": "image",
       "src": "assets/projects/math-cubes/screenshots/Screenshot3.png",
-      "caption": "[Placeholder] Screenshot 3"
+      "caption": "Screenshot 3"
     },
     {
       "type": "image",
       "src": "assets/projects/math-cubes/screenshots/Screenshot4.png",
-      "caption": "[Placeholder] Screenshot 4"
+      "caption": "Screenshot 4"
     },
     {
       "type": "image",
       "src": "assets/projects/math-cubes/screenshots/Screenshot5.png",
-      "caption": "[Placeholder] Screenshot 5"
+      "caption": "Screenshot 5"
     }
   ]
 }

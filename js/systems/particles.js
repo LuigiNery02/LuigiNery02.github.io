@@ -1,10 +1,13 @@
 const SETTINGS = {
     areaPerParticle: 12000,
     maxParticles: 200,
-    minSize: 0.8,
-    maxSize: 2.4,
-    minAlpha: 0.2,
-    maxAlpha: 0.65,
+    minSize: 3,
+    maxSize: 12,
+    borderedFrom: 6,
+    minAlpha: 0.35,
+    maxAlpha: 0.8,
+    fillColors: ["#ba1c1e", "#c41414", "#9c1a1a", "#7f0e0e"],
+    borderColor: "#3f0a0b",
     drift: 0.15,
     repelRadius: 130,
     repelForce: 5,
@@ -45,7 +48,8 @@ function createParticle() {
         vy: 0,
         driftX: Math.cos(angle) * speed,
         driftY: Math.sin(angle) * speed,
-        size: random(SETTINGS.minSize, SETTINGS.maxSize),
+        size: Math.round(random(SETTINGS.minSize, SETTINGS.maxSize)),
+        color: SETTINGS.fillColors[Math.floor(Math.random() * SETTINGS.fillColors.length)],
         alpha: random(SETTINGS.minAlpha, SETTINGS.maxAlpha)
     };
 }
@@ -147,11 +151,22 @@ function draw() {
     context.clearRect(0, 0, width, height);
 
     particles.forEach(particle => {
+        const size = particle.size;
+        const x = Math.round(particle.x - size / 2);
+        const y = Math.round(particle.y - size / 2);
+
         context.globalAlpha = particle.alpha;
-        context.fillStyle = "#ffffff";
-        context.beginPath();
-        context.arc(particle.x, particle.y, particle.size, 0, Math.PI * 2);
-        context.fill();
+
+        if (size >= SETTINGS.borderedFrom) {
+            const border = Math.max(1, Math.round(size / 5));
+            context.fillStyle = SETTINGS.borderColor;
+            context.fillRect(x, y, size, size);
+            context.fillStyle = particle.color;
+            context.fillRect(x + border, y + border, size - border * 2, size - border * 2);
+        } else {
+            context.fillStyle = particle.color;
+            context.fillRect(x, y, size, size);
+        }
     });
 
     context.globalAlpha = 1;

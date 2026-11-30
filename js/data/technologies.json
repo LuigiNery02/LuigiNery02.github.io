@@ -3,8 +3,22 @@
         "id": "unity",
         "name": "Unity",
         "category": "engine",
-        "area": "programming",
+        "area": "game-engines",
         "icon": "assets/icons/unity-white-flat.svg",
+        "order": 1,
+        "xp": {
+            "enabled": true,
+            "initialProjects": 1,
+            "baseProjectsPerLevel": 2,
+            "increasePerLevel": 1
+        }
+    },
+    {
+        "id": "scratch",
+        "name": "Scratch",
+        "category": "engine",
+        "area": "game-engines",
+        "icon": "assets/icons/scratch.svg",
         "order": 1,
         "xp": {
             "enabled": true,
@@ -28,10 +42,41 @@
         }
     },
     {
+        "id": "lua",
+        "name": "Lua",
+        "category": "language programming",
+        "area": "programming",
+        "icon": "assets/icons/lua.svg",
+        "order": 2,
+        "xp": {
+            "enabled": true,
+            "initialProjects": 1,
+            "baseProjectsPerLevel": 2,
+            "increasePerLevel": 1
+        }
+    },
+    {
+        "id": "zbrush",
+        "name": "ZBrush",
+        "category": "software",
+        "area": "art",
+        "icon": "assets/icons/zbrush.svg",
+        "order": 3,
+        "xp": {
+            "enabled": true,
+            "initialProjects": 1,
+            "baseProjectsPerLevel": 2,
+            "increasePerLevel": 1
+        }
+    },
+    {
         "id": "blender",
         "name": "Blender",
         "category": "software",
         "area": "art",
+        "subareas": [
+            "animation"
+        ],
         "icon": "assets/icons/blender.svg",
         "order": 3,
         "xp": {
@@ -43,7 +88,7 @@
     },
     {
         "id": "substance-painter",
-        "name": "Substance Painter",
+        "name": "Substance 3D Painter",
         "category": "software",
         "area": "art",
         "icon": "assets/icons/substance-painter.svg",
@@ -56,13 +101,157 @@
         }
     },
     {
+        "id": "marvelous-designer",
+        "name": "Marvelous Designer",
+        "category": "software",
+        "area": "art",
+        "icon": "assets/icons/marvelous-designer.png",
+        "order": 4,
+        "xp": {
+            "enabled": true,
+            "initialProjects": 1,
+            "baseProjectsPerLevel": 2,
+            "increasePerLevel": 1
+        }
+    },
+    {
+        "id": "photoshop",
+        "name": "Photoshop",
+        "category": "software",
+        "area": "art",
+        "icon": "assets/icons/photoshop.svg",
+        "order": 5,
+        "xp": {
+            "enabled": true,
+            "initialProjects": 1,
+            "baseProjectsPerLevel": 2,
+            "increasePerLevel": 1
+        }
+    },
+    {
+        "id": "illustrator",
+        "name": "Illustrator",
+        "category": "software",
+        "area": "art",
+        "icon": "assets/icons/illustrator.svg",
+        "order": 5,
+        "xp": {
+            "enabled": true,
+            "initialProjects": 1,
+            "baseProjectsPerLevel": 2,
+            "increasePerLevel": 1
+        }
+    },
+    {
+        "id": "v-roid-studio",
+        "name": "VRoid Studio",
+        "category": "software",
+        "area": "art",
+        "icon": "assets/icons/v-roid-studio.png",
+        "order": 5,
+        "xp": {
+            "enabled": true,
+            "initialProjects": 1,
+            "baseProjectsPerLevel": 2,
+            "increasePerLevel": 1
+        }
+    },
+    {
+        "id": "cubase",
+        "name": "Cubase",
+        "category": "software",
+        "area": "audio",
+        "icon": "assets/icons/cubase-white.svg",
+        "order": 5,
+        "xp": {
+            "enabled": true,
+            "initialProjects": 1,
+            "baseProjectsPerLevel": 2,
+            "increasePerLevel": 1
+        }
+    },
+    {
         "id": "fmod",
         "name": "FMOD",
         "category": "tool",
         "area": "audio",
-        "order": 5,
+        "icon": "assets/icons/fmod.svg",
+        "order": 6,
         "xp": {
-            "enabled": false
+            "enabled": true,
+            "initialProjects": 1,
+            "baseProjectsPerLevel": 2,
+            "increasePerLevel": 1
+        }
+    },
+    {
+        "id": "musescore",
+        "name": "MuseScore",
+        "category": "software",
+        "area": "audio",
+        "icon": "assets/icons/musescore.svg",
+        "order": 7,
+        "xp": {
+            "enabled": true,
+            "initialProjects": 1,
+            "baseProjectsPerLevel": 2,
+            "increasePerLevel": 1
+        }
+    },
+    {
+        "id": "reaper",
+        "name": "Reaper",
+        "category": "software",
+        "area": "audio",
+        "icon": "assets/icons/reaper.svg",
+        "order": 8,
+        "xp": {
+            "enabled": true,
+            "initialProjects": 1,
+            "baseProjectsPerLevel": 2,
+            "increasePerLevel": 1
+        }
+    },
+    {
+        "id": "premiere",
+        "name": "Premiere",
+        "category": "software",
+        "area": "video-editing",
+        "icon": "assets/icons/premiere.svg",
+        "order": 8,
+        "xp": {
+            "enabled": true,
+            "initialProjects": 1,
+            "baseProjectsPerLevel": 2,
+            "increasePerLevel": 1
+        }
+    },
+    {
+        "id": "html",
+        "name": "HTML",
+        "category": "language markup",
+        "area": "web-development",
+        "icon": "assets/icons/html.svg",
+        "order": 9,
+        "xp": {
+            "enabled": true,
+            "initialProjects": 1,
+            "baseProjectsPerLevel": 2,
+            "increasePerLevel": 1
+        }
+    },
+    {
+        "id": "css",
+        "name": "CSS",
+        "category": "language stylesheet",
+        "area": "web-development",
+        "icon": "assets/icons/css.svg",
+        "order": 10,
+        "xp": {
+            "enabled": true,
+            "initialProjects": 1,
+            "baseProjectsPerLevel": 2,
+            "increasePerLevel": 1
         }
     }
 ]

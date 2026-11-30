@@ -2,6 +2,9 @@ import { renderRichContent } from "../systems/rich-text.js";
 import { createAreaTag } from "./area-tag.js";
 import { createStepNavigation } from "./step-navigation.js";
 import { createEmbed, EMBED_TYPES } from "../systems/embeds.js";
+import { getTabSkills } from "../systems/project-data.js";
+import { createSkillTags } from "./skill-tags.js";
+import { createAudioPlayer } from "./audio-player.js";
 
 export function getContributionTabs(contribution) {
     return (contribution.tabs ?? [])
@@ -153,8 +156,31 @@ function createLightbox() {
     return { element: lightbox, open, close };
 }
 
+const MEDIA_WIDTHS = {
+    "1/4": 3,
+    "1/3": 4,
+    "1/2": 6,
+    "2/3": 8,
+    "3/4": 9,
+    "full": 12
+};
+
+function applyMediaWidth(figure, item) {
+    const span = MEDIA_WIDTHS[item.width] ?? MEDIA_WIDTHS.full;
+    figure.style.setProperty("--media-span", String(span));
+    figure.classList.toggle("contribution-media-partial", span < MEDIA_WIDTHS.full);
+    figure.classList.toggle("contribution-media-borderless", item.border === false);
+}
+
 function createMedia(item, onExpand) {
+    if (item.type === "audio") {
+        const player = createAudioPlayer(item, "contribution-media-item audio-player");
+        applyMediaWidth(player, item);
+        return player;
+    }
+
     const figure = createElement("figure", "contribution-media-item");
+    applyMediaWidth(figure, item);
 
     if (EXPANDABLE_TYPES.includes(item.type)) {
         const frame = createElement("div", "contribution-media-frame");
@@ -180,14 +206,6 @@ function createMedia(item, onExpand) {
         if (embed) {
             figure.appendChild(embed);
         }
-    } else if (item.type === "audio") {
-        figure.classList.add("contribution-media-audio");
-
-        const audio = createElement("audio");
-        audio.src = item.src;
-        audio.controls = true;
-        audio.preload = "metadata";
-        figure.appendChild(audio);
     }
 
     if (item.caption) {
@@ -197,8 +215,9 @@ function createMedia(item, onExpand) {
     return figure;
 }
 
-export function createContributionModal(areas) {
+export function createContributionModal(areas, skillDefinitions = []) {
     let tabs = [];
+    let currentContribution = null;
 
     const dialog = createElement("dialog", "contribution-modal");
     const panel = createElement("div", "contribution-modal-panel");
@@ -214,16 +233,18 @@ export function createContributionModal(areas) {
 
     const body = createElement("div", "contribution-modal-body");
     const textColumn = createElement("div", "contribution-modal-text secondary-texts");
-    const tabTitle = createElement("h3", "contribution-modal-tab-title code-texts");
+    const tabTitle = createElement("h3", "contribution-modal-tab-title secondary-texts");
+    const tabSkills = createElement("div", "contribution-modal-skills");
     const textContent = createElement("div", "contribution-modal-content");
-    textColumn.append(tabTitle, textContent);
+    textColumn.append(tabTitle, tabSkills, textContent);
 
     const mediaColumn = createElement("div", "contribution-modal-media");
     body.append(textColumn, mediaColumn);
 
     const navigation = createStepNavigation(showTab, {
         previousLabel: "Previous tab",
-        nextLabel: "Next tab"
+        nextLabel: "Next tab",
+        showCounter: true
     });
 
     const footer = createElement("div", "contribution-modal-footer");
@@ -234,10 +255,18 @@ export function createContributionModal(areas) {
     panel.append(header, body, footer);
     dialog.append(panel, lightbox.element);
 
+    function stopMedia() {
+        mediaColumn.querySelectorAll("audio, video").forEach(element => element.pause());
+    }
+
     function showTab(index) {
         const tab = tabs[index];
 
-        tabTitle.textContent = `// ${tab.label}`;
+        tabTitle.textContent = tab.label;
+
+        const skillList = createSkillTags(getTabSkills(tab, currentContribution), skillDefinitions, areas);
+        tabSkills.replaceChildren(...(skillList ? [skillList] : []));
+        tabSkills.hidden = !skillList;
         textContent.replaceChildren(renderRichContent(tab.content ?? []));
         textColumn.scrollTop = 0;
         body.scrollTop = 0;
@@ -245,6 +274,7 @@ export function createContributionModal(areas) {
         const media = tab.media ?? [];
         const expandable = media.filter(item => EXPANDABLE_TYPES.includes(item.type));
 
+        stopMedia();
         mediaColumn.replaceChildren(...media.map(item =>
             createMedia(item, () => lightbox.open(expandable, expandable.indexOf(item)))
         ));
@@ -256,6 +286,7 @@ export function createContributionModal(areas) {
 
     function open(contribution) {
         tabs = getContributionTabs(contribution);
+        currentContribution = contribution;
 
         if (tabs.length === 0) {
             return;
@@ -297,6 +328,7 @@ export function createContributionModal(areas) {
 
     dialog.addEventListener("close", () => {
         lightbox.close();
+        stopMedia();
         mediaColumn.replaceChildren();
     });
 

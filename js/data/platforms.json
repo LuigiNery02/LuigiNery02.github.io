@@ -1,18 +1,22 @@
 [
   {
-    "id": "pc",
-    "name": "PC"
+    "id": "windows",
+    "name": "Windows",
+    "icon": "fa-brands fa-windows"
   },
   {
     "id": "android",
-    "name": "Android"
+    "name": "Android",
+    "icon": "fa-brands fa-android"
   },
   {
     "id": "web",
-    "name": "Web"
+    "name": "Web",
+    "icon": "fa-solid fa-globe"
   },
   {
     "id": "ios",
-    "name": "iOS"
+    "name": "iOS",
+    "icon": "fa-brands fa-apple"
   }
 ]

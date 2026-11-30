@@ -7,24 +7,27 @@
     "subtype": ""
   },
   "organization": {
-    "name": "LuigiGames"
+    "name": "Luigi Games"
   },
   "general": {
     "year": 2026,
     "status": "working",
     "technologies": [
       "unity",
-      "csharp"
+      "csharp",
+      "v-roid-studio",
+      "cubase",
+      "fmod"
     ],
     "platforms": [
-      "pc"
+      "windows"
     ],
     "genres": [
       "strategy"
     ],
     "teamSize": 1
   },
-  "order": 12,
+  "order": 13,
   "details": {
     "about": [],
     "contributions": [
@@ -32,15 +35,17 @@
         "title": "Character Controller",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Character Controller.",
         "tabs": [
           {
             "title": "Character State Machine",
+            "skills": [
+              "systems-programming",
+              "gameplay-programming",
+              "animation-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Character State Machine.",
+              "Explain the **purpose** of the Character State Machine.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -66,8 +71,12 @@
           },
           {
             "title": "Free State",
+            "skills": [
+              "gameplay-programming",
+              "animation-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Free State.",
+              "Explain the **purpose** of the Free State.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -112,8 +121,12 @@
           },
           {
             "title": "Attacking States",
+            "skills": [
+              "gameplay-programming",
+              "animation-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Free State.",
+              "Explain the **purpose** of the Free State.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -144,8 +157,12 @@
           },
           {
             "title": "Dodging State",
+            "skills": [
+              "gameplay-programming",
+              "animation-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Free State.",
+              "Explain the **purpose** of the Free State.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -162,8 +179,12 @@
           },
           {
             "title": "Blocking State",
+            "skills": [
+              "gameplay-programming",
+              "animation-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Free State.",
+              "Explain the **purpose** of the Free State.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -180,8 +201,12 @@
           },
           {
             "title": "Stunned State",
+            "skills": [
+              "gameplay-programming",
+              "animation-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Free State.",
+              "Explain the **purpose** of the Free State.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -198,8 +223,12 @@
           },
           {
             "title": "Parrying State",
+            "skills": [
+              "gameplay-programming",
+              "animation-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Free State.",
+              "Explain the **purpose** of the Free State.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -216,8 +245,12 @@
           },
           {
             "title": "Damage State",
+            "skills": [
+              "gameplay-programming",
+              "animation-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Free State.",
+              "Explain the **purpose** of the Free State.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -259,15 +292,16 @@
         "title": "Combat System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "[Placeholder] Developed a combat system.",
+        "summary": "Developed a combat system.",
         "tabs": [
           {
             "title": "Combo System",
+            "skills": [
+              "gameplay-programming",
+              "systems-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Combo System.",
+              "Explain the **purpose** of the Combo System.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -305,8 +339,12 @@
           },
           {
             "title": "Encounters",
+            "skills": [
+              "gameplay-programming",
+              "audio-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Encounters.",
+              "Explain the **purpose** of the Encounters.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -330,15 +368,16 @@
         "title": "Weapon System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Weapon System.",
         "tabs": [
           {
             "title": "Weapon System",
+            "skills": [
+              "gameplay-programming",
+              "systems-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Weapon System.",
+              "Explain the **purpose** of the Weapon System.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -359,18 +398,68 @@
         ]
       },
       {
+        "title": "FMOD",
+        "primaryArea": "programming",
+        "relatedAreas": [
+          "audio"
+        ],
+        "summary": "FMOD.",
+        "tabs": [
+          {
+            "title": "Battle Music",
+            "skills": [
+              "audio-programming"
+            ],
+            "content": [
+              "Explain the **purpose** of the Battle Music.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/beat-em-up-project/audio/fmod/FmodMusic.png"
+              }
+            ]
+          },
+          {
+            "title": "SFX",
+            "skills": [
+              "audio-programming"
+            ],
+            "content": [
+              "Explain the **purpose** of the SFX.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/audio/fmod/FmodSFX.mp4"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "title": "Enemy AI",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "[Placeholder] Developed Enemy AI.",
+        "summary": "Developed Enemy AI.",
         "tabs": [
           {
             "title": "Combo System",
+            "skills": [
+              "gameplay-programming",
+              "ai-programming",
+              "audio-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Enemy AI.",
+              "Explain the **purpose** of the Enemy AI.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -393,19 +482,19 @@
         "skills": [
           "gameplay-programming"
         ],
-        "summary": "[Placeholder] Developed Skill Tree.",
+        "summary": "Developed Skill Tree.",
         "tabs": [
           {
-            "title": "Combo System",
+            "title": "Skill Tree",
             "content": [
-              "[Placeholder] Explain the **purpose** of the Skill Tree.",
+              "Explain the **purpose** of the Skill Tree.",
               {
                 "type": "heading",
                 "text": "Implementation"
               }
             ],
             "media": [
-               {
+              {
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/skill-tree/SkillTree.mp4",
                 "autoplay": true
@@ -419,7 +508,7 @@
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
-          ""
+          "input-programming"
         ],
         "summary": "Player Input.",
         "tabs": []
@@ -429,64 +518,22 @@
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
-          "gameplay-programming"
+          "systems-programming"
         ],
         "summary": "Developed the Object Pooling."
-      },
-      {
-        "title": "FMOD",
-        "primaryArea": "audio",
-        "relatedAreas": [],
-        "skills": [
-          ""
-        ],
-        "summary": "FMOD.",
-        "tabs": [
-          {
-            "title": "Battle Music",
-            "content": [
-              "[Placeholder] Explain the **purpose** of the Battle Music.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "image",
-                "src": "assets/projects/beat-em-up-project/audio/fmod/FmodMusic.png"
-              }
-            ]
-          },
-          {
-            "title": "SFX",
-            "content": [
-              "[Placeholder] Explain the **purpose** of the SFX.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/beat-em-up-project/audio/fmod/FmodSFX.mp4"
-              }
-            ]
-          }
-        ]
       },
       {
         "title": "Game Music",
         "primaryArea": "audio",
         "relatedAreas": [],
         "skills": [
-          ""
+          "music-composition",
+          "music-production"
         ],
         "summary": "Developed the Game Music.",
         "links": [
           {
-            "label": "[Placeholder] Listen",
+            "label": "Listen",
             "href": "https://soundcloud.com/luiginery/sets/beat-em-up-project-soundtrack"
           }
         ]

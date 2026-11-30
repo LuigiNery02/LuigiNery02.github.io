@@ -1,31 +1,115 @@
 .skills-areas {
-    display: flex;
-    flex-direction: column;
-    gap: 64px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
     padding-inline: 20px;
     padding-block-end: 40px;
 }
 
-.skills-area-group {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
+.skills-nav {
+    align-self: start;
 }
 
-.skills-area-group-title {
-    margin: 0;
-    font-size: 28px;
+.skills-nav-title {
+    margin: 0 0 10px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
     color: var(--primary-color);
 }
 
-.skills-area-group-list {
+.skills-nav-list {
     display: flex;
     flex-direction: column;
-    gap: 40px;
+    gap: 4px;
+    margin: 0 0 24px;
+    padding: 0;
+    list-style: none;
+}
+
+.skills-nav-list:last-child {
+    margin-bottom: 0;
+}
+
+.skills-nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 15px;
+    color: var(--primary-color);
+    text-align: left;
+    background: none;
+    border: none;
+    border-left: 3px solid transparent;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.skills-nav-item::before {
+    content: "";
+    flex-shrink: 0;
+    width: 10px;
+    height: 10px;
+    background-color: var(--area-color);
+    border-radius: 2px;
+}
+
+.skills-nav-item:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.skills-nav-item-active {
+    font-weight: 600;
+    background-color: rgba(255, 255, 255, 0.08);
+    border-left-color: var(--area-color);
+}
+
+.skills-nav-name {
+    flex: 1;
+}
+
+.skills-nav-count {
+    font-size: 13px;
+    opacity: 0.6;
+}
+
+.skills-content {
+    min-width: 0;
+}
+
+.skills-content .skill-group[hidden] {
+    display: none;
+}
+
+.skills-areas .skill-section-title,
+.skills-areas .skill-group-count {
+    color: var(--primary-color);
 }
 
 .skills-areas .skill-group-cards {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
     gap: 20px;
+}
+
+@media (min-width: 805px) {
+    .skills-areas {
+        grid-template-columns: 260px 1fr;
+        gap: 40px;
+    }
+
+    .skills-nav {
+        position: sticky;
+        top: calc(var(--header-height) + 20px);
+    }
+}
+
+@media (min-width: 1201px) {
+    .skills-areas .skill-group-cards {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
 }

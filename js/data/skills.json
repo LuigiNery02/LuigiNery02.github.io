@@ -3,90 +3,429 @@
     "id": "gameplay-programming",
     "name": "Gameplay Programming",
     "area": "programming",
+    "icon": "assets/icons/code.svg",
     "order": 1,
-    "xp": { "enabled": true, "initialProjects": 1, "baseProjectsPerLevel": 2, "increasePerLevel": 1 }
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
   },
   {
-    "id": "systems-design",
-    "name": "Systems Design",
-    "area": "game-design",
+    "id": "ai-programming",
+    "name": "AI Programming",
+    "area": "programming",
+    "icon": "assets/icons/code.svg",
     "order": 1,
-    "xp": { "enabled": true, "initialProjects": 1, "baseProjectsPerLevel": 2, "increasePerLevel": 1 }
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
   },
   {
-    "id": "level-design",
-    "name": "Level Design",
-    "area": "game-design",
-    "order": 2,
-    "xp": { "enabled": true, "initialProjects": 1, "baseProjectsPerLevel": 2, "increasePerLevel": 1 }
-  },
-  {
-    "id": "narrative-design",
-    "name": "Narrative Design",
-    "area": "game-design",
-    "order": 3,
-    "xp": { "enabled": true, "initialProjects": 1, "baseProjectsPerLevel": 2, "increasePerLevel": 1 }
-  },
-  {
-    "id": "concept-art",
-    "name": "Concept Art",
-    "area": "art",
-    "subarea": "2d-art",
+    "id": "animation-programming",
+    "name": "Animation Programming",
+    "area": "programming",
+    "icon": "assets/icons/code.svg",
     "order": 1,
-    "xp": { "enabled": true, "initialProjects": 1, "baseProjectsPerLevel": 2, "increasePerLevel": 1 }
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
   },
   {
-    "id": "storyboard",
-    "name": "Storyboard",
-    "area": "art",
-    "subarea": "2d-art",
-    "order": 2,
-    "xp": { "enabled": true, "initialProjects": 1, "baseProjectsPerLevel": 2, "increasePerLevel": 1 }
+    "id": "ui-programming",
+    "name": "UI Programming",
+    "area": "programming",
+    "icon": "assets/icons/code.svg",
+    "order": 1,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "audio-programming",
+    "name": "Audio Programming",
+    "area": "programming",
+    "icon": "assets/icons/code.svg",
+    "order": 1,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "systems-programming",
+    "name": "Systems Programming",
+    "area": "programming",
+    "icon": "assets/icons/code.svg",
+    "order": 1,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "input-programming",
+    "name": "Input Programming",
+    "area": "programming",
+    "icon": "assets/icons/code.svg",
+    "order": 1,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
   },
   {
     "id": "3d-modeling",
     "name": "3D Modeling",
     "area": "art",
+    "icon": "assets/icons/3d-art.svg",
     "subarea": "3d-art",
     "order": 3,
-    "xp": { "enabled": true, "initialProjects": 1, "baseProjectsPerLevel": 2, "increasePerLevel": 1 }
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "retopology",
+    "name": "Retopology",
+    "area": "art",
+    "icon": "assets/icons/3d-art.svg",
+    "subarea": "3d-art",
+    "order": 3,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
   },
   {
     "id": "uv-mapping",
     "name": "UV Mapping",
     "area": "art",
+    "icon": "assets/icons/3d-art.svg",
     "subarea": "3d-art",
     "order": 4,
-    "xp": { "enabled": true, "initialProjects": 1, "baseProjectsPerLevel": 2, "increasePerLevel": 1 }
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
   },
   {
     "id": "texturing",
     "name": "Texturing",
     "area": "art",
+    "icon": "assets/icons/3d-art.svg",
     "subarea": "3d-art",
     "order": 5,
-    "xp": { "enabled": true, "initialProjects": 1, "baseProjectsPerLevel": 2, "increasePerLevel": 1 }
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
   },
   {
-    "id": "materials",
-    "name": "Materials",
+    "id": "sculpting",
+    "name": "Sculpting",
     "area": "art",
+    "icon": "assets/icons/3d-art.svg",
+    "subarea": "3d-art",
+    "order": 5,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "3d-character-art",
+    "name": "3D Character Art",
+    "area": "art",
+    "icon": "assets/icons/3d-art.svg",
+    "subarea": "3d-art",
+    "order": 5,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "3d-prop-art",
+    "name": "3D Prop Art",
+    "area": "art",
+    "icon": "assets/icons/3d-art.svg",
+    "subarea": "3d-art",
+    "order": 5,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "enviroment-art",
+    "name": "Environment Art",
+    "area": "art",
+    "icon": "assets/icons/3d-art.svg",
+    "subarea": "3d-art",
+    "order": 5,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "ui-art",
+    "name": "UI Art",
+    "area": "art",
+    "icon": "assets/icons/2d-art.svg",
+    "subarea": "2d-art",
+    "order": 1,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "digital-illustration",
+    "name": "Digital Illustration",
+    "area": "art",
+    "icon": "assets/icons/2d-art.svg",
+    "subarea": "2d-art",
+    "order": 2,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "visual-effects",
+    "name": "Visual Effects",
+    "area": "art",
+    "icon": "assets/icons/3d-art.svg",
     "subarea": "3d-art",
     "order": 6,
-    "xp": { "enabled": true, "initialProjects": 1, "baseProjectsPerLevel": 2, "increasePerLevel": 1 }
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
   },
   {
-    "id": "trailer-editing",
-    "name": "Trailer Editing",
-    "area": "video-editing",
-    "order": 1,
-    "xp": { "enabled": false }
+    "id": "art-direction",
+    "name": "Art Direction",
+    "area": "art",
+    "icon": "assets/icons/art.svg",
+    "subarea": "",
+    "order": 6,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "technical-art",
+    "name": "Technical Art",
+    "area": "art",
+    "icon": "assets/icons/art.svg",
+    "subarea": "",
+    "order": 6,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "music-composition",
+    "name": "Music Composition",
+    "area": "audio",
+    "icon": "assets/icons/audio.svg",
+    "order": 7,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "music-production",
+    "name": "Music Production",
+    "icon": "assets/icons/audio.svg",
+    "area": "audio",
+    "order": 8,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "sound-effects",
+    "name": "Sound Effects",
+    "area": "audio",
+    "icon": "assets/icons/audio.svg",
+    "order": 8,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "level-design",
+    "name": "Level Design",
+    "area": "game-design",
+    "icon": "assets/icons/game-design.svg",
+    "order": 2,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "narrative-design",
+    "name": "Narrative Design",
+    "area": "game-design",
+    "icon": "assets/icons/game-design.svg",
+    "order": 3,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "gameplay-design",
+    "name": "Gameplay Design",
+    "area": "game-design",
+    "icon": "assets/icons/game-design.svg",
+    "order": 3,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "rigging",
+    "name": "Rigging",
+    "area": "animation",
+    "icon": "assets/icons/animation.svg",
+    "order": 3,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "weight-painting",
+    "name": "Weight Painting",
+    "area": "animation",
+    "icon": "assets/icons/animation.svg",
+    "order": 3,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "character-animation",
+    "name": "Character Animation",
+    "area": "animation",
+    "icon": "assets/icons/animation.svg",
+    "order": 3,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "3d-animation",
+    "name": "3D Animation",
+    "area": "animation",
+    "icon": "assets/icons/animation.svg",
+    "order": 3,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "publishing",
+    "name": "Publishing",
+    "area": "production",
+    "icon": "assets/icons/production.svg",
+    "order": 3,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
   },
   {
     "id": "frontend-development",
     "name": "Frontend Development",
     "area": "web-development",
+    "icon": "assets/icons/web-development.svg",
     "order": 1,
-    "xp": { "enabled": false }
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
   }
 ]

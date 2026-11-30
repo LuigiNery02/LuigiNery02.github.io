@@ -31,7 +31,11 @@
         grid-column: 2;
         grid-row: 1;
         position: sticky;
-        top: 20px;
+        top: calc(var(--header-height) + 20px);
+        max-height: calc(100vh - var(--header-height) - 40px);
+        max-height: calc(100svh - var(--header-height) - 40px);
+        overflow-y: auto;
+        scrollbar-width: thin;
     }
 
     .projects-results {

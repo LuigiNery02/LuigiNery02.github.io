@@ -1,4 +1,4 @@
-const monthFormatter = new Intl.DateTimeFormat("en", { month: "short", year: "numeric" });
+const monthFormatter = new Intl.DateTimeFormat("en", { month: "long", year: "numeric" });
 
 function parseMonth(value) {
     const [year, month] = value.split("-").map(Number);
@@ -18,16 +18,20 @@ function formatPeriod(experience) {
     const parts = [];
 
     if (years > 0) {
-        parts.push(`${years} ${years === 1 ? "yr" : "yrs"}`);
+        parts.push(`${years} ${years === 1 ? "year" : "years"}`);
     }
 
     if (remainingMonths > 0) {
-        parts.push(`${remainingMonths} ${remainingMonths === 1 ? "mo" : "mos"}`);
+        parts.push(`${remainingMonths} ${remainingMonths === 1 ? "month" : "months"}`);
     }
 
     const endLabel = experience.end ? monthFormatter.format(end) : "Present";
 
-    return `${monthFormatter.format(start)} – ${endLabel} · ${parts.join(" ")}`;
+    return `${monthFormatter.format(start)} – ${endLabel} · ${parts.join(" and ")}`;
+}
+
+function formatRole(role) {
+    return Array.isArray(role) ? role.join(" / ") : role;
 }
 
 function createElement(tag, className, text) {
@@ -47,33 +51,34 @@ function createElement(tag, className, text) {
 function createPreview() {
     const preview = createElement("div", "experience-preview");
 
-    const imageContainer = createElement("div", "experience-preview-image");
+    const imageContainer = createElement("a", "experience-preview-image");
     const image = createElement("img");
     imageContainer.appendChild(image);
 
     const title = createElement("h3", "experience-preview-title title-texts");
     const meta = createElement("p", "experience-preview-meta secondary-texts");
-    const period = createElement("p", "experience-preview-period code-texts");
+    const period = createElement("p", "experience-preview-period secondary-texts");
     const summary = createElement("p", "experience-preview-summary secondary-texts");
 
-    const link = createElement("a", "experience-preview-link code-texts", "// View project");
-    link.hidden = true;
-
-    preview.append(imageContainer, title, meta, period, summary, link);
+    preview.append(imageContainer, title, meta, period, summary);
 
     function show(experience) {
         image.src = experience.image;
         image.alt = experience.project;
         title.textContent = experience.project;
-        meta.textContent = `${experience.role} · ${experience.organization}`;
+        meta.textContent = [formatRole(experience.role), experience.type, experience.organization]
+            .filter(Boolean)
+            .join(" · ");
         period.textContent = formatPeriod(experience);
         summary.textContent = experience.summary ?? "";
         summary.hidden = !experience.summary;
 
-        link.hidden = !experience.projectId;
-
         if (experience.projectId) {
-            link.href = `project.html?id=${experience.projectId}`;
+            imageContainer.href = `project.html?id=${experience.projectId}`;
+            imageContainer.setAttribute("aria-label", `View ${experience.project}`);
+        } else {
+            imageContainer.removeAttribute("href");
+            imageContainer.removeAttribute("aria-label");
         }
     }
 
@@ -100,7 +105,7 @@ export function createExperienceTimeline(experiences, areas) {
             entry.style.setProperty("--accent-color", area.color);
         }
 
-        const yearLabel = createElement("span", "experience-year code-texts", year === previousYear ? "" : year);
+        const yearLabel = createElement("span", "experience-year secondary-texts", year === previousYear ? "" : year);
         previousYear = year;
 
         const button = createElement("button", "experience-entry-button");
@@ -108,12 +113,15 @@ export function createExperienceTimeline(experiences, areas) {
         button.setAttribute("aria-pressed", "false");
 
         button.append(
-            createElement("span", "experience-entry-type code-texts", `${experience.type} · ${experience.organization}`),
+            createElement("span", "experience-entry-type secondary-texts", `${experience.type} · ${experience.organization}`),
             createElement("span", "experience-entry-title secondary-texts", experience.project),
-            createElement("span", "experience-entry-detail secondary-texts", experience.role)
+            createElement("span", "experience-entry-detail secondary-texts", formatRole(experience.role))
         );
 
-        button.addEventListener("click", () => select(entries.indexOf(entry)));
+        const selectEntry = () => select(entries.indexOf(entry));
+        button.addEventListener("mouseenter", selectEntry);
+        button.addEventListener("focus", selectEntry);
+        button.addEventListener("click", selectEntry);
 
         entry.append(yearLabel, button);
         timeline.appendChild(entry);

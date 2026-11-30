@@ -1,36 +1,32 @@
 [
   {
-    "id": "example-experience-3",
-    "project": "[Example] Project Name",
-    "organization": "[Example] Studio C",
-    "role": "Gameplay Programmer",
-    "type": "Full-time",
-    "start": "2024-11",
-    "end": null,
-    "area": "programming",
-    "image": "assets/projects/nova-heights/cover.png"
-  },
-  {
-    "id": "example-experience-2",
-    "project": "[Example] Another Project",
-    "organization": "[Example] Studio B",
-    "role": "Technical Sound Designer",
+    "id": "legion-setup-auto-battle",
+    "project": "Legion Setup: Auto Battle",
+    "organization": "New Art Studios",
+    "role": [
+      "Game Developer",
+      "Programmer"
+    ],
     "type": "Freelance",
-    "start": "2024-08",
-    "end": "2024-12",
-    "area": "audio",
-    "image": "assets/projects/nova-heights/cover.png"
+    "start": "2026-03",
+    "end": "2026-10",
+    "area": "programming",
+    "image": "assets/projects/legion-setup-auto-battle/cover.jpg",
+    "projectId": "legion-setup-auto-battle"
   },
   {
-    "id": "example-experience-1",
-    "project": "Nova Heights",
-    "organization": "Universidade Anhembi Morumbi",
-    "role": "Programmer",
-    "type": "Academic",
-    "start": "2023-02",
-    "end": "2024-06",
+    "id": "afk-game-vertical-slice",
+    "project": "AFK Game (Vertical Slice)",
+    "organization": "New Art Studios",
+    "role": [
+      "Game Developer",
+      "Programmer"
+    ],
+    "type": "Freelance",
+    "start": "2025-04",
+    "end": "2025-11",
     "area": "programming",
-    "image": "assets/projects/nova-heights/cover.png",
-    "projectId": "nova-heights"
+    "image": "assets/projects/afk-game-vertical-slice/cover.png",
+    "projectId": "afk-game-vertical-slice"
   }
 ]

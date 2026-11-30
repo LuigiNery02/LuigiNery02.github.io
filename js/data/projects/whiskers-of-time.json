@@ -1,0 +1,61 @@
+{
+  "id": "whiskers-of-time",
+  "title": "Whiskers of Time",
+  "cover": "assets/projects/whiskers-of-time/cover.jpg",
+  "classification": {
+    "type": "academic",
+    "subtype": ""
+  },
+  "organization": {
+    "name": "Silent Bird Studios"
+  },
+  "general": {
+    "year": 2021,
+    "status": "completed",
+    "technologies": [
+      "unity", "csharp", "musescore"
+    ],
+    "platforms": [
+      "android"
+    ],
+    "genres": [
+      "puzzle"
+    ],
+    "teamSize": 4
+  },
+  "order": 12,
+  "details": {
+    "about": [],
+    "contributions": [
+      {
+        "title": "Character Controller",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming"
+        ],
+        "summary": "Developed the Character Controller."
+      },
+      {
+        "title": "Game Music",
+        "primaryArea": "audio",
+        "relatedAreas": [],
+        "skills": [
+          "music-composition",
+          "music-production"
+        ],
+        "summary": "Developed all the Game Music.",
+        "links": [
+          {
+            "label": "Listen to all songs",
+            "href": "https://soundcloud.com/luiginery/sets/whiskers-of-time-game-soundtrack"
+          }
+        ]
+      }
+    ],
+    "learnings": [
+    ]
+  },
+  "gallery": [
+  ]
+}

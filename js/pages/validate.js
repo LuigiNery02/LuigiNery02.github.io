@@ -81,6 +81,8 @@ function checkReferences(file, ids, list, description) {
     });
 }
 
+const MEDIA_WIDTHS = ["1/4", "1/3", "1/2", "2/3", "3/4", "full"];
+
 function checkMedia(file, items, description) {
     if (!Array.isArray(items)) {
         error(file, `${description} must be a list.`);
@@ -89,6 +91,14 @@ function checkMedia(file, items, description) {
 
     items.forEach((item, index) => {
         const label = `${description} #${index + 1}`;
+
+        if (item.width !== undefined && !MEDIA_WIDTHS.includes(item.width)) {
+            error(file, `${label}: "width" must be one of ${MEDIA_WIDTHS.map(width => `"${width}"`).join(", ")}.`);
+        }
+
+        if (item.border !== undefined && typeof item.border !== "boolean") {
+            error(file, `${label}: "border" must be true or false.`);
+        }
 
         if (EMBED_TYPES.includes(item.type)) {
             const service = item.type === "youtube" ? "YouTube" : "Sketchfab";
@@ -184,6 +194,10 @@ function checkContribution(file, contribution, index, areas, skillDefinitions) {
                     error(file, `${tabLabel}: "title" is required.`);
                 }
 
+                if (tab.skills !== undefined) {
+                    checkReferences(file, tab.skills, skillDefinitions, `${tabLabel} skills (skills.json)`);
+                }
+
                 if (tab.content !== undefined && !Array.isArray(tab.content)) {
                     error(file, `${tabLabel}: "content" must be a list.`);
                 }
@@ -207,6 +221,10 @@ function checkProject(file, project, indexEntry, collection, data) {
 
     if (!isText(project.title)) {
         error(file, `"title" is required.`);
+    }
+
+    if (project.cardTitle !== undefined && !isText(project.cardTitle)) {
+        error(file, `"cardTitle" must be a text.`);
     }
 
     checkFile(file, project.cover, "Cover");
@@ -266,6 +284,14 @@ function checkProject(file, project, indexEntry, collection, data) {
         warning(file, `"order" is ${project.order} but the index has ${indexEntry.order}.`);
     }
 
+    const organizationIcon = project.organization?.icon;
+
+    if (organizationIcon !== undefined && !isText(organizationIcon)) {
+        error(file, `"organization.icon" must be an image path or a Font Awesome class.`);
+    } else if (organizationIcon?.includes("/")) {
+        checkFile(file, organizationIcon, "Organization icon");
+    }
+
     const details = project.details ?? {};
 
     ["about", "contributions", "learnings"].forEach(key => {
@@ -277,6 +303,26 @@ function checkProject(file, project, indexEntry, collection, data) {
     (details.contributions ?? []).forEach((contribution, index) => {
         checkContribution(file, contribution, index, data.areas, data.skillDefinitions);
     });
+
+    if (details.areaOverviews !== undefined) {
+        if (typeof details.areaOverviews !== "object" || Array.isArray(details.areaOverviews)) {
+            error(file, `"details.areaOverviews" must be an object with area ids as keys.`);
+        } else {
+            const usedAreas = new Set((details.contributions ?? []).map(contribution => contribution.primaryArea));
+
+            Object.entries(details.areaOverviews).forEach(([areaId, content]) => {
+                if (!data.areas.some(area => area.id === areaId)) {
+                    error(file, `areaOverviews: area "${areaId}" does not exist in areas.json.`);
+                } else if (!usedAreas.has(areaId)) {
+                    warning(file, `areaOverviews: no contribution has "${areaId}" as primaryArea, so this text will not be shown.`);
+                }
+
+                if (typeof content !== "string" && !Array.isArray(content)) {
+                    error(file, `areaOverviews.${areaId} must be a text or a list.`);
+                }
+            });
+        }
+    }
 
     if (!Array.isArray(project.gallery)) {
         error(file, `"gallery" must be a list (use [] when empty).`);
@@ -339,6 +385,18 @@ function checkTechnologies(technologies, areas) {
             error(file, `${label}: area "${technology.area}" does not exist in areas.json.`);
         }
 
+        if (technology.subareas !== undefined && !Array.isArray(technology.subareas)) {
+            error(file, `${label}: "subareas" must be a list of area ids.`);
+        }
+
+        (technology.subareas ?? []).forEach(areaId => {
+            if (!areas.some(area => area.id === areaId)) {
+                error(file, `${label}: subarea "${areaId}" does not exist in areas.json.`);
+            } else if (areaId === technology.area) {
+                warning(file, `${label}: subarea "${areaId}" is already the main area.`);
+            }
+        });
+
         if (technology.icon) {
             checkFile(file, technology.icon, `${label} icon`);
         }
@@ -388,7 +446,9 @@ function checkSkillDefinitions(skillDefinitions, areas, technologies) {
             error(file, `${label}: subarea "${skill.subarea}" does not exist in the "${area.id}" area.`);
         }
 
-        if (skill.icon) {
+        if (skill.icon !== undefined && typeof skill.icon !== "string") {
+            error(file, `${label}: icon must be text (an image path or a Font Awesome class).`);
+        } else if (skill.icon?.includes("/")) {
             checkFile(file, skill.icon, `${label} icon`);
         }
 
@@ -423,6 +483,18 @@ function checkAreas(areas, areaGroups) {
 
             if (!isText(subarea.name)) {
                 error(file, `Area "${area.id}": subarea "${subarea.id}" needs a "name".`);
+            }
+        });
+
+        (area.links ?? []).forEach((link, index) => {
+            const label = `Area "${area.id}" link #${index + 1}`;
+
+            if (!isText(link.name)) {
+                error(file, `${label}: "name" is required.`);
+            }
+
+            if (!isSafeUrl(link.url)) {
+                error(file, `${label}: "url" must be a valid link, like https://...`);
             }
         });
     });
@@ -466,11 +538,17 @@ function checkExperience(experience, projectsIndex, sideProjectsIndex, areas) {
     experience.forEach((item, index) => {
         const label = `Experience #${index + 1}${item.project ? ` ("${item.project}")` : ""}`;
 
-        ["project", "organization", "role", "type"].forEach(key => {
+        ["project", "organization", "type"].forEach(key => {
             if (!isText(item[key])) {
                 error(file, `${label}: "${key}" is required.`);
             }
         });
+
+        const roles = Array.isArray(item.role) ? item.role : [item.role];
+
+        if (roles.length === 0 || !roles.every(isText)) {
+            error(file, `${label}: "role" must be a text or a list of texts.`);
+        }
 
         if (!MONTH_PATTERN.test(item.start ?? "")) {
             error(file, `${label}: "start" must be "YYYY-MM".`);
@@ -507,17 +585,47 @@ function checkAbout(about) {
         }
     });
 
-    (about.contacts ?? []).forEach((contact, index) => {
-        ["label", "value", "href"].forEach(key => {
-            if (!isText(contact[key])) {
-                error(file, `Contact #${index + 1}: "${key}" is required.`);
+    const groupIds = new Set();
+
+    (about.linkGroups ?? []).forEach((group, index) => {
+        ["id", "title"].forEach(key => {
+            if (!isText(group[key])) {
+                error(file, `Link group #${index + 1}: "${key}" is required.`);
             }
         });
+
+        if (groupIds.has(group.id)) {
+            error(file, `Link group "${group.id}" is duplicated.`);
+        }
+
+        groupIds.add(group.id);
     });
 
-    if (about.resume?.href) {
-        checkFile(file, about.resume.href, "Resume");
-    }
+    (about.links ?? []).forEach((link, index) => {
+        const label = `Link #${index + 1}${isText(link.label) ? ` (${link.label})` : ""}`;
+
+        ["label", "value", "href", "group"].forEach(key => {
+            if (!isText(link[key])) {
+                error(file, `${label}: "${key}" is required.`);
+            }
+        });
+
+        if (isText(link.group) && !groupIds.has(link.group)) {
+            error(file, `${label}: group "${link.group}" does not exist in linkGroups (it will not be shown).`);
+        }
+    });
+
+    (about.resume?.files ?? []).forEach((resumeFile, index) => {
+        if (!isText(resumeFile.label)) {
+            error(file, `Resume file #${index + 1}: "label" is required.`);
+        }
+
+        if (!isText(resumeFile.href)) {
+            error(file, `Resume file #${index + 1}: "href" is required.`);
+        } else {
+            checkFile(file, resumeFile.href, `Resume ${resumeFile.label ?? index + 1}`);
+        }
+    });
 }
 
 function findPlaceholders(file, value, path = "") {

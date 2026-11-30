@@ -13,19 +13,22 @@ import "../components/navigation.js";
 import "../systems/particles.js";
 import "../systems/image-fallback.js";
 
-function createMoreCard(href, label) {
+const HOME_SKILL_COUNT = 7;
+
+function createMoreCard(href, label, className = "project-card") {
     const moreCard = document.createElement("article");
-    moreCard.classList.add("project-card", "project-card-more");
+    moreCard.classList.add(className, "project-card-more");
 
     const moreLink = document.createElement("a");
     moreLink.href = href;
     moreLink.setAttribute("aria-label", label);
+    moreLink.title = label;
 
-    const plusIcon = document.createElement("span");
-    plusIcon.classList.add("project-card-more-icon");
-    plusIcon.textContent = "+";
+    const icon = document.createElement("i");
+    icon.className = "fa-solid fa-square-arrow-up-right project-card-more-icon";
+    icon.setAttribute("aria-hidden", "true");
 
-    moreLink.appendChild(plusIcon);
+    moreLink.appendChild(icon);
     moreCard.appendChild(moreLink);
 
     return moreCard;
@@ -46,17 +49,18 @@ function renderCards(container, projects, technologies, areas, featuredId) {
 function renderSkillsOverview(container, selection, skills, areas) {
     [...areas]
         .sort((a, b) => a.order - b.order)
-        .forEach(area => {
+        .flatMap(area =>
             (selection[area.id] ?? [])
                 .map(id => skills.find(skill => skill.id === id))
                 .filter(Boolean)
-                .forEach(skill => {
-                    const skillArea = areas.find(item => item.id === skill.area) ?? area;
-                    container.appendChild(
-                        createSkillCard(skill, { area: skillArea, label: getSkillLabel(skill, skillArea) })
-                    );
-                });
+                .map(skill => ({ skill, area: areas.find(item => item.id === skill.area) ?? area }))
+        )
+        .slice(0, HOME_SKILL_COUNT)
+        .forEach(({ skill, area }) => {
+            container.appendChild(createSkillCard(skill, { area, label: getSkillLabel(skill, area) }));
         });
+
+    container.appendChild(createMoreCard("skills.html", "Explore all skills", "skill-card"));
 }
 
 async function initializeHome() {

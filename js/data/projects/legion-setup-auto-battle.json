@@ -1,6 +1,7 @@
 {
   "id": "legion-setup-auto-battle",
   "title": "Legion Setup: Auto Battle",
+  "cardTitle": "Legion Setup:\nAuto Battle",
   "cover": "assets/projects/legion-setup-auto-battle/cover.jpg",
   "classification": {
     "type": "professional",
@@ -19,7 +20,7 @@
       "substance-painter"
     ],
     "platforms": [
-      "pc"
+      "windows"
     ],
     "genres": [
       "strategy"
@@ -29,23 +30,30 @@
   "order": 1,
   "details": {
     "about": [
-      "[Placeholder] Legion Setup: Auto Battle is a 3D strategy RPG developed as a freelance project for New Art Studio, by a team of 4 people.",
-      "[Placeholder] Describe here the premise of the game, its main mechanics and what makes it unique."
+      "Legion Setup: Auto Battle is a 3D strategy RPG developed as a freelance project for New Art Studio, by a team of 4 people.",
+      "Describe here the premise of the game, its main mechanics and what makes it unique."
     ],
+    "areaOverviews": {
+      "programming": [
+        "Texto sobre meu trabalho de programação neste projeto..."
+      ],
+      "art": "Também aceita um texto simples."
+    },
     "contributions": [
       {
         "title": "Combat System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "[Placeholder] Developed a combat system.",
+        "summary": "Developed a combat system.",
         "tabs": [
           {
             "title": "Character AI",
+            "skills": [
+              "ai-programming",
+              "animation-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Character AI.",
+              "Explain the **purpose** of the Character AI.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -72,8 +80,11 @@
           },
           {
             "title": "Stamina System",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Stamina System.",
+              "Explain the **purpose** of the Stamina System.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -90,8 +101,11 @@
           },
           {
             "title": "Damage System",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Damage System.",
+              "Explain the **purpose** of the Damage System.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -117,8 +131,11 @@
           },
           {
             "title": "Fatigue System",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Fatigue System.",
+              "Explain the **purpose** of the Fatigue System.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -135,8 +152,11 @@
           },
           {
             "title": "Battle Speed System",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Battle Speed System.",
+              "Explain the **purpose** of the Battle Speed System.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -154,18 +174,19 @@
         ]
       },
       {
-        "title": "[Placeholder] Item Effect System",
+        "title": "Item Effect System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "[Placeholder] Developed a Item Effect System",
+        "summary": "Developed a Item Effect System",
         "tabs": [
           {
             "title": "Item Effect System",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Item Effect System.",
+              "Explain the **purpose** of the Item Effect System.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -186,18 +207,18 @@
         ]
       },
       {
-        "title": "[Placeholder] Character System",
+        "title": "Character System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "[Placeholder] Developed a Character System",
+        "summary": "Developed a Character System",
         "tabs": [
           {
             "title": "Character Data System",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Character Data System.",
+              "Explain the **purpose** of the Character Data System.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -217,8 +238,12 @@
           },
           {
             "title": "Character Skin Controller",
+            "skills": [
+              "animation-programming",
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Character Skin Controller.",
+              "Explain the **purpose** of the Character Skin Controller.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -242,18 +267,21 @@
         ]
       },
       {
-        "title": "[Placeholder] Battle Audio System",
+        "title": "Battle Audio System",
         "primaryArea": "programming",
-        "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
+        "relatedAreas": [
+          "audio"
         ],
-        "summary": "[Placeholder] Developed a Battle Audio System",
+        "summary": "Developed a Battle Audio System",
         "tabs": [
           {
             "title": "Battle Audio System",
+            "skills": [
+              "audio-programming",
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Battle Audio System.",
+              "Explain the **purpose** of the Battle Audio System.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -284,18 +312,19 @@
         ]
       },
       {
-        "title": "[Placeholder] Status Effect System",
+        "title": "Status Effect System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "[Placeholder] Developed a Status Effect System",
+        "summary": "Developed a Status Effect System",
         "tabs": [
           {
             "title": "Status Effect System",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Status Effect System.",
+              "Explain the **purpose** of the Status Effect System.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -309,25 +338,27 @@
                 "type": "video",
                 "src": "assets/projects/legion-setup-auto-battle/status-effect-system/StatusEffectSystem1.mp4",
                 "autoplay": true,
-                "caption": "[Placeholder] Status Effect System"
+                "caption": "Status Effect System"
               }
             ]
           }
         ]
       },
       {
-        "title": "[Placeholder] Battle Feedback System",
+        "title": "Battle Feedback System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "[Placeholder] Developed a Battle Feedback System",
+        "summary": "Developed a Battle Feedback System",
         "tabs": [
           {
             "title": "Battle Feedback System",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming",
+              "audio-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Battle Feedback System.",
+              "Explain the **purpose** of the Battle Feedback System.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -352,26 +383,26 @@
                 "type": "video",
                 "src": "assets/projects/legion-setup-auto-battle/battle-feedback-system/BattleFeedbackSystem1.mp4",
                 "autoplay": true,
-                "caption": "[Placeholder] Battle Feedback System"
+                "caption": "Battle Feedback System"
               }
             ]
           }
         ]
       },
       {
-        "title": "[Placeholder] Data-Driven Item & Effect Architecture",
+        "title": "Data-Driven Item & Effect Architecture",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming",
-          "systems-programming"
-        ],
-        "summary": "[Placeholder] Developed a Data-Driven Item & Effect Architecture",
+        "summary": "Developed a Data-Driven Item & Effect Architecture",
         "tabs": [
           {
             "title": "Data-Driven Item & Effect Architecture",
+            "skills": [
+              "systems-programming",
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Data-Driven Item & Effect Architecture.",
+              "Explain the **purpose** of the Data-Driven Item & Effect Architecture.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -384,31 +415,32 @@
               {
                 "type": "image",
                 "src": "assets/projects/legion-setup-auto-battle/data-driven-system/DataDrivenSystem1.png",
-                "caption": "[Placeholder] Data-Driven Item & Effect Architecture"
+                "caption": "Data-Driven Item & Effect Architecture"
               },
               {
                 "type": "video",
                 "src": "assets/projects/legion-setup-auto-battle/data-driven-system/DataDrivenSystem2.mp4",
                 "autoplay": true,
-                "caption": "[Placeholder] Data-Driven Item & Effect Architecture"
+                "caption": "Data-Driven Item & Effect Architecture"
               }
             ]
           }
         ]
       },
       {
-        "title": "[Placeholder] Store System",
+        "title": "Store System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "[Placeholder] Developed a store system.",
+        "summary": "Developed a store system.",
         "tabs": [
           {
             "title": "Store System",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the store system.",
+              "Explain the **purpose** of the store system.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -444,18 +476,19 @@
         ]
       },
       {
-        "title": "[Placeholder] Equipment System",
+        "title": "Equipment System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "[Placeholder] Developed a equipment system.",
+        "summary": "Developed a equipment system.",
         "tabs": [
           {
             "title": "Equipment System",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the equipment system.",
+              "Explain the **purpose** of the equipment system.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -475,25 +508,26 @@
                 "type": "video",
                 "src": "assets/projects/legion-setup-auto-battle/equipment-system/EquipmentSystem.mp4",
                 "autoplay": true,
-                "caption": "[Placeholder] store system"
+                "caption": "store system"
               }
             ]
           }
         ]
       },
       {
-        "title": "[Placeholder] Tooltip System",
+        "title": "Tooltip System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "[Placeholder] Developed a tooltip system.",
+        "summary": "Developed a tooltip system.",
         "tabs": [
           {
             "title": "Tooltip System",
+            "skills": [
+              "ui-programming",
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the tooltip system.",
+              "Explain the **purpose** of the tooltip system.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -504,25 +538,26 @@
                 "type": "video",
                 "src": "assets/projects/legion-setup-auto-battle/tooltip-system/TooltipSystem.mp4",
                 "autoplay": true,
-                "caption": "[Placeholder] store system"
+                "caption": "store system"
               }
             ]
           }
         ]
       },
       {
-        "title": "[Placeholder] Forging System",
+        "title": "Item Forging System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "[Placeholder] Developed a forging system.",
+        "summary": "Developed a forging system.",
         "tabs": [
           {
             "title": "Forging System",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the forging system.",
+              "Explain the **purpose** of the forging system.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -536,25 +571,26 @@
                 "type": "video",
                 "src": "assets/projects/legion-setup-auto-battle/forging-system/ForgingSystem.mp4",
                 "autoplay": true,
-                "caption": "[Placeholder] store system"
+                "caption": "forging system"
               }
             ]
           }
         ]
       },
       {
-        "title": "[Placeholder] Grid System",
+        "title": "Grid System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "[Placeholder] Developed a grid system.",
+        "summary": "Developed a grid system.",
         "tabs": [
           {
             "title": "Grid System",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the grid system.",
+              "Explain the **purpose** of the grid system.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -568,7 +604,7 @@
                 "type": "video",
                 "src": "assets/projects/legion-setup-auto-battle/grid-system/GridSystem.mp4",
                 "autoplay": true,
-                "caption": "[Placeholder] store system"
+                "caption": "grid system"
               }
             ]
           }
@@ -578,15 +614,15 @@
         "title": "Round System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "[Placeholder] Developed a Round system.",
+        "summary": "Developed a Round system.",
         "tabs": [
           {
             "title": "Round System",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Round system.",
+              "Explain the **purpose** of the Round system.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -604,18 +640,19 @@
         ]
       },
       {
-        "title": "[Placeholder] Inventory System",
+        "title": "Inventory System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "[Placeholder] Developed the inventory system.",
+        "summary": "Developed the inventory system.",
         "tabs": [
           {
             "title": "Inventory System",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the inventory system.",
+              "Explain the **purpose** of the inventory system.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -626,18 +663,19 @@
         ]
       },
       {
-        "title": "[Placeholder] Input Drag System",
+        "title": "Input Drag System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "[Placeholder] Developed the input drag system.",
+        "summary": "Developed the input drag system.",
         "tabs": [
           {
             "title": "Input Drag System",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the input drag system.",
+              "Explain the **purpose** of the input drag system.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -655,9 +693,6 @@
           "art",
           "audio"
         ],
-        "skills": [
-          "engine-integration"
-        ],
         "summary": "Responsible for assembling and integrating the game's components in Unity."
       },
       {
@@ -669,22 +704,24 @@
         "skills": [
           "audio-programming"
         ],
-        "summary": "[Placeholder] Implementation of Audio Mixer."
+        "summary": "Implementation of Audio Mixer."
       },
       {
         "title": "Battle Arena",
         "primaryArea": "art",
         "relatedAreas": [],
-        "skills": [
-          "modeling",
-          "texturing"
-        ],
-        "summary": "[Placeholder] Created Battle Arena.",
+        "summary": "Created Battle Arena.",
         "tabs": [
           {
             "title": "Battle Arena",
+            "skills": [
+              "3d-modeling",
+              "uv-mapping",
+              "texturing",
+              "enviroment-art"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Battle Arena.",
+              "Explain the **purpose** of the Battle Arena.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -707,31 +744,17 @@
         ]
       },
       {
-        "title": "Lightning Setup",
-        "primaryArea": "art",
-        "relatedAreas": [
-          ""
-        ],
-        "skills": [
-          ""
-        ],
-        "summary": "Lightning Setup."
-      },
-      {
         "title": "Post-Processing Setup",
         "primaryArea": "art",
         "relatedAreas": [
           ""
         ],
-        "skills": [
-          ""
-        ],
-        "summary": "Post-Processing Setup"
+        "summary": "Post-Processing and Lightning Setup"
       }
     ],
     "learnings": [
-      "[Placeholder] Working with version control in a team of 8 people.",
-      "[Placeholder] Structuring gameplay code to be reused across levels."
+      "Working with version control in a team of 8 people.",
+      "Structuring gameplay code to be reused across levels."
     ]
   },
   "gallery": [
@@ -743,27 +766,27 @@
     {
       "type": "image",
       "src": "assets/projects/legion-setup-auto-battle/screenshot/Screenshot1.png",
-      "caption": "[Placeholder] Screenshot 1"
+      "caption": "Screenshot 1"
     },
     {
       "type": "image",
       "src": "assets/projects/legion-setup-auto-battle/screenshot/Screenshot2.png",
-      "caption": "[Placeholder] Screenshot 2"
+      "caption": "Screenshot 2"
     },
     {
       "type": "image",
       "src": "assets/projects/legion-setup-auto-battle/screenshot/Screenshot3.png",
-      "caption": "[Placeholder] Screenshot 3"
+      "caption": "Screenshot 3"
     },
     {
       "type": "image",
       "src": "assets/projects/legion-setup-auto-battle/screenshot/Screenshot4.png",
-      "caption": "[Placeholder] Screenshot 3"
+      "caption": "Screenshot 3"
     },
     {
       "type": "image",
       "src": "assets/projects/legion-setup-auto-battle/screenshot/Screenshot5.png",
-      "caption": "[Placeholder] Screenshot 3"
+      "caption": "Screenshot 3"
     }
   ]
 }

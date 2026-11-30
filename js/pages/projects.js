@@ -3,7 +3,8 @@ import {
     loadTechnologies,
     loadAreas,
     loadPlatforms,
-    loadSkillDefinitions
+    loadSkillDefinitions,
+    loadStores
 } from "../systems/data-loader.js";
 import { getProjectAreas, getProjectSkills, isProjectPlayable } from "../systems/project-data.js";
 import { createProjectCard } from "../components/project-card.js";
@@ -35,8 +36,21 @@ function buildOptions(projects, getValues, source) {
         .map(item => ({
             id: item.id,
             name: item.name,
+            area: item.area,
             count: counts.get(item.id)
         }));
+}
+
+function buildSections(options, areas) {
+    return [...areas]
+        .sort((a, b) => (a.order ?? 0) - (b.order ?? 0))
+        .map(area => ({
+            id: area.id,
+            name: area.name,
+            color: area.color,
+            options: options.filter(option => option.area === area.id)
+        }))
+        .filter(section => section.options.length > 0);
 }
 
 function matchesSelection(project, criteria, selection) {
@@ -56,17 +70,28 @@ async function initializeProjectsPage() {
     const emptyMessage = document.querySelector(".projects-empty");
     const collection = grid.dataset.collection;
 
-    const [projects, technologies, areas, platforms, skillDefinitions] = await Promise.all([
+    const [projects, technologies, areas, platforms, skillDefinitions, stores] = await Promise.all([
         loadProjects(collection),
         loadTechnologies(),
         loadAreas(),
         loadPlatforms(),
-        loadSkillDefinitions()
+        loadSkillDefinitions(),
+        loadStores()
     ]);
 
     projects.sort((a, b) => a.order - b.order);
 
+    const years = [...new Set(projects.map(project => String(project.general.year)).filter(Boolean))]
+        .sort((a, b) => Number(b) - Number(a))
+        .map((year, index) => ({ id: year, name: year, order: index }));
+
     const criteria = [
+        {
+            key: "year",
+            label: "Year",
+            source: years,
+            getValues: project => [String(project.general.year)]
+        },
         {
             key: "area",
             label: "Area",
@@ -77,12 +102,14 @@ async function initializeProjectsPage() {
             key: "skill",
             label: "Skill",
             source: skillDefinitions,
+            groupByArea: true,
             getValues: project => getProjectSkills(project)
         },
         {
             key: "technology",
             label: "Technology",
             source: technologies,
+            groupByArea: true,
             getValues: project => project.general.technologies
         },
         {
@@ -108,16 +135,29 @@ async function initializeProjectsPage() {
             label: "Platform",
             source: platforms,
             getValues: project => project.general.platforms
+        },
+        {
+            key: "store",
+            label: "Published On",
+            source: stores,
+            getValues: project => (project.playLinks ?? []).map(link => link.store).filter(Boolean)
         }
     ];
 
     const groups = criteria
-        .map(criterion => ({
-            key: criterion.key,
-            label: criterion.label,
-            options: buildOptions(projects, criterion.getValues, criterion.source)
-        }))
-        .filter(group => group.options.length > 0);
+        .map(criterion => {
+            const options = buildOptions(projects, criterion.getValues, criterion.source);
+            const sections = criterion.groupByArea ? buildSections(options, areas) : null;
+            const groupedIds = new Set((sections ?? []).flatMap(section => section.options.map(option => option.id)));
+
+            return {
+                key: criterion.key,
+                label: criterion.label,
+                options: sections ? options.filter(option => !groupedIds.has(option.id)) : options,
+                sections
+            };
+        })
+        .filter(group => group.options.length > 0 || (group.sections?.length ?? 0) > 0);
 
     const entries = projects.map(project => {
         const card = createProjectCard(project, technologies, areas);

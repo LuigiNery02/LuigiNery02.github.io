@@ -5,6 +5,7 @@
   { "id": "app-store", "name": "App Store", "icon": "fa-brands fa-app-store-ios" },
   { "id": "game-jolt", "name": "Game Jolt", "icon": "fa-solid fa-gamepad" },
   { "id": "github", "name": "GitHub", "icon": "fa-brands fa-github" },
+  { "id": "scratch", "name": "Scratch", "icon": "assets/icons/scratch2.svg" },
   { "id": "browser", "name": "Browser", "icon": "fa-solid fa-globe" },
   { "id": "download", "name": "Download", "icon": "fa-solid fa-download" }
 ]

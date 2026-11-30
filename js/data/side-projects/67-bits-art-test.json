@@ -13,27 +13,36 @@
     "year": 2025,
     "status": "completed",
     "technologies": [
-      "unity"
+      "unity",
+      "zbrush",
+      "blender",
+      "substance-painter",
+      "cubase"
     ],
     "platforms": [
-      "pc"
+      "windows"
     ],
     "teamSize": 1
   },
   "order": 1,
   "details": {
     "about": [
-      "[Placeholder] A collection of low poly props modeled for practice and reused in prototypes."
+      " A collection of low poly props modeled for practice and reused in prototypes."
     ],
     "contributions": [
       {
         "title": "Main Character",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props.",
+        "summary": "Modeled and unwrapped a set of low poly props.",
         "tabs": [
           {
             "title": "Modelling and Texturing",
+            "skills":[
+              "3d-character-art",
+              "3d-modeling",
+              "texturing"
+            ],
             "content": [
               "[Placeholder] Explain the **purpose** of the Modelling and Texturing."
             ],
@@ -51,12 +60,17 @@
         "title": "Scenary Objects",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props.",
+        "summary": "Modeled and unwrapped a set of low poly props.",
         "tabs": [
           {
             "title": "Scenary Objects",
+            "skills":[
+              "enviroment-art",
+              "3d-modeling",
+              "texturing"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Scenary Objects."
+              "Explain the **purpose** of the Scenary Objects."
             ],
             "media": [
               {
@@ -76,8 +90,12 @@
         "tabs": [
           {
             "title": "2D Art",
+            "skills":[
+              "digital-illustration",
+              "ui-art"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the 2D Art."
+              "Explain the **purpose** of the 2D Art."
             ],
             "media": [
               {
@@ -93,15 +111,67 @@
         ]
       },
       {
+        "title": "Character Occlusion Highlight",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "summary": "Modeled and unwrapped a set of low poly props.",
+        "tabs": [
+          {
+            "title": "Character Occlusion Highlight",
+            "skills":[
+              "technical-art"
+            ],
+            "content": [
+              "Explain the **purpose** of the Character Occlusion Highlight."
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/side-projects/67-bits-test/layer/Layer.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Art Direction",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "summary": "Art Direction.",
+        "tabs": [
+          {
+            "title": "Art Direction",
+            "skills": [
+              "art-direction"
+            ],
+            "content": [
+              "Explain the **purpose** of the Art Direction.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": []
+          }
+        ]
+      },
+      {
         "title": "Animations",
         "primaryArea": "animation",
         "relatedAreas": [],
-        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props.",
+        "summary": "Modeled and unwrapped a set of low poly props.",
         "tabs": [
           {
             "title": "Main Character",
+            "skills":[
+              "rigging",
+              "weight-painting",
+              "character-animation",
+              "3d-animation"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the 2D Art."
+              "Explain the **purpose** of the 2D Art."
             ],
             "media": [
               {
@@ -141,19 +211,14 @@
                 "caption": "Building"
               }
             ]
-          }
-        ]
-      },
-      {
-        "title": "Buildable and Collectable",
-        "primaryArea": "animation",
-        "relatedAreas": [],
-        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props.",
-        "tabs": [
+          },
           {
             "title": "Buildable and Collectable",
+            "skills":[
+              "3d-animation"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Buildable and Collectable."
+              "Explain the **purpose** of the Buildable and Collectable."
             ],
             "media": [
               {
@@ -166,36 +231,19 @@
         ]
       },
       {
-        "title": "Layer",
-        "primaryArea": "game-design",
-        "relatedAreas": [],
-        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props.",
-        "tabs": [
-          {
-            "title": "Layer",
-            "content": [
-              "[Placeholder] Explain the **purpose** of the Layer."
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/side-projects/67-bits-test/layer/Layer.mp4",
-                "autoplay": true
-              }
-            ]
-          }
-        ]
-      },
-      {
         "title": "Music",
         "primaryArea": "audio",
         "relatedAreas": [],
-        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props.",
+        "summary": "Modeled and unwrapped a set of low poly props.",
         "tabs": [
           {
             "title": "Layer",
+            "skills":[
+              "music-composition",
+              "music-production"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Music."
+              "Explain the **purpose** of the Music."
             ],
             "media": [
               {

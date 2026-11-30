@@ -14,12 +14,23 @@ export function getProjectAreas(project) {
     ];
 }
 
+export function getContributionSkills(contribution) {
+    return [
+        ...new Set([
+            ...(contribution.skills ?? []),
+            ...(contribution.tabs ?? []).flatMap(tab => tab.skills ?? [])
+        ])
+    ];
+}
+
+export function getTabSkills(tab, contribution) {
+    return tab.skills?.length > 0 ? tab.skills : (contribution.skills ?? []);
+}
+
 export function getProjectSkills(project) {
     return [
         ...new Set(
-            project.details.contributions.flatMap(
-                contribution => contribution.skills ?? []
-            )
+            project.details.contributions.flatMap(getContributionSkills)
         )
     ];
 }

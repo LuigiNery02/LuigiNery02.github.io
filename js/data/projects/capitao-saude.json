@@ -7,13 +7,13 @@
     "subtype": ""
   },
   "organization": {
-    "name": "Silent Bird"
+    "name": "Silent Bird Studios"
   },
   "general": {
     "year": 2021,
     "status": "completed",
     "technologies": [
-      "unity"
+      "unity", "csharp", "musescore"
     ],
     "platforms": [
       "android"
@@ -45,7 +45,7 @@
           {
             "title": "Battle System",
             "content": [
-              "[Placeholder] Explain the **purpose** of the Battle System.",
+              "Explain the **purpose** of the Battle System.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -66,16 +66,17 @@
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
-          "gameplay-programming"
+          "systems-programming"
         ],
-        "summary": "[Placeholder] Developed a save system."
+        "summary": "Developed a save system."
       },
       {
         "title": "Game Music",
         "primaryArea": "audio",
         "relatedAreas": [],
         "skills": [
-          ""
+          "music-composition",
+          "music-production"
         ],
         "summary": "Developed all the Game Music.",
         "links": [
@@ -93,32 +94,32 @@
     {
         "type": "youtube",
         "src": "https://www.youtube.com/watch?v=Qg2eoMXX-zU",
-        "caption": "[Placeholder] Gameplay"
+        "caption": "Gameplay"
       },
       {
         "type": "image",
         "src": "assets/projects/capitao-saude/screenshots/Screenshot1.png",
-        "caption": "[Placeholder] Screenshot 1"
+        "caption": "Screenshot 1"
       },
       {
         "type": "image",
         "src": "assets/projects/capitao-saude/screenshots/Screenshot2.png",
-        "caption": "[Placeholder] Screenshot 2"
+        "caption": "Screenshot 2"
       },
       {
         "type": "image",
         "src": "assets/projects/capitao-saude/screenshots/Screenshot3.png",
-        "caption": "[Placeholder] Screenshot 3"
+        "caption": "Screenshot 3"
       },
       {
         "type": "image",
         "src": "assets/projects/capitao-saude/screenshots/Screenshot4.png",
-        "caption": "[Placeholder] Screenshot 4"
+        "caption": "Screenshot 4"
       },
       {
         "type": "image",
         "src": "assets/projects/capitao-saude/screenshots/Screenshot5.png",
-        "caption": "[Placeholder] Screenshot 5"
+        "caption": "Screenshot 5"
       }
   ]
 }

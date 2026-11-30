@@ -1,4 +1,5 @@
 import { createEmbed, EMBED_TYPES } from "../systems/embeds.js";
+import { createAudioPlayer } from "./audio-player.js";
 
 const VIDEO_TYPES = ["video", ...EMBED_TYPES];
 
@@ -75,21 +76,7 @@ function createVideo(item) {
 }
 
 function createAudio(item) {
-    const figure = createElement("figure", "gallery-audio");
-
-    const audio = createElement("audio");
-    audio.src = item.src;
-    audio.controls = true;
-    audio.preload = "metadata";
-    figure.appendChild(audio);
-
-    if (item.caption) {
-        const caption = createElement("figcaption", "gallery-caption secondary-texts");
-        caption.textContent = item.caption;
-        figure.appendChild(caption);
-    }
-
-    return figure;
+    return createAudioPlayer(item, "gallery-audio audio-player");
 }
 
 function createCarousel(images) {
@@ -117,7 +104,7 @@ function createCarousel(images) {
     const previousButton = createIconButton("gallery-nav gallery-previous", "Previous image", "fa-chevron-left");
     const nextButton = createIconButton("gallery-nav gallery-next", "Next image", "fa-chevron-right");
 
-    const counter = createElement("span", "gallery-counter code-texts");
+    const counter = createElement("span", "gallery-counter secondary-texts");
     counter.setAttribute("aria-live", "polite");
 
     stage.append(openButton, previousButton, nextButton, counter);

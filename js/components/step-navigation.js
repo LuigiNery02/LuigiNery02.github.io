@@ -12,9 +12,10 @@ function createIconButton(label, icon) {
     return button;
 }
 
-export function createStepNavigation(onSelect, { previousLabel = "Previous", nextLabel = "Next" } = {}) {
+export function createStepNavigation(onSelect, { previousLabel = "Previous", nextLabel = "Next", showCounter = false } = {}) {
     let count = 0;
     let currentIndex = 0;
+    let labels = [];
 
     const element = document.createElement("div");
     element.className = "step-nav";
@@ -22,10 +23,21 @@ export function createStepNavigation(onSelect, { previousLabel = "Previous", nex
     const previousButton = createIconButton(previousLabel, "fa-chevron-left");
     const nextButton = createIconButton(nextLabel, "fa-chevron-right");
 
+    const center = document.createElement("div");
+    center.className = "step-nav-center";
+
     const dots = document.createElement("div");
     dots.className = "step-nav-dots";
+    center.appendChild(dots);
 
-    element.append(previousButton, dots, nextButton);
+    const counter = document.createElement("span");
+    counter.className = "step-nav-counter secondary-texts";
+
+    if (showCounter) {
+        center.appendChild(counter);
+    }
+
+    element.append(previousButton, center, nextButton);
 
     function select(index) {
         if (index >= 0 && index < count && index !== currentIndex) {
@@ -33,7 +45,8 @@ export function createStepNavigation(onSelect, { previousLabel = "Previous", nex
         }
     }
 
-    function setSteps(labels) {
+    function setSteps(stepLabels) {
+        labels = stepLabels;
         count = labels.length;
         currentIndex = 0;
 
@@ -57,6 +70,8 @@ export function createStepNavigation(onSelect, { previousLabel = "Previous", nex
         [...dots.children].forEach((dot, dotIndex) => {
             dot.setAttribute("aria-current", String(dotIndex === index));
         });
+
+        counter.textContent = `${index + 1} / ${count} · ${labels[index] ?? ""}`;
     }
 
     function handleKey(event) {

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(node --check js/components/experience-timeline.js)",
+      "PowerShell(node --check js/components/project-filter.js)",
+      "PowerShell(node --check js/components/experience-timeline.js; if \\($?\\) { \"ok\" }; node -e \"JSON.parse\\(require\\('fs'\\).readFileSync\\('js/data/projects/saigo-no-shunkan.json','utf8'\\)\\); console.log\\('json ok'\\)\")",
+      "PowerShell(node --check js/pages/about.js)",
+      "PowerShell(node -e \"JSON.parse\\(require\\('fs'\\).readFileSync\\('js/data/about.json','utf8'\\)\\); console.log\\('ok'\\)\")",
+      "PowerShell($path = \"css/pages/about.css\"; $lines = Get-Content $path -Encoding utf8; $head = $lines[0..105]; $tail = Get-Content \"C:\\\\Users\\\\Luigi\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\52efb3bb08a66b4c\\\\cb4de143-3f23-4847-b8e9-ee1a1c4a0050\\\\scratchpad\\\\about-tail.css\" -Encoding utf8; $utf8 = New-Object System.Text.UTF8Encoding $false; [System.IO.File]::WriteAllLines\\(\\(Resolve-Path $path\\), [string[]]\\($head + $tail\\), $utf8\\); Get-Content $path -TotalCount 108 | Select-Object -Last 4)",
+      "PowerShell(node -e \"JSON.parse\\(require\\('fs'\\).readFileSync\\('js/data/areas.json','utf8'\\)\\); console.log\\('ok'\\)\")",
+      "PowerShell(Select-String -Path css/components.css,css/pages/project-details.css -Pattern \"code-texts-commentary-color|JetBrains\" | ForEach-Object { \"$\\($_.Filename\\):$\\($_.LineNumber\\): $\\($_.Line.Trim\\(\\)\\)\" })"
+    ]
+  }
+}

@@ -46,7 +46,7 @@ function showSection(name) {
 
 function showComingSoon(name) {
     const section = document.querySelector(`[data-section="${name}"]`);
-    section.appendChild(createElement("p", "project-coming-soon code-texts", "// Coming soon"));
+    section.appendChild(createElement("p", "project-coming-soon secondary-texts", "Coming soon"));
     section.hidden = false;
 }
 
@@ -63,14 +63,26 @@ function renderHeading(project) {
         .map(value => value.replace(/-/g, " "))
         .join(" · ");
 
-    meta.appendChild(
-        createElement("span", "project-type", classification)
-    );
+    if (classification) {
+        meta.appendChild(createElement("span", "project-type", classification));
+    }
 
     if (project.organization?.name) {
-        meta.appendChild(
-            createElement("span", "project-organization", project.organization.name)
-        );
+        const organization = createElement("span", "project-organization");
+        const iconName = project.organization.icon ?? "fa-solid fa-building";
+        let icon;
+
+        if (iconName.includes("/")) {
+            icon = createElement("img", "project-organization-logo");
+            icon.src = iconName;
+            icon.alt = "";
+        } else {
+            icon = createElement("i", iconName);
+        }
+
+        icon.setAttribute("aria-hidden", "true");
+        organization.append(icon, document.createTextNode(project.organization.name));
+        meta.appendChild(organization);
     }
 }
 
@@ -93,7 +105,17 @@ function renderPlayLinks(project, stores) {
             anchor.rel = "noopener noreferrer";
         }
 
-        const icon = createElement("i", store?.icon ?? "fa-solid fa-gamepad");
+        const iconName = store?.icon ?? "fa-solid fa-gamepad";
+        let icon;
+
+        if (iconName.includes("/")) {
+            icon = createElement("img", "project-play-icon");
+            icon.src = iconName;
+            icon.alt = "";
+        } else {
+            icon = createElement("i", iconName);
+        }
+
         icon.setAttribute("aria-hidden", "true");
 
         const label = link.label ?? (store ? `Play on ${store.name}` : "Play");
@@ -126,7 +148,7 @@ function renderContributions(project, areas, skillDefinitions) {
 
     document
         .querySelector(".project-contributions")
-        .appendChild(createContributionList(contributions, areas, skillDefinitions));
+        .appendChild(createContributionList(contributions, areas, skillDefinitions, project.details.areaOverviews));
 
     showSection("contributions");
 }
@@ -157,9 +179,37 @@ function renderGallery(project) {
     showSection("gallery");
 }
 
+const VISIBLE_SKILLS = 6;
+
+function createTagToggle(container, total) {
+    const hiddenTags = [...container.children].slice(VISIBLE_SKILLS);
+    let expanded = false;
+
+    const button = createElement("button", "project-tags-toggle secondary-texts");
+    button.type = "button";
+
+    function update() {
+        hiddenTags.forEach(tag => {
+            tag.hidden = !expanded;
+        });
+
+        button.setAttribute("aria-expanded", String(expanded));
+        button.textContent = expanded ? "Show less" : `Show all (${total})`;
+    }
+
+    button.addEventListener("click", () => {
+        expanded = !expanded;
+        update();
+    });
+
+    update();
+
+    return button;
+}
+
 function addInfoRow(list, label, content) {
     const row = createElement("div", "project-info-row");
-    row.appendChild(createElement("dt", "code-texts", label));
+    row.appendChild(createElement("dt", "secondary-texts", label));
 
     const value = createElement("dd");
 
@@ -175,6 +225,7 @@ function addInfoRow(list, label, content) {
 
 function renderInfo(project, data) {
     const list = document.querySelector('[data-info="project"] .project-info');
+    const areaOf = id => findById(data.areas, id);
     const workGroup = document.querySelector('[data-info="work"]');
     const workList = workGroup.querySelector(".project-info");
     const general = project.general;
@@ -184,11 +235,31 @@ function renderInfo(project, data) {
     addInfoRow(list, "Team", general.teamSize === 1 ? "Solo" : `${general.teamSize} people`);
 
     const platforms = general.platforms
-        .map(id => findById(data.platforms, id)?.name)
+        .map(id => findById(data.platforms, id))
         .filter(Boolean);
 
     if (platforms.length > 0) {
-        addInfoRow(list, "Platforms", platforms.join(", "));
+        const container = createElement("div", "project-technologies");
+
+        platforms.forEach(platform => {
+            const item = createElement("span", "project-tag project-technology");
+
+            if (platform.icon?.includes("/")) {
+                const icon = createElement("img");
+                icon.src = platform.icon;
+                icon.alt = "";
+                item.appendChild(icon);
+            } else if (platform.icon) {
+                const icon = createElement("i", platform.icon);
+                icon.setAttribute("aria-hidden", "true");
+                item.appendChild(icon);
+            }
+
+            item.appendChild(document.createTextNode(platform.name));
+            container.appendChild(item);
+        });
+
+        addInfoRow(list, "Platforms", container);
     }
 
     const genres = (general.genres ?? [])
@@ -239,11 +310,53 @@ function renderInfo(project, data) {
 
     if (skills.length > 0) {
         const container = createElement("div", "project-tags");
-        skills.forEach(skill => container.appendChild(createElement("span", "project-tag", skill.name)));
-        addInfoRow(workList, "Skills", container);
+        skills.forEach(skill => {
+            const tag = createElement("span", "project-tag", skill.name);
+            const area = areaOf(skill.area);
+
+            if (area) {
+                tag.style.setProperty("--area-color", area.color);
+            }
+
+            container.appendChild(tag);
+        });
+
+        const wrapper = createElement("div", "project-tags-wrapper");
+        wrapper.appendChild(container);
+
+        if (skills.length > VISIBLE_SKILLS) {
+            wrapper.appendChild(createTagToggle(container, skills.length));
+        }
+
+        addInfoRow(workList, "Skills", wrapper);
     }
 
     workGroup.hidden = workList.children.length === 0;
+}
+
+const SIDEBAR_GAP = 20;
+const sidebarLayout = window.matchMedia("(min-width: 805px)");
+
+function keepSidebarInView() {
+    const sidebar = document.querySelector(".project-sidebar");
+
+    function update() {
+        if (!sidebarLayout.matches) {
+            sidebar.style.removeProperty("top");
+            return;
+        }
+
+        const headerHeight = document.querySelector("header")?.offsetHeight ?? 0;
+        const topOffset = headerHeight + SIDEBAR_GAP;
+        const bottomOffset = window.innerHeight - sidebar.offsetHeight - SIDEBAR_GAP;
+
+        sidebar.style.top = `${Math.min(topOffset, bottomOffset)}px`;
+    }
+
+    new ResizeObserver(update).observe(sidebar);
+    window.addEventListener("resize", update);
+    sidebarLayout.addEventListener("change", update);
+    update();
 }
 
 function showNotFound() {
@@ -267,7 +380,7 @@ async function initializeProjectPage() {
         if (collection === "side-projects") {
             const backLink = document.querySelector(".project-back");
             backLink.href = "side-projects.html";
-            backLink.textContent = "// Back to Side Projects";
+            backLink.querySelector(".project-back-label").textContent = "Back to Side Projects";
         }
     } catch (error) {
         console.error(error);
@@ -295,6 +408,7 @@ async function initializeProjectPage() {
     renderInfo(project, { technologies, areas, platforms, genres, skillDefinitions });
 
     document.querySelector(".project-body").hidden = false;
+    keepSidebarInView();
 }
 
 initializeProjectPage();

@@ -1,44 +1,50 @@
 {
   "id": "afk-game-vertical-slice",
   "title": "AFK Game (Vertical Slice)",
+  "cardTitle": "AFK Game\n(Vertical Slice)",
   "cover": "assets/projects/afk-game-vertical-slice/cover.png",
   "classification": {
     "type": "professional",
     "subtype": "freelance"
   },
   "organization": {
-    "name": "New Art Studio"
+    "name": "New Art Studios"
   },
   "general": {
-    "year": 2026,
+    "year": 2025,
     "status": "abandoned",
     "technologies": [
       "unity",
       "csharp"
     ],
     "platforms": [
-      "pc"
+      "windows"
     ],
     "genres": [
       "strategy"
     ],
-    "teamSize": 1
+    "teamSize": 2
   },
   "order": 2,
   "details": {
     "about": [
-      "[Placeholder] Legion Setup: Auto Battle is a 3D strategy RPG developed as a freelance project for New Art Studio, by a team of 4 people.",
-      "[Placeholder] Describe here the premise of the game, its main mechanics and what makes it unique."
+      "AFK Game developed as a freelance project for New Art Studios, by a team of 2 people.",
+      "Describe here the premise of the game, its main mechanics and what makes it unique."
     ],
     "contributions": [
       {
-        "title": "[Placeholder] Character System",
+        "title": "Character System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "[Placeholder] Developed a character system.",
+        "summary": "Developed a character system.",
         "tabs": [
           {
             "title": "Character Creation",
+            "skills": [
+              "gameplay-programming",
+              "systems-programming",
+              "ui-programming"
+            ],
             "content": [
               "[Placeholder] Explain the **purpose** of the character creation."
             ],
@@ -58,15 +64,18 @@
         ]
       },
       {
-        "title": "[Placeholder] Combat System",
+        "title": "Combat System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "[Placeholder] Developed a combat system.",
+        "summary": "Developed a combat system.",
         "tabs": [
           {
             "title": "Character Battle Selection",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the character battle selection."
+              "Explain the **purpose** of the character battle selection."
             ],
             "media": [
               {
@@ -78,8 +87,13 @@
           },
           {
             "title": "Character AI",
+            "skills": [
+              "ai-programming",
+              "gameplay-programming",
+              "animation-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Character AI.",
+              "Explain the **purpose** of the Character AI.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -104,8 +118,11 @@
           },
           {
             "title": "Damage System",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Damage System.",
+              "Explain the **purpose** of the Damage System.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -124,8 +141,11 @@
           },
           {
             "title": "Skills",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Skills.",
+              "Explain the **purpose** of the Skills.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -141,8 +161,12 @@
           },
           {
             "title": "Character's Info",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Character's Info.",
+              "Explain the **purpose** of the Character's Info.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -159,15 +183,19 @@
         ]
       },
       {
-        "title": "[Placeholder] AFK System",
+        "title": "Offline Progression System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "[Placeholder] Developed a AFK system.",
+        "summary": "Developed a AFK system.",
         "tabs": [
           {
-            "title": "AFK System",
+            "title": "Offline Progression System",
+            "skills": [
+              "gameplay-programming",
+              "systems-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the AFK System."
+              "Explain the **purpose** of the Offline Progression System."
             ],
             "media": [
               {
@@ -181,8 +209,8 @@
       }
     ],
     "learnings": [
-      "[Placeholder] Working with version control in a team of 8 people.",
-      "[Placeholder] Structuring gameplay code to be reused across levels."
+      "Working with version control in a team of 2 people.",
+      "Structuring gameplay code to be reused across levels."
     ]
   },
   "gallery": [
@@ -193,27 +221,27 @@
     {
       "type": "image",
       "src": "assets/projects/afk-game-vertical-slice/screenshots/Screenshot1.png",
-      "caption": "[Placeholder] Screenshot 1"
+      "caption": "Screenshot 1"
     },
     {
       "type": "image",
       "src": "assets/projects/afk-game-vertical-slice/screenshots/Screenshot2.png",
-      "caption": "[Placeholder] Screenshot 2"
+      "caption": "Screenshot 2"
     },
     {
       "type": "image",
       "src": "assets/projects/afk-game-vertical-slice/screenshots/Screenshot3.png",
-      "caption": "[Placeholder] Screenshot 3"
+      "caption": "Screenshot 3"
     },
     {
       "type": "image",
       "src": "assets/projects/afk-game-vertical-slice/screenshots/Screenshot4.png",
-      "caption": "[Placeholder] Screenshot 4"
+      "caption": "Screenshot 4"
     },
     {
       "type": "image",
       "src": "assets/projects/afk-game-vertical-slice/screenshots/Screenshot5.png",
-      "caption": "[Placeholder] Screenshot 5"
+      "caption": "Screenshot 5"
     }
   ]
 }

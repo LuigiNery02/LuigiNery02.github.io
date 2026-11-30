@@ -7,18 +7,32 @@
     "subtype": ""
   },
   "organization": {
-    "name": "Universidade Anhembi Morumbi"
+    "name": "Acre Entertainment"
   },
   "general": {
     "year": 2022,
     "status": "completed",
-    "technologies": ["unity"],
-    "platforms": ["pc"],
-    "genres": ["action-adventure"],
+    "technologies": [
+      "unity",
+      "csharp",
+      "zbrush",
+      "blender",
+      "substance-painter",
+      "premiere"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "genres": [
+      "action-adventure"
+    ],
     "teamSize": 8
   },
   "playLinks": [
-    { "store": "itch-io", "href": "https://luiginery.itch.io/saigo-no-shunkan" }
+    {
+      "store": "itch-io",
+      "href": "https://luiginery.itch.io/saigo-no-shunkan"
+    }
   ],
   "order": 5,
   "details": {
@@ -28,15 +42,16 @@
         "title": "Character Controller",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Character Controller.",
         "tabs": [
           {
             "title": "Behaviours",
+            "skills": [
+              "gameplay-programming",
+              "animation-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the behaviours.",
+              "Explain the **purpose** of the behaviours.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -99,13 +114,13 @@
         "title": "Third-Person Camera",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Third-Person Camera.",
         "tabs": [
           {
             "title": "Third-Person Camera",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
               "[Placeholder] Explain the **purpose** of the Third-Person Camera.",
               {
@@ -124,18 +139,136 @@
         ]
       },
       {
+        "title": "Hiding Mechanic",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Hiding Mechanic.",
+        "tabs": [
+          {
+            "title": "Hiding Mechanic",
+            "skills": [
+              "gameplay-programming",
+              "animation-programming"
+            ],
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Hiding Mechanic.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/hiding/Hiding.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Water Ducts",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Water Ducts.",
+        "tabs": [
+          {
+            "title": "Water Ducts",
+            "skills": [
+              "gameplay-programming"
+            ],
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Water Ducts.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/water-ducts/WaterDucts.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3D Texts",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "3D Texts.",
+        "tabs": [
+          {
+            "title": "Water Ducts",
+            "skills": [
+              "gameplay-programming"
+            ],
+            "content": [
+              "[Placeholder] Explain the **purpose** of the 3D Texts.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/3d-texts/3DTexts.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Checkpoint System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Checkpoint System.",
+        "tabs": [
+          {
+            "title": "Checkpoint System",
+            "skills": [
+              "systems-programming",
+              "gameplay-programming"
+            ],
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Checkpoint System.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/saigo-no-shunkan/checkpoint/Checkpoint.mp4",
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
         "title": "Main Character",
         "primaryArea": "art",
         "relatedAreas": [],
         "skills": [
-          ""
+          "3d-character-art"
         ],
         "summary": "Main Character.",
         "tabs": [
           {
             "title": "Modelling",
+            "skills": [
+              "3d-modeling",
+              "sculpting"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Character Modelling.",
+              "Explain the **purpose** of the Character Modelling.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -166,8 +299,11 @@
           },
           {
             "title": "Texturing",
+            "skills": [
+              "texturing"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Character Texturing.",
+              "Explain the **purpose** of the Character Texturing.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -203,14 +339,18 @@
         "primaryArea": "art",
         "relatedAreas": [],
         "skills": [
-          ""
+          "3d-character-art"
         ],
         "summary": "Kimiko.",
         "tabs": [
           {
             "title": "Modelling",
+            "skills": [
+              "3d-modeling",
+              "sculpting"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Character Modelling.",
+              "Explain the **purpose** of the Character Modelling.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -241,8 +381,11 @@
           },
           {
             "title": "InGame",
+            "skills": [
+              "texturing"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Character InGame.",
+              "Explain the **purpose** of the Character InGame.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -262,15 +405,16 @@
         "title": "Helicopter",
         "primaryArea": "art",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Helicopter.",
         "tabs": [
           {
             "title": "Helicopter",
+            "skills": [
+              "3d-modeling",
+              "texturing"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Helicopter.",
+              "Explain the **purpose** of the Helicopter.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -285,23 +429,28 @@
             ]
           }
         ],
-         "links": [
-          { "label": "3D Model", "href": "https://sketchfab.com/3d-models/helicopter-da03525d5939445bae6e3dd2877826f7" }
+        "links": [
+          {
+            "label": "3D Model",
+            "href": "https://sketchfab.com/3d-models/helicopter-da03525d5939445bae6e3dd2877826f7"
+          }
         ]
       },
       {
         "title": "Scenary Objects",
         "primaryArea": "art",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Scenary Objects.",
         "tabs": [
           {
             "title": "Modelling",
+            "skills": [
+              "3d-modeling",
+              "enviroment-art",
+              "texturing"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Modelling.",
+              "Explain the **purpose** of the Modelling.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -312,7 +461,7 @@
                 "items": [
                   "Houses",
                   "Debris",
-                  "Enviromental Objects"
+                  "Environmental Objects"
                 ]
               }
             ],
@@ -362,7 +511,7 @@
           {
             "title": "InGame",
             "content": [
-              "[Placeholder] Explain the **purpose** of the InGame.",
+              "Explain the **purpose** of the InGame.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -388,120 +537,6 @@
               {
                 "type": "image",
                 "src": "assets/projects/saigo-no-shunkan/game-art/GameArt32.png"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Hiding Mechanic",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "skills": [
-          ""
-        ],
-        "summary": "Hiding Mechanic.",
-        "tabs": [
-          {
-            "title": "Hiding Mechanic",
-            "content": [
-              "[Placeholder] Explain the **purpose** of the Hiding Mechanic.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/saigo-no-shunkan/hiding/Hiding.mp4",
-                "autoplay": true
-              }
-             
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Water Ducts",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "skills": [
-          ""
-        ],
-        "summary": "Water Ducts.",
-        "tabs": [
-          {
-            "title": "Water Ducts",
-            "content": [
-              "[Placeholder] Explain the **purpose** of the Water Ducts.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/saigo-no-shunkan/water-ducts/WaterDucts.mp4",
-                "autoplay": true
-              }
-             
-            ]
-          }
-        ]
-      },
-      {
-        "title": "3D Texts",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "skills": [
-          ""
-        ],
-        "summary": "3D Texts.",
-        "tabs": [
-          {
-            "title": "Water Ducts",
-            "content": [
-              "[Placeholder] Explain the **purpose** of the 3D Texts.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/saigo-no-shunkan/3d-texts/3DTexts.mp4",
-                "autoplay": true
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Checkpoint System",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "skills": [
-          ""
-        ],
-        "summary": "Checkpoint System.",
-        "tabs": [
-          {
-            "title": "Checkpoint System",
-            "content": [
-              "[Placeholder] Explain the **purpose** of the Checkpoint System.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/saigo-no-shunkan/checkpoint/Checkpoint.mp4",
-                "autoplay": true
               }
             ]
           }

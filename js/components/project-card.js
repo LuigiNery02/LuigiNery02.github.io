@@ -12,6 +12,8 @@ const PLAYABLE_ICON = "assets/icons/status/playable.svg";
 const ENGINE_CATEGORY = "engine";
 const LANGUAGE_CATEGORY = "language programming";
 
+const VISIBLE_CARD_AREAS = 3;
+
 function createBadge(className, label, image) {
     const badge = document.createElement("span");
     badge.classList.add("project-card-badge", className);
@@ -32,8 +34,7 @@ function getCardTechnologies(project, technologies) {
         .map(id => technologies.find(item => item.id === id))
         .filter(technology => technology?.icon);
 
-    const engine = projectTechnologies.find(technology => technology.category === ENGINE_CATEGORY)
-        ?? projectTechnologies.find(technology => technology.category !== LANGUAGE_CATEGORY);
+    const engine = projectTechnologies.find(technology => technology.category === ENGINE_CATEGORY);
     const language = projectTechnologies.find(technology => technology.category === LANGUAGE_CATEGORY);
 
     return [engine, language].filter(Boolean);
@@ -75,18 +76,29 @@ export function createProjectCard(project, technologies, areas) {
     const areaContainer = document.createElement("div");
     areaContainer.classList.add("project-card-areas");
 
-    getProjectAreas(project).forEach(areaId => {
-        const area = areas.find(item => item.id === areaId);
+    const projectAreas = getProjectAreas(project)
+        .map(areaId => areas.find(item => item.id === areaId))
+        .filter(Boolean);
 
-        if (area) {
-            const tag = document.createElement("span");
-            tag.classList.add("project-card-area");
-            tag.textContent = area.name;
-            tag.style.backgroundColor = area.color;
+    projectAreas.slice(0, VISIBLE_CARD_AREAS).forEach(area => {
+        const tag = document.createElement("span");
+        tag.classList.add("project-card-area");
+        tag.textContent = area.name;
+        tag.style.backgroundColor = area.color;
 
-            areaContainer.appendChild(tag);
-        }
+        areaContainer.appendChild(tag);
     });
+
+    const hiddenAreas = projectAreas.slice(VISIBLE_CARD_AREAS);
+
+    if (hiddenAreas.length > 0) {
+        const more = document.createElement("span");
+        more.classList.add("project-card-area", "project-card-area-more");
+        more.textContent = `+${hiddenAreas.length}`;
+        more.title = hiddenAreas.map(area => area.name).join(", ");
+
+        areaContainer.appendChild(more);
+    }
 
     const metaContainer = document.createElement("div");
     metaContainer.classList.add("project-card-meta");
@@ -115,7 +127,7 @@ export function createProjectCard(project, technologies, areas) {
 
     const overlayTitle = document.createElement("h3");
     overlayTitle.classList.add("project-card-overlay-title");
-    overlayTitle.textContent = project.title;
+    overlayTitle.textContent = project.cardTitle ?? project.title;
     overlayTitle.setAttribute("aria-hidden", "true");
 
     imageContainer.append(image, technologyContainer, overlayTitle);

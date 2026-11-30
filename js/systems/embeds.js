@@ -87,8 +87,29 @@ function getEmbedConfig(item) {
     return {
         src: `https://sketchfab.com/models/${id}/embed?ui_theme=dark&dnt=1&ui_hint=2`,
         title: "Sketchfab 3D model",
+        loadingLabel: "Loading 3D model",
+        icon: "fa-solid fa-cube",
         allow: "autoplay; fullscreen; xr-spatial-tracking"
     };
+}
+
+function createLoader(config) {
+    const loader = document.createElement("div");
+    loader.className = "embed-loader secondary-texts";
+
+    const icon = document.createElement("i");
+    icon.className = `${config.icon} embed-loader-icon`;
+    icon.setAttribute("aria-hidden", "true");
+
+    const label = document.createElement("span");
+    label.textContent = config.loadingLabel;
+
+    const bar = document.createElement("span");
+    bar.className = "embed-loader-bar";
+
+    loader.append(icon, label, bar);
+
+    return loader;
 }
 
 export function createEmbed(item) {
@@ -98,6 +119,9 @@ export function createEmbed(item) {
         return null;
     }
 
+    const wrapper = document.createElement("div");
+    wrapper.className = "embed-frame";
+
     const iframe = document.createElement("iframe");
     iframe.src = config.src;
     iframe.title = item.caption ?? config.title;
@@ -106,5 +130,13 @@ export function createEmbed(item) {
     iframe.allowFullscreen = true;
     iframe.referrerPolicy = "strict-origin-when-cross-origin";
 
-    return iframe;
+    if (config.loadingLabel) {
+        wrapper.classList.add("embed-frame-pending");
+        wrapper.appendChild(createLoader(config));
+        iframe.addEventListener("load", () => wrapper.classList.remove("embed-frame-pending"), { once: true });
+    }
+
+    wrapper.appendChild(iframe);
+
+    return wrapper;
 }

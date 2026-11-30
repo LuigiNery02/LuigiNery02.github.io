@@ -69,8 +69,8 @@
 }
 
 .about-slide-counter {
-    font-size: 13px;
-    color: var(--code-texts-commentary-color);
+    font-size: 14px;
+    color: #9a9a9a;
 }
 
 .about-slide-title {
@@ -104,103 +104,127 @@
     opacity: 0.9;
 }
 
-.about-section-title {
-    margin: 0 0 16px;
-    font-size: 14px;
-    font-weight: 400;
-    color: var(--code-texts-commentary-color);
+.about-resume-slot:empty {
+    display: none;
 }
 
-.about-contact-row {
+.about-page .title-section {
+    align-items: flex-start;
+}
+
+.about-links {
     display: flex;
-    flex-direction: column;
-    gap: 16px;
+    flex-wrap: wrap;
+    gap: 24px 48px;
+}
+
+.about-section-title {
+    margin: 0 0 14px;
+    font-size: 17px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
 }
 
 .about-contacts {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: 12px;
-    flex: 1;
     margin: 0;
     padding: 0;
     list-style: none;
 }
 
-.about-contact {
+.about-contact,
+.about-resume {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 14px;
-    height: 100%;
-    padding: 14px 16px;
-    color: var(--primary-color);
-    text-decoration: none;
-    border: 1px solid var(--secondary-color);
+    justify-content: center;
+    gap: 6px;
+    width: 170px;
+    aspect-ratio: 3 / 2;
+    box-sizing: border-box;
+    padding: 12px;
+    text-align: center;
     border-radius: 12px;
-    transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
-.about-contact:hover {
-    background-color: rgba(255, 255, 255, 0.04);
-    border-color: var(--primary-color);
+.about-contact {
+    color: var(--primary-color);
+    text-decoration: none;
+    background-color: var(--card-background-color);
+    border: 2px solid var(--card-border-color);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.about-contact:hover,
+.about-contact:focus-visible {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
 }
 
 .about-contact-icon {
-    flex-shrink: 0;
-    width: 24px;
-    font-size: 22px;
-    text-align: center;
+    font-size: 26px;
 }
 
 .about-contact-text {
     display: flex;
     flex-direction: column;
-    flex: 1;
+    gap: 2px;
     min-width: 0;
+    max-width: 100%;
 }
 
 .about-contact-label {
-    font-size: 12px;
-    opacity: 0.6;
+    font-size: 15px;
+    font-weight: 600;
 }
 
 .about-contact-value {
     overflow-wrap: anywhere;
-    font-size: 15px;
-}
-
-.about-contact-arrow {
-    flex-shrink: 0;
-    font-size: 14px;
-    opacity: 0;
-    transform: translateX(-4px);
-    transition: opacity 0.2s ease, transform 0.2s ease;
-}
-
-.about-contact:hover .about-contact-arrow {
-    opacity: 1;
-    transform: translateX(0);
+    font-size: 12px;
+    line-height: 1.3;
+    color: #9a9a9a;
 }
 
 .about-resume {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    align-self: flex-start;
-    gap: 10px;
-    padding: 14px 22px;
     font-size: 15px;
     font-weight: 600;
     color: var(--background-color);
-    text-decoration: none;
     white-space: nowrap;
     background-color: var(--primary-color);
-    border-radius: 12px;
-    transition: opacity 0.2s ease;
+    border: 1px solid var(--primary-color);
 }
 
-.about-resume:hover {
-    opacity: 0.85;
+.about-resume > i {
+    font-size: 26px;
+}
+
+.about-resume-options {
+    display: flex;
+    gap: 6px;
+    width: 100%;
+}
+
+.about-resume-option {
+    flex: 1;
+    padding: 9px 0;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    color: var(--primary-color);
+    text-decoration: none;
+    background-color: var(--background-color);
+    border-radius: 8px;
+    transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.about-resume-option:hover,
+.about-resume-option:focus-visible {
+    color: var(--background-color);
+    background-color: transparent;
+    box-shadow: inset 0 0 0 2px var(--background-color);
 }
 
 @media (min-width: 805px) {
@@ -211,31 +235,33 @@
         gap: 56px;
     }
 
+    .main-section.about-page {
+        min-height: auto;
+    }
+
+    .about-layout {
+        gap: 28px;
+        padding-block-end: 24px;
+    }
+
+    .about-slideshow {
+        gap: 20px;
+    }
+
     .about-slide-photo {
         width: auto;
         max-width: none;
-        height: clamp(360px, 58svh, 640px);
+        height: clamp(260px, calc(100svh - 665px), 640px);
     }
 
     .about-slide-text {
         max-width: 760px;
-        max-height: clamp(360px, 58svh, 640px);
+        max-height: clamp(260px, calc(100svh - 665px), 640px);
         overflow-y: auto;
         padding-top: 8px;
     }
 
     .about-slide-title {
         font-size: 44px;
-    }
-}
-
-@media (min-width: 1201px) {
-    .about-contact-row {
-        flex-direction: row;
-        align-items: stretch;
-    }
-
-    .about-resume {
-        align-self: stretch;
     }
 }

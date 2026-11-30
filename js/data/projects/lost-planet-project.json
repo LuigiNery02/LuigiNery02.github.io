@@ -7,7 +7,7 @@
     "subtype": ""
   },
   "organization": {
-    "name": "LuigiGames"
+    "name": "Luigi Games"
   },
   "general": {
     "year": 2026,
@@ -17,14 +17,14 @@
       "csharp"
     ],
     "platforms": [
-      "pc"
+      "windows"
     ],
     "genres": [
       "strategy"
     ],
     "teamSize": 4
   },
-  "order": 14,
+  "order": 16,
   "details": {
     "about": [
     ],

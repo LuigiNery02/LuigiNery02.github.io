@@ -1,0 +1,184 @@
+{
+    "id": "ocean-asset-pack",
+    "title": "Ocean Asset Pack",
+    "cover": "assets/side-projects/ocean-pack-3d-asset/cover.jpg",
+    "classification": {
+        "type": "personal",
+        "subtype": ""
+    },
+    "organization": {
+        "name": ""
+    },
+    "general": {
+        "year": 2024,
+        "status": "completed",
+        "technologies": [
+            "blender"
+        ],
+        "platforms": [
+            "windows"
+        ],
+        "teamSize": 1
+    },
+    "order": 3,
+    "details": {
+        "about": [
+            "A collection of low poly props modeled for practice and reused in prototypes."
+        ],
+        "contributions": [
+            {
+                "title": "Ocean Pack",
+                "primaryArea": "art",
+                "relatedAreas": [],
+                "summary": "Modeled and unwrapped a set of low poly props.",
+                "tabs": [
+                    {
+                        "title": "Ocean Pack",
+                        "skills": [
+                            "enviroment-art",
+                            "3d-prop-art",
+                            "3d-modeling",
+                            "texturing"
+                        ],
+                        "content": [
+                            "Explain the **purpose** of the Ocean Pack.",
+                            {
+                                "type": "heading",
+                                "text": "Implementation"
+                            }
+                        ],
+                        "media": [
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/ocean-pack/corals.jpg"
+                            },
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/ocean-pack/seaweeds.jpg"
+                            },
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/ocean-pack/shells.jpg"
+                            },
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/ocean-pack/seaurchins.jpg"
+                            },
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/ocean-pack/objects1.jpg"
+                            },
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/ocean-pack/remnantsubmergedcity.jpg"
+                            },
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/ocean-pack/objects2.jpg"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "title": "Sea Creatures Pack",
+                "primaryArea": "art",
+                "relatedAreas": [],
+                "summary": "Modeled and unwrapped a set of low poly props.",
+                "tabs": [
+                    {
+                        "title": "Sea Creatures Pack",
+                        "skills": [
+                            "3d-character-art",
+                            "3d-modeling",
+                            "texturing"
+                        ],
+                        "content": [
+                            "Explain the **purpose** of the Ocean Pack.",
+                            {
+                                "type": "heading",
+                                "text": "Implementation"
+                            }
+                        ],
+                        "media": [
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/sea-creatures/sharks.jpg"
+                            },
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/sea-creatures/whales.jpg"
+                            },
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/sea-creatures/dolphin.jpg"
+                            },
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/sea-creatures/fishes1.jpg"
+                            },
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/sea-creatures/fishes2.jpg"
+                            },
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/sea-creatures/anglerfish.jpg"
+                            },
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/sea-creatures/jellyfish.jpg"
+                            },
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/sea-creatures/starfishes.jpg"
+                            },
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/sea-creatures/octopus.jpg"
+                            },
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/sea-creatures/seaturtle.jpg"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "title": "Sea Creatures Pack Animations",
+                "primaryArea": "animation",
+                "relatedAreas": [],
+                "summary": "Modeled and unwrapped a set of low poly props.",
+                "tabs": [
+                    {
+                        "title": "Sea Creatures Pack Animations",
+                        "skills": [
+                            "rigging",
+                            "weight-painting",
+                            "3d-animation",
+                            "character-animation"
+                        ],
+                        "content": [
+                            "Explain the **purpose** of the Ocean Pack.",
+                            {
+                                "type": "heading",
+                                "text": "Implementation"
+                            }
+                        ],
+                        "media": [
+                            {
+                                "type": "image",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/sea-creatures/animations.jpg"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "learnings": [
+            "[Placeholder] Keeping a consistent style across many small assets."
+        ]
+    },
+    "gallery": []
+}

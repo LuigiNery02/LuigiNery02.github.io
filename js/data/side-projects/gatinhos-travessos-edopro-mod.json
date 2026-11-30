@@ -10,28 +10,34 @@
     "name": ""
   },
   "general": {
-    "year": 2025,
+    "year": 2022,
     "status": "completed",
-    "technologies": ["unity"],
-    "platforms": ["pc"],
+    "technologies": ["lua"],
+    "platforms": ["windows"],
     "teamSize": 1
   },
-  "order": 3,
+  "order": 4,
   "details": {
     "about": [
-      "[Placeholder] A collection of low poly props modeled for practice and reused in prototypes."
+      "A collection of low poly props modeled for practice and reused in prototypes."
     ],
     "contributions": [
       {
         "title": "Cards Programming",
         "primaryArea": "programming",
         "relatedAreas": [],
+        "skills":[
+          "gameplay-programming"
+        ],
         "summary": "cards"
       },
       {
         "title": "Effect Monsters Cards Design",
         "primaryArea": "game-design",
         "relatedAreas": [],
+        "skills":[
+          "gameplay-design"
+        ],
         "summary": "cards",
         "tabs":[
           {
@@ -136,6 +142,9 @@
         "title": "Pendulum Cards Design",
         "primaryArea": "game-design",
         "relatedAreas": [],
+        "skills":[
+          "gameplay-design"
+        ],
         "summary": "cards",
         "tabs":[
           {
@@ -168,6 +177,9 @@
         "title": "Spell Cards Design",
         "primaryArea": "game-design",
         "relatedAreas": [],
+        "skills":[
+          "gameplay-design"
+        ],
         "summary": "cards",
         "tabs":[
           {
@@ -224,6 +236,9 @@
         "title": "Trap Cards Design",
         "primaryArea": "game-design",
         "relatedAreas": [],
+        "skills":[
+          "gameplay-design"
+        ],
         "summary": "cards",
         "tabs":[
           {
@@ -280,6 +295,9 @@
         "title": "Synchro Cards Design",
         "primaryArea": "game-design",
         "relatedAreas": [],
+        "skills":[
+          "gameplay-design"
+        ],
         "summary": "cards",
         "tabs":[
           {
@@ -312,6 +330,9 @@
         "title": "Xyz Cards Design",
         "primaryArea": "game-design",
         "relatedAreas": [],
+        "skills":[
+          "gameplay-design"
+        ],
         "summary": "cards",
         "tabs":[
           {
@@ -354,39 +375,39 @@
       }
     ],
     "learnings": [
-      "[Placeholder] Keeping a consistent style across many small assets."
+      "Keeping a consistent style across many small assets."
     ]
   },
   "gallery": [
     {
       "type": "youtube",
       "src": "https://youtu.be/cddqkMQZUEU",
-      "caption": "[Placeholder] Gameplay"
+      "caption": "Gameplay"
     },
     {
       "type": "image",
       "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot1.png",
-      "caption": "[Placeholder] Screenshot 1"
+      "caption": "Screenshot 1"
     },
     {
       "type": "image",
       "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot2.png",
-      "caption": "[Placeholder] Screenshot 2"
+      "caption": "Screenshot 2"
     },
     {
       "type": "image",
       "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot3.png",
-      "caption": "[Placeholder] Screenshot 3"
+      "caption": "Screenshot 3"
     },
     {
       "type": "image",
       "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot4.png",
-      "caption": "[Placeholder] Screenshot 3"
+      "caption": "Screenshot 3"
     },
     {
       "type": "image",
       "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot5.png",
-      "caption": "[Placeholder] Screenshot 3"
+      "caption": "Screenshot 3"
     }
   ]
 }

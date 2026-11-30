@@ -9,19 +9,24 @@
     },
     "sideProjects": [
         "67-bits-art-test",
-        "sally-face-game-character"
+        "sally-face-game-character",
+        "ocean-asset-pack",
+        "gatinhos-travessos-edopro-mod"
     ],
     "skills": {
+        "game-engines": [
+            "unity"
+        ],
         "programming": [
-            "unity",
             "csharp",
             "gameplay-programming"
         ],
         "art": [
             "blender",
-            "3d-modeling"
+            "texturing"
         ],
         "audio": [
+            "music-composition",
             "fmod"
         ]
     }

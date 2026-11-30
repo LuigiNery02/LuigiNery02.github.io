@@ -52,7 +52,7 @@ function createLinkBlock(block) {
     }
 
     const anchor = document.createElement("a");
-    anchor.classList.add("rich-link-button", "code-texts");
+    anchor.classList.add("rich-link-button", "secondary-texts");
     anchor.href = href;
     anchor.textContent = block.label ?? getLinkLabel(href);
 

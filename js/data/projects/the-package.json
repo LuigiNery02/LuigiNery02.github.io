@@ -7,13 +7,13 @@
     "subtype": ""
   },
   "organization": {
-    "name": "Universidade Anhembi Morumbi"
+    "name": "Acre Entertainment"
   },
   "general": {
-    "year": 2022,
+    "year": 2025,
     "status": "completed",
-    "technologies": ["unity"],
-    "platforms": ["pc"],
+    "technologies": ["unity", "csharp", "premiere"],
+    "platforms": ["windows"],
     "genres": ["action-adventure"],
     "teamSize": 8
   },
@@ -32,16 +32,16 @@
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
-          "gameplay-programming"
+          "systems-programming"
         ],
-        "summary": "[Placeholder] Developed a save system."
+        "summary": "Developed a save system."
       },
       {
         "title": "Checkpoint System",
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
-          ""
+          "systems-programming"
         ],
         "summary": "Checkpoint System."
       },
@@ -59,32 +59,32 @@
     {
       "type": "youtube",
       "src": "https://www.youtube.com/watch?v=IezBvzx7nkg",
-      "caption": "[Placeholder] Gameplay trailer"
+      "caption": "Gameplay trailer"
     },
     {
       "type": "image",
       "src": "assets/projects/the-package/screenshots/Screenshot1.png",
-      "caption": "[Placeholder] Screenshot 1"
+      "caption": "Screenshot 1"
     },
     {
       "type": "image",
       "src": "assets/projects/the-package/screenshots/Screenshot2.png",
-      "caption": "[Placeholder] Screenshot 2"
+      "caption": "Screenshot 2"
     },
     {
       "type": "image",
       "src": "assets/projects/the-package/screenshots/Screenshot3.png",
-      "caption": "[Placeholder] Screenshot 3"
+      "caption": "Screenshot 3"
     },
     {
       "type": "image",
       "src": "assets/projects/the-package/screenshots/Screenshot4.png",
-      "caption": "[Placeholder] Screenshot 4"
+      "caption": "Screenshot 4"
     },
     {
       "type": "image",
       "src": "assets/projects/the-package/screenshots/Screenshot5.png",
-      "caption": "[Placeholder] Screenshot 5"
+      "caption": "Screenshot 5"
     }
   ]
 }

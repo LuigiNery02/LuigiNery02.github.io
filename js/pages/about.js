@@ -25,22 +25,106 @@ function createContact(contact) {
     text.classList.add("about-contact-text");
 
     const label = document.createElement("span");
-    label.classList.add("about-contact-label", "code-texts");
+    label.classList.add("about-contact-label", "secondary-texts");
     label.textContent = contact.label;
 
     const value = document.createElement("span");
     value.classList.add("about-contact-value", "secondary-texts");
     value.textContent = contact.value;
 
-    const arrow = document.createElement("i");
-    arrow.className = "about-contact-arrow fa-solid fa-arrow-right";
-    arrow.setAttribute("aria-hidden", "true");
-
     text.append(label, value);
-    link.append(icon, text, arrow);
+    link.append(icon, text);
     item.appendChild(link);
 
     return item;
+}
+
+function createResume(resume) {
+    const card = document.createElement("div");
+    card.classList.add("about-resume", "secondary-texts");
+
+    const icon = document.createElement("i");
+    icon.className = "fa-solid fa-file-arrow-down";
+    icon.setAttribute("aria-hidden", "true");
+
+    const label = document.createElement("span");
+    label.classList.add("about-resume-label");
+    label.textContent = resume.label ?? "Download CV";
+
+    const options = document.createElement("div");
+    options.classList.add("about-resume-options");
+
+    resume.files.forEach(file => {
+        const link = document.createElement("a");
+        link.classList.add("about-resume-option");
+        link.href = file.href;
+        link.setAttribute("download", "");
+        link.setAttribute("aria-label", `${label.textContent} (${file.label})`);
+        link.textContent = file.label;
+
+        if (file.language) {
+            link.hreflang = file.language;
+        }
+
+        options.appendChild(link);
+    });
+
+    card.append(icon, label, options);
+
+    return card;
+}
+
+const byOrder = (a, b) => (a.order ?? 0) - (b.order ?? 0);
+
+const measureContext = document.createElement("canvas").getContext("2d");
+
+function alignResumeWithTitle() {
+    const section = document.querySelector(".about-page .title-section");
+    const title = section.querySelector(".title-texts");
+    const slot = section.querySelector(".about-resume-slot");
+
+    if (getComputedStyle(section).flexDirection !== "row") {
+        slot.style.marginTop = "";
+        return;
+    }
+
+    const style = getComputedStyle(title);
+    measureContext.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+
+    const metrics = measureContext.measureText(title.textContent);
+    const fontHeight = metrics.fontBoundingBoxAscent + metrics.fontBoundingBoxDescent;
+    const lineHeight = style.lineHeight === "normal" ? fontHeight : parseFloat(style.lineHeight);
+    const capTop = (lineHeight - fontHeight) / 2 + metrics.fontBoundingBoxAscent - metrics.actualBoundingBoxAscent;
+
+    slot.style.marginTop = `${parseFloat(style.marginTop) + capTop}px`;
+}
+
+function renderLinkGroups(about) {
+    const container = document.querySelector(".about-links");
+    const groups = [...(about.linkGroups ?? [])].sort(byOrder);
+    const links = about.links ?? [];
+
+    groups.forEach(group => {
+        const items = links.filter(link => link.group === group.id).sort(byOrder);
+
+        if (items.length === 0) {
+            return;
+        }
+
+        const section = document.createElement("section");
+        section.classList.add("about-link-group");
+
+        const title = document.createElement("h2");
+        title.classList.add("about-section-title", "secondary-texts");
+        title.textContent = group.title;
+
+        const list = document.createElement("ul");
+        list.classList.add("about-contacts");
+        items.forEach(link => list.appendChild(createContact(link)));
+
+        section.append(title, list);
+        container.appendChild(section);
+    });
 }
 
 function renderSlideshow(slides) {
@@ -108,15 +192,12 @@ async function initializeAboutPage() {
         document.querySelector(".about-slideshow").hidden = true;
     }
 
-    const contacts = document.querySelector(".about-contacts");
-    (about.contacts ?? []).forEach(contact => contacts.appendChild(createContact(contact)));
+    renderLinkGroups(about);
 
-    if (about.resume?.href) {
-        const resume = document.querySelector(".about-resume");
-        resume.href = about.resume.href;
-        resume.setAttribute("download", "");
-        resume.querySelector("span").textContent = about.resume.label ?? "Download CV";
-        resume.hidden = false;
+    if ((about.resume?.files?.length ?? 0) > 0) {
+        document.querySelector(".about-resume-slot").appendChild(createResume(about.resume));
+        document.fonts.ready.then(alignResumeWithTitle);
+        window.addEventListener("resize", alignResumeWithTitle);
     }
 
     document.querySelector(".about-layout").hidden = false;

@@ -3,20 +3,27 @@
   "title": "Save Your Sound",
   "cover": "assets/projects/save-your-sound/cover.png",
   "classification": {
-    "type": "academic",
+    "type": "personal",
     "subtype": ""
   },
   "organization": {
-    "name": "Universidade Anhembi Morumbi"
+    "name": "Luigi Games"
   },
   "general": {
     "year": 2022,
     "status": "completed",
     "technologies": [
-      "unity"
+      "unity",
+      "csharp",
+      "zbrush",
+      "blender",
+      "substance-painter",
+      "photoshop",
+      "musescore",
+      "reaper"
     ],
     "platforms": [
-      "pc"
+      "windows"
     ],
     "genres": [
       "action-adventure"
@@ -24,7 +31,10 @@
     "teamSize": 8
   },
   "playLinks": [
-    { "store": "itch-io", "href": "https://luiginery.itch.io/save-your-sound" }
+    {
+      "store": "itch-io",
+      "href": "https://luiginery.itch.io/save-your-sound"
+    }
   ],
   "order": 7,
   "details": {
@@ -124,18 +134,41 @@
         ]
       },
       {
-        "title": "Enemies",
+        "title": "Skills",
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
           "gameplay-programming"
+        ],
+        "summary": "Developed the Skills.",
+        "tabs": [
+          {
+            "title": "Skills",
+            "content": [
+              "[Placeholder] Explain the **purpose** of the Skills.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": []
+          }
+        ]
+      },
+      {
+        "title": "Enemies",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "gameplay-programming",
+          "ai-programming"
         ],
         "summary": "Developed the Enemies.",
         "tabs": [
           {
             "title": "Enemies",
             "content": [
-              "[Placeholder] Explain the **purpose** of the Enemies.",
+              "Explain the **purpose** of the Enemies.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -163,7 +196,7 @@
           {
             "title": "Sound Eater 1",
             "content": [
-              "[Placeholder] Explain the **purpose** of the Sound Eater 1.",
+              "Explain the **purpose** of the Sound Eater 1.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -180,7 +213,7 @@
           {
             "title": "Sound Eater 2",
             "content": [
-              "[Placeholder] Explain the **purpose** of the Sound Eater 2.",
+              "Explain the **purpose** of the Sound Eater 2.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -197,7 +230,7 @@
           {
             "title": "Sound Eater 3",
             "content": [
-              "[Placeholder] Explain the **purpose** of the Sound Eater 3.",
+              "Explain the **purpose** of the Sound Eater 3.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -214,7 +247,7 @@
           {
             "title": "Sound Eater Boss 1",
             "content": [
-              "[Placeholder] Explain the **purpose** of the Sound Eater Boss 1.",
+              "Explain the **purpose** of the Sound Eater Boss 1.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -231,7 +264,7 @@
           {
             "title": "Sound Eater Boss 2",
             "content": [
-              "[Placeholder] Explain the **purpose** of the Sound Eater Boss 2.",
+              "Explain the **purpose** of the Sound Eater Boss 2.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -259,7 +292,7 @@
           {
             "title": "Score System",
             "content": [
-              "[Placeholder] Explain the **purpose** of the Score System.",
+              "Explain the **purpose** of the Score System.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -283,14 +316,15 @@
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
-          "gameplay-programming"
+          "gameplay-programming",
+          "audio-programming"
         ],
         "summary": "Developed the Audio System.",
         "tabs": [
           {
             "title": "Audio System",
             "content": [
-              "[Placeholder] Explain the **purpose** of the Audio System.",
+              "Explain the **purpose** of the Audio System.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -310,7 +344,7 @@
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
-          "gameplay-programming"
+          "systems-programming"
         ],
         "summary": "Developed the Game Settings.",
         "tabs": [
@@ -338,7 +372,7 @@
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
-          "gameplay-programming"
+          "systems-programming"
         ],
         "summary": "Developed the Object Pooling."
       },
@@ -346,15 +380,17 @@
         "title": "3D Art",
         "primaryArea": "art",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Developed the 3D Art.",
         "tabs": [
           {
             "title": "Main Character",
+            "skills": [
+              "3d-character-art",
+              "3d-modeling",
+              "texturing"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Main Character.",
+              "Explain the **purpose** of the Main Character.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -383,8 +419,13 @@
           },
           {
             "title": "Sound Eater 1",
+            "skills": [
+              "3d-character-art",
+              "3d-modeling",
+              "texturing"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Sound Eater 1.",
+              "Explain the **purpose** of the Sound Eater 1.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -400,8 +441,13 @@
           },
           {
             "title": "Sound Eater 2",
+            "skills": [
+              "3d-character-art",
+              "3d-modeling",
+              "texturing"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Sound Eater 2.",
+              "Explain the **purpose** of the Sound Eater 2.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -417,8 +463,13 @@
           },
           {
             "title": "Sound Eater 3",
+            "skills": [
+              "3d-character-art",
+              "3d-modeling",
+              "texturing"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Sound Eater 3.",
+              "Explain the **purpose** of the Sound Eater 3.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -434,8 +485,13 @@
           },
           {
             "title": "Sound Eater Boss 1",
+            "skills": [
+              "3d-character-art",
+              "3d-modeling",
+              "texturing"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Sound Eater Boss 1.",
+              "Explain the **purpose** of the Sound Eater Boss 1.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -451,8 +507,13 @@
           },
           {
             "title": "Sound Eater Boss 2",
+            "skills": [
+              "3d-character-art",
+              "3d-modeling",
+              "texturing"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Sound Eater Boss 2.",
+              "Explain the **purpose** of the Sound Eater Boss 2.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -469,45 +530,18 @@
         ]
       },
       {
-        "title": "Cover Art",
-        "primaryArea": "art",
-        "relatedAreas": [],
-        "skills": [
-          ""
-        ],
-        "summary": "Developed all the Cover Art.",
-        "tabs": [
-          {
-            "title": "Cover Art",
-            "content": [
-              "[Placeholder] Explain the **purpose** of the Cover Art.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "image",
-                "src": "assets/projects/save-your-sound/cover.png"
-              }
-            ]
-          }
-        ]
-      },
-      {
         "title": "Particles",
         "primaryArea": "art",
         "relatedAreas": [],
         "skills": [
-          ""
+          "visual-effects"
         ],
         "summary": "Developed Particles.",
         "tabs": [
           {
             "title": "Particles",
             "content": [
-              "[Placeholder] Explain the **purpose** of the Particles.",
+              "Explain the **purpose** of the Particles.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -524,18 +558,42 @@
         ]
       },
       {
+        "title": "Art Direction",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "summary": "Art Direction.",
+        "tabs": [
+          {
+            "title": "Art Direction",
+            "skills": [
+              "art-direction"
+            ],
+            "content": [
+              "Explain the **purpose** of the Art Direction.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              }
+            ],
+            "media": [
+            ]
+          }
+        ]
+      },
+      {
         "title": "Game Music",
         "primaryArea": "audio",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Developed Game Music.",
         "tabs": [
           {
             "title": "Game Music",
+            "skills": [
+              "music-composition",
+              "music-production"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Game Music.",
+              "Explain the **purpose** of the Game Music.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -560,15 +618,15 @@
         "title": "Sound Effects",
         "primaryArea": "audio",
         "relatedAreas": [],
-        "skills": [
-          ""
-        ],
         "summary": "Developed Sound Effects.",
         "tabs": [
           {
             "title": "Chords",
+            "skills": [
+              "sound-effects"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Sound Effects.",
+              "Explain the **purpose** of the Sound Effects.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -614,8 +672,11 @@
           },
           {
             "title": "Notes",
+            "skills": [
+              "sound-effects"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Sound Effects.",
+              "Explain the **purpose** of the Sound Effects.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -686,8 +747,11 @@
           },
           {
             "title": "UI",
+            "skills": [
+              "sound-effects"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Sound Effects.",
+              "Explain the **purpose** of the Sound Effects.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -718,8 +782,11 @@
           },
           {
             "title": "Battle Sound Effects",
+            "skills": [
+              "sound-effects"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Sound Effects.",
+              "Explain the **purpose** of the Sound Effects.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -766,18 +833,18 @@
         ]
       },
       {
-        "title": "Audio Style",
+        "title": "Gameplay Design",
         "primaryArea": "game-design",
         "relatedAreas": [],
         "skills": [
-          ""
+          "gameplay-design"
         ],
         "summary": "Developed Audio Style.",
         "tabs": [
           {
             "title": "Audio Style",
             "content": [
-              "[Placeholder] Explain the **purpose** of the Audio Style.",
+              "Explain the **purpose** of the Audio Style.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -793,32 +860,32 @@
     {
       "type": "youtube",
       "src": "https://youtu.be/lYqQZiyygS8",
-      "caption": "[Placeholder] Gameplay"
+      "caption": "Gameplay"
     },
     {
       "type": "image",
       "src": "assets/projects/save-your-sound/screenshots/Screenshot1.png",
-      "caption": "[Placeholder] Screenshot 1"
+      "caption": "Screenshot 1"
     },
     {
       "type": "image",
       "src": "assets/projects/save-your-sound/screenshots/Screenshot2.png",
-      "caption": "[Placeholder] Screenshot 2"
+      "caption": "Screenshot 2"
     },
     {
       "type": "image",
       "src": "assets/projects/save-your-sound/screenshots/Screenshot3.png",
-      "caption": "[Placeholder] Screenshot 3"
+      "caption": "Screenshot 3"
     },
     {
       "type": "image",
       "src": "assets/projects/save-your-sound/screenshots/Screenshot4.png",
-      "caption": "[Placeholder] Screenshot 4"
+      "caption": "Screenshot 4"
     },
     {
       "type": "image",
       "src": "assets/projects/save-your-sound/screenshots/Screenshot5.png",
-      "caption": "[Placeholder] Screenshot 5"
+      "caption": "Screenshot 5"
     }
   ]
 }
