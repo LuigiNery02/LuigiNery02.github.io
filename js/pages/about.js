@@ -36,7 +36,28 @@ function createContact(contact) {
     link.append(icon, text);
     item.appendChild(link);
 
+    if (contact.href.startsWith("mailto:")) {
+        enableCopyOnClick(link, value, contact.href.slice("mailto:".length));
+    }
+
     return item;
+}
+
+const COPY_FEEDBACK_DURATION = 2000;
+
+function enableCopyOnClick(link, valueElement, address) {
+    const originalText = valueElement.textContent;
+    let resetTimeout;
+
+    link.addEventListener("click", () => {
+        navigator.clipboard?.writeText(address).then(() => {
+            valueElement.textContent = "Email copied to clipboard";
+            clearTimeout(resetTimeout);
+            resetTimeout = setTimeout(() => {
+                valueElement.textContent = originalText;
+            }, COPY_FEEDBACK_DURATION);
+        }).catch(() => {});
+    });
 }
 
 function createResume(resume) {

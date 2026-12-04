@@ -59,24 +59,24 @@
       "group": "contact",
       "order": 1,
       "label": "Email",
-      "value": "[Placeholder] your@email.com",
-      "href": "mailto:your@email.com",
+      "value": "luiginerysilva@outlook.com",
+      "href": "mailto:luiginerysilva@outlook.com",
       "icon": "fa-solid fa-envelope"
     },
     {
       "group": "contact",
       "order": 2,
       "label": "LinkedIn",
-      "value": "[Placeholder] /in/your-profile",
-      "href": "https://www.linkedin.com/",
+      "value": "/in/luigi-nery-96a816247",
+      "href": "https://www.linkedin.com/in/luigi-nery-96a816247",
       "icon": "fa-brands fa-linkedin"
     },
     {
       "group": "profiles",
       "order": 1,
       "label": "itch.io",
-      "value": "[Placeholder] your-profile.itch.io",
-      "href": "https://itch.io/",
+      "value": "luiginery.itch.io",
+      "href": "https://luiginery.itch.io",
       "icon": "fa-brands fa-itch-io"
     }
   ],

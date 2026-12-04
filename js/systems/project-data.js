@@ -1,7 +1,9 @@
 import { isSafeUrl } from "./rich-text.js";
 
+const NON_PLAYABLE_STORES = ["github"];
+
 export function isProjectPlayable(project) {
-    return (project.playLinks ?? []).some(link => isSafeUrl(link.href));
+    return (project.playLinks ?? []).some(link => !NON_PLAYABLE_STORES.includes(link.store) && isSafeUrl(link.href));
 }
 
 export function getProjectAreas(project) {
@@ -12,6 +14,10 @@ export function getProjectAreas(project) {
             )
         )
     ];
+}
+
+export function sortByAreaOrder(areas) {
+    return [...areas].sort((a, b) => (a.order ?? Infinity) - (b.order ?? Infinity));
 }
 
 export function getContributionSkills(contribution) {

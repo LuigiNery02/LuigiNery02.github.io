@@ -11,21 +11,37 @@
   },
   "general": {
     "year": 2021,
-    "status": "completed",
+    "status": "abandoned",
     "technologies": [
-      "unity", "csharp", "musescore"
+      "unity", "csharp", "musescore", "reaper"
     ],
     "platforms": [
-      "android"
+      "windows"
     ],
     "genres": [
-      "puzzle"
+      "platformer"
     ],
     "teamSize": 4
   },
   "order": 12,
   "details": {
-    "about": [],
+    "about": [
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "**Whiskers of Time** was a 2D platformer with 4 levels: forest, ruins, buildings and temple. The story followed Emma, who had an artifact with time-related powers, and a cat made from the same technology.",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I programmed the main character's controller and her movement mechanics, and composed a song for each level of the game.",
+      {
+        "type": "heading",
+        "text": "Outcome"
+      },
+      "The game was a college project and was delivered there, but it was never finished or published. Today the game files most likely no longer exist, which is why there's nowhere to play it and no images of the game."
+    ],
     "contributions": [
       {
         "title": "Character Controller",
@@ -34,17 +50,46 @@
         "skills": [
           "gameplay-programming"
         ],
-        "summary": "Developed the Character Controller."
+        "summary": "I programmed the main character's controller and her movement mechanics: dash, wall jump and double jump."
       },
       {
-        "title": "Game Music",
+        "title": "Soundtrack",
         "primaryArea": "audio",
         "relatedAreas": [],
         "skills": [
           "music-composition",
           "music-production"
         ],
-        "summary": "Developed all the Game Music.",
+        "summary": "Composition and production of a song for each level of the game.",
+        "tabs": [
+          {
+            "title": "Soundtrack",
+            "content": [
+              "**Goal:** create songs that reflect the atmosphere and emotions of each level, considering what the environment and the story convey to the player.",
+              {
+                "type": "heading",
+                "text": "Songs"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Forest:** the first level, where the player learns the mechanics. Flute and harp create a calm, peaceful mood that matches the slower pace of the level.",
+                  "**Ruins:** a destroyed city. The music conveys melancholy and loss, but shifts into a more optimistic section, one of hope.",
+                  "**Buildings:** led by piano, with a melancholic melody that reflects the protagonist's loneliness and gradually becomes more cheerful, showing her growth.",
+                  "**Temple:** the final level and the villain's theme. A dark, heavy mood, with deep notes that convey the danger and power of the enemy."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "soundcloud",
+                "src": "https://soundcloud.com/luiginery/sets/whiskers-of-time-game-soundtrack",
+                "border": false
+              }
+            ]
+          }
+        ],
         "links": [
           {
             "label": "Listen to all songs",
@@ -54,6 +99,18 @@
       }
     ],
     "learnings": [
+      {
+        "title": "Movement Abilities",
+        "items": [
+          "Learned to program movement abilities like dash, wall jump and double jump."
+        ]
+      },
+      {
+        "title": "Sprite Shape",
+        "items": [
+          "Learned what Unity's Sprite Shape is and how it works, which was used to create more organic terrain in the levels."
+        ]
+      }
     ]
   },
   "gallery": [

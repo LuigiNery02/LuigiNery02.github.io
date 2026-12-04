@@ -23,37 +23,49 @@
       "windows"
     ],
     "genres": [
-      "strategy"
+      "auto-battler",
+      "strategy",
+      "rpg"
     ],
     "teamSize": 4
   },
   "order": 1,
   "details": {
     "about": [
-      "Legion Setup: Auto Battle is a 3D strategy RPG developed as a freelance project for New Art Studio, by a team of 4 people.",
-      "Describe here the premise of the game, its main mechanics and what makes it unique."
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "**Legion Setup: Auto Battle** is a 3D strategy auto battler with a management system. Between battles, the player buys items in the shop and builds their team's equipment. In battle, the characters fight on their own, and winning depends on the strategy and the choices made during preparation.",
+      "The plan was for players to face teams built by other players, asynchronously.",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I worked as the lead developer and programmer on a team of 4, as a freelancer for New Art Studios. I wrote about **95% of the code** and reviewed the rest, covering combat, character AI, items and effects, shop, inventory, UI and audio.",
+      "I was also responsible for **assembling the whole game in Unity**: I received the art, VFX and game design from the team, integrated everything into the project and programmed the systems that brought that content to life.",
+      {
+        "type": "heading",
+        "text": "Outcome"
+      },
+      "The project was shut down before launch because the studio couldn't find a team to produce the final art. When it was canceled, the gameplay loop was working: shop, team building and battle. Only the final art and the asynchronous mode were left to finish."
     ],
-    "areaOverviews": {
-      "programming": [
-        "Texto sobre meu trabalho de programação neste projeto..."
-      ],
-      "art": "Também aceita um texto simples."
-    },
     "contributions": [
       {
-        "title": "Combat System",
+        "title": "Real-Time Auto Combat",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed a combat system.",
+        "summary": "Implementation of character AI, stamina, damage, fatigue and battle speed.",
         "tabs": [
           {
             "title": "Character AI",
             "skills": [
               "ai-programming",
+              "gameplay-programming",
               "animation-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Character AI.",
+              "**Goal:** make each character fight on their own: pick a target, move to it and attack once it's within weapon range.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -62,10 +74,10 @@
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Enemy Target Selection",
-                  "Character Navigation",
-                  "Character Movement System",
-                  "Attack Range"
+                  "**Target selection:** each character attacks the closest enemy. Every so often it checks if someone is closer, but it only switches targets if the difference is big, so it doesn't keep switching all the time. Some items and skills can also change this priority.",
+                  "**NavMesh movement:** characters move around the arena using the NavMesh. Each team has a different avoidance priority so characters don't get stuck on each other, and if a character stays stopped far from its target, the path is recalculated.",
+                  "**Weapon range:** the character walks until it's within range of its equipped weapon, and only then stops and attacks.",
+                  "**States and animations:** every character has states like idle, walking, attacking, stunned and dead, each with its own animation."
                 ]
               }
             ],
@@ -74,38 +86,17 @@
                 "type": "video",
                 "src": "assets/projects/legion-setup-auto-battle/combat-system/CharacterAI1.mp4",
                 "autoplay": true,
-                "caption": "Enemy Target Selection and Character Navigation"
+                "border": false
               }
             ]
           },
           {
-            "title": "Stamina System",
+            "title": "Stamina",
             "skills": [
               "gameplay-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Stamina System.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/legion-setup-auto-battle/combat-system/StaminaSystem1.mp4",
-                "autoplay": true,
-                "caption": "Attack with Stamina System"
-              }
-            ]
-          },
-          {
-            "title": "Damage System",
-            "skills": [
-              "gameplay-programming"
-            ],
-            "content": [
-              "Explain the **purpose** of the Damage System.",
+              "**Goal:** control the pace of combat. A character can only attack and use some effects if it has stamina.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -114,9 +105,45 @@
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Damage",
-                  "Shield and Penetration",
-                  "Floating Text"
+                  "**Generation:** the character's weapon generates stamina every second. A few items also generate stamina, but most of the time that's up to the weapon.",
+                  "**Cost per attack:** every attack spends stamina. If there isn't enough stamina, the attack fails.",
+                  "**Effects with a cost:** some item effects also spend stamina, so they share the same stamina with attacks."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/legion-setup-auto-battle/combat-system/StaminaSystem1.mp4",
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          },
+          {
+            "title": "Damage",
+            "skills": [
+              "gameplay-programming",
+              "systems-programming"
+            ],
+            "content": [
+              "**Goal:** define the order in which each hit is calculated, so many different effects can work together without conflict.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              "Every hit goes through these steps, in this order:",
+              {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                  "**Dodge:** cancels the whole hit.",
+                  "**Reflection:** sends part of the damage back to the attacker.",
+                  "**Block:** cancels the hit and uses up one block charge.",
+                  "**Modifiers:** elemental weaknesses and resistances, and damage reduction.",
+                  "**Penetration:** the part of the damage with penetration ignores Armor and goes straight to HP.",
+                  "**Armor:** absorbs the remaining damage until it runs out.",
+                  "**HP:** takes whatever is left. At 0 HP, the character is out of the battle, and the team that eliminates all enemies wins."
                 ]
               }
             ],
@@ -125,20 +152,28 @@
                 "type": "video",
                 "src": "assets/projects/legion-setup-auto-battle/combat-system/DamageSystem1.mp4",
                 "autoplay": true,
-                "caption": "Damage System"
+                "border": false
               }
             ]
           },
           {
-            "title": "Fatigue System",
+            "title": "Fatigue",
             "skills": [
               "gameplay-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Fatigue System.",
+              "**Goal:** make sure every battle has an end, even between very defensive teams or teams with a lot of healing.",
               {
                 "type": "heading",
                 "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Increasing damage:** after 20 seconds of battle, every character on both teams takes damage every second, and that damage goes up by 1 each second. On the 1st second of fatigue it's 1 damage, on the 20th it's 20.",
+                  "**Visual feedback:** the Skybox changes when fatigue starts."
+                ]
               }
             ],
             "media": [
@@ -146,20 +181,22 @@
                 "type": "video",
                 "src": "assets/projects/legion-setup-auto-battle/combat-system/FatigueSystem1.mp4",
                 "autoplay": true,
-                "caption": "Fatigue System"
+                "border": false
               }
             ]
           },
           {
-            "title": "Battle Speed System",
+            "title": "Battle Speed",
             "skills": [
               "gameplay-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Battle Speed System.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**1x, 2x and 3x:** the player switches between speeds with a button that changes `Time.timeScale`."
+                ]
               }
             ],
             "media": [
@@ -167,7 +204,7 @@
                 "type": "video",
                 "src": "assets/projects/legion-setup-auto-battle/combat-system/BattleSpeedSystem1.mp4",
                 "autoplay": true,
-                "caption": "Fatigue System"
+                "border": false
               }
             ]
           }
@@ -177,22 +214,64 @@
         "title": "Item Effect System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed a Item Effect System",
+        "summary": "Item and skill effects created as data and triggered by battle events.",
         "tabs": [
           {
-            "title": "Item Effect System",
+            "title": "Data-Driven Effects",
             "skills": [
-              "gameplay-programming",
-              "ui-programming"
+              "systems-programming",
+              "gameplay-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Item Effect System.",
+              "**Goal:** make it possible to create and tweak item and skill effects without programming each one.",
               {
                 "type": "heading",
                 "text": "Implementation"
               },
               {
-                "text": "Item Effect System"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**ScriptableObjects:** each effect is a ScriptableObject with everything it needs: when it triggers, on whom, under which conditions, its value, duration, stacks and VFX. In total, there were 83 effect types and around 225 effects created.",
+                  "**Items built from effects:** each item or skill gets a list of effects, and the same effect can be used on different items.",
+                  "**Handlers:** each effect type has its own class with its logic, registered automatically when the game starts. To create a new type, you just create the class, without touching the effects that already exist."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/legion-setup-auto-battle/data-driven-system/DataDrivenSystem1.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/legion-setup-auto-battle/data-driven-system/DataDrivenSystem2.mp4",
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          },
+          {
+            "title": "Activation",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
+            "content": [
+              "**Goal:** make each effect happen at the right moment of the battle.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Triggers:** each effect picks when it triggers, out of 22 battle events.",
+                  "**Chance and cost:** some effects have a percentage chance of happening, and others only trigger if the character has the stamina to pay for them.",
+                  "**Cooldown:** some skills trigger on their own when their cooldown ends, and the UI shows the remaining time and the moment they trigger."
+                ]
               }
             ],
             "media": [
@@ -200,7 +279,144 @@
                 "type": "video",
                 "src": "assets/projects/legion-setup-auto-battle/item-effect-system/ItemEffectSystem1.mp4",
                 "autoplay": true,
-                "caption": "Item Effect System"
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Shop System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Implementation of item rolls, class selection, reserve, sales and selling.",
+        "tabs": [
+          {
+            "title": "How the Shop Works",
+            "skills": [
+              "gameplay-programming",
+              "systems-programming",
+              "ui-programming"
+            ],
+            "content": [
+              "**Goal:** offer different items every round, based on the match progress and the player's team.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Rarity per round:** each item is rolled based on its rarity, defined by the current round's chances. As rounds go by, better items become more common, and the chance of legendaries keeps going up until a limit.",
+                  "**Class shop:** only shows up in the first round, where the player sets the class of each of their characters. Rerolling is locked until every class is picked.",
+                  "**Skills based on the team:** after picking classes, only skills from the classes on the team show up.",
+                  "**Reroll and reserve:** rerolling the shop costs gold and gets more expensive with each reroll in the same round. The player can reserve an item so it stays in the shop after rerolling.",
+                  "**Sales and selling:** each item has a chance to go on sale. When selling, the player gets back part of what they paid, and the first sale of the round gives back more."
+                ]
+              },
+              "All shop settings live in a ScriptableObject: rarity chances per round, reroll prices and each class's starting weapon."
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/legion-setup-auto-battle/store-system/StoreSystem1.mp4",
+                "autoplay": true,
+                "border": false
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/legion-setup-auto-battle/store-system/StoreSystem4.png",
+                "width": "1/3",
+                "border": false
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/legion-setup-auto-battle/store-system/StoreSystem2.png",
+                "width": "1/3",
+                "border": false
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/legion-setup-auto-battle/store-system/StoreSystem3.png",
+                "width": "1/3",
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Status System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Active buffs and debuffs on each character, with duration, stacks and UI icons.",
+        "tabs": [
+          {
+            "title": "Buffs and Debuffs",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
+            "content": [
+              "**Goal:** keep track of the active buffs and debuffs on each character and show them in the UI.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Duration:** each active effect has its own timer and is removed when it ends. If the same effect is applied again, the timer is refreshed.",
+                  "**Stacks:** some effects stack up to a limit, and each new stack refreshes the duration.",
+                  "**UI icons:** each effect type shows up as an icon on the character's UI, with the total number of stacks."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/legion-setup-auto-battle/status-effect-system/StatusEffectSystem1.mp4",
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Combat Feedback",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Implementation of several kinds of feedback that make it clear what's happening in the battle.",
+        "tabs": [
+          {
+            "title": "Visual and Audio Feedback",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming",
+              "audio-programming"
+            ],
+            "content": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Camera:** camera shake that gets stronger on hits with more damage, and hitstop with a zoom on the character when it dies.",
+                  "**Characters:** hit flash when taking damage, body tint based on status (fire, ice, poison, lightning and bleeding), outline on enemies and a dissolve effect on death.",
+                  "**Attacks:** weapon trail on melee attacks, trajectory line on ranged attacks and a ground indicator for area effects.",
+                  "**Floating text and UI:** damage and healing show up as floating text, with bigger numbers for high damage, and the UI bars and info update on every change.",
+                  "**VFX and SFX per event:** each battle event triggers its own VFX and sound, all using Object Pooling."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/legion-setup-auto-battle/battle-feedback-system/BattleFeedbackSystem1.mp4",
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -210,155 +426,149 @@
         "title": "Character System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed a Character System",
+        "summary": "Each character's data carried into battle, with skin and animations changing based on class and weapon.",
         "tabs": [
           {
-            "title": "Character Data System",
+            "title": "Character Data",
             "skills": [
-              "gameplay-programming"
+              "gameplay-programming",
+              "ui-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Character Data System.",
+              "**Goal:** store everything that defines each character on the team and carry that information into battle.",
               {
                 "type": "heading",
                 "text": "Implementation"
               },
               {
-                "text": "Character Data System"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**What's stored:** HP, stamina, class, weapon and equipped items for each character.",
+                  "**Class selection:** characters start as recruits, with no class. In the first round, before having access to the shop items, the player picks the class of every character, and each one gets that class's HP and starting weapon.",
+                  "**UI cards:** this data shows up on each character's card in the UI.",
+                  "**Battle:** when the battle starts, each character receives this data and builds its weapon, items and effects from it."
+                ]
               }
             ],
             "media": [
               {
                 "type": "image",
                 "src": "assets/projects/legion-setup-auto-battle/character-data-system/CharacterSystem1.png",
-                "autoplay": true,
-                "caption": "Character Data System"
+                "border": false
               }
             ]
           },
           {
-            "title": "Character Skin Controller",
+            "title": "Skins and Animations",
             "skills": [
               "animation-programming",
               "gameplay-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Character Skin Controller.",
+              "**Goal:** change the character's look and animations based on their class and weapon.",
               {
                 "type": "heading",
                 "text": "Implementation"
               },
               {
-                "text": "Character Skin Controller"
-              }
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Skin per class:** each class has its own skin and Avatar. Without a class, the character uses the recruit skin.",
+                  "**Real-time swap:** when the class changes, the skin is swapped right away, both on the team screen and in battle.",
+                  "**Avatar and bones:** since each skin has a different skeleton, the Animator gets the new skin's Avatar and is reset.",
+                  "**Attack animation by weapon:** an Animator Override Controller swaps the attack animation based on the equipped weapon type: melee, ranged or magic."
+                ]
+              },
+              "Since the final art was never implemented, all characters use the same skin in the game, but the system was already working."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/legion-setup-auto-battle/character-data-system/CharacterSystem2.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/legion-setup-auto-battle/character-data-system/CharacterSystem3.png"
+                "src": "assets/projects/legion-setup-auto-battle/character-data-system/CharacterSystem3.png",
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Battle Audio System",
+        "title": "Game Assembly and Integration",
+        "primaryArea": "programming",
+        "relatedAreas": [
+          "game-design",
+          "art",
+          "audio"
+        ],
+        "skills": [
+          "gameplay-programming",
+          "technical-art"
+        ],
+        "summary": "Assembled the whole game in Unity, integrating the art, VFX and game design from the team into the systems."
+      },
+      {
+        "title": "Dynamic Battle Audio",
         "primaryArea": "programming",
         "relatedAreas": [
           "audio"
         ],
-        "summary": "Developed a Battle Audio System",
+        "summary": "Implementation of battle sound effects with variations.",
         "tabs": [
           {
-            "title": "Battle Audio System",
+            "title": "Dynamic Sounds",
             "skills": [
               "audio-programming",
               "gameplay-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Battle Audio System.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              },
               {
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "AttackSound",
-                  "DamageSound",
-                  "DeathSound",
-                  "Heal",
-                  "MissAttackSound"
+                  "**Sound Events:** each sound is a ScriptableObject with several audio variations. Every time it plays, a variation is picked at random, without repeating the last one.",
+                  "**Random pitch and volume:** each sound plays with a small variation in pitch and volume.",
+                  "**Simultaneous sound limit:** each sound has a limit on how many times it can play at once and a minimum interval between plays.",
+                  "**Sounds per event:** a profile defines which sound plays for each battle event, like attack, missed attack, damage, healing and death.",
+                  "**AudioSource pool:** sounds use reused AudioSources, without creating and destroying objects for every sound."
                 ]
               }
             ],
             "media": [
               {
                 "type": "video",
-                "src": "assets/projects/legion-setup-auto-battle/battle-audio-system/BattleAudioSystem1.mp4"
+                "src": "assets/projects/legion-setup-auto-battle/battle-audio-system/BattleAudioSystem1.mp4",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/legion-setup-auto-battle/battle-audio-system/BattleAudioSystem2.png"
+                "src": "assets/projects/legion-setup-auto-battle/battle-audio-system/BattleAudioSystem2.png",
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Status Effect System",
+        "title": "Forge System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed a Status Effect System",
+        "summary": "Combining items through recipes to create stronger items.",
         "tabs": [
           {
-            "title": "Status Effect System",
+            "title": "Item Forging",
             "skills": [
               "gameplay-programming",
               "ui-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Status Effect System.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              },
-              {
-                "text": "Status Effect System"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/legion-setup-auto-battle/status-effect-system/StatusEffectSystem1.mp4",
-                "autoplay": true,
-                "caption": "Status Effect System"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Battle Feedback System",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "summary": "Developed a Battle Feedback System",
-        "tabs": [
-          {
-            "title": "Battle Feedback System",
-            "skills": [
-              "gameplay-programming",
-              "ui-programming",
-              "audio-programming"
-            ],
-            "content": [
-              "Explain the **purpose** of the Battle Feedback System.",
+              "**Goal:** let the player combine items to create stronger ones.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -367,109 +577,18 @@
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Camera Shake",
-                  "Camera Zoom",
-                  "VFX",
-                  "SFX",
-                  "Floating Text",
-                  "UI Update",
-                  "Object Pool",
-                  "Weapon Trail"
+                  "**Recipes in the data:** each forgeable item has its recipe in its own ScriptableObject, with the required items and amounts.",
+                  "**Recipe check:** when forging, the system counts the items placed in the forge and looks for an item whose recipe is met.",
+                  "**Direct upgrade:** two-item recipes also work by dropping one item on top of another, right on the character's equipment."
                 ]
               }
             ],
             "media": [
               {
                 "type": "video",
-                "src": "assets/projects/legion-setup-auto-battle/battle-feedback-system/BattleFeedbackSystem1.mp4",
+                "src": "assets/projects/legion-setup-auto-battle/forging-system/ForgingSystem.mp4",
                 "autoplay": true,
-                "caption": "Battle Feedback System"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Data-Driven Item & Effect Architecture",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "summary": "Developed a Data-Driven Item & Effect Architecture",
-        "tabs": [
-          {
-            "title": "Data-Driven Item & Effect Architecture",
-            "skills": [
-              "systems-programming",
-              "gameplay-programming"
-            ],
-            "content": [
-              "Explain the **purpose** of the Data-Driven Item & Effect Architecture.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              },
-              {
-                "text": "Data-Driven Item & Effect Architecture"
-              }
-            ],
-            "media": [
-              {
-                "type": "image",
-                "src": "assets/projects/legion-setup-auto-battle/data-driven-system/DataDrivenSystem1.png",
-                "caption": "Data-Driven Item & Effect Architecture"
-              },
-              {
-                "type": "video",
-                "src": "assets/projects/legion-setup-auto-battle/data-driven-system/DataDrivenSystem2.mp4",
-                "autoplay": true,
-                "caption": "Data-Driven Item & Effect Architecture"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Store System",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "summary": "Developed a store system.",
-        "tabs": [
-          {
-            "title": "Store System",
-            "skills": [
-              "gameplay-programming",
-              "ui-programming"
-            ],
-            "content": [
-              "Explain the **purpose** of the store system.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              },
-              {
-                "type": "list",
-                "ordered": false,
-                "items": [
-                  "Reload",
-                  "Items",
-                  "Class",
-                  "Item Rarity"
-                ]
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/legion-setup-auto-battle/store-system/StoreSystem1.mp4",
-                "autoplay": true,
-                "caption": "Store System"
-              },
-              {
-                "type": "image",
-                "src": "assets/projects/legion-setup-auto-battle/store-system/StoreSystem2.png"
-              },
-              {
-                "type": "image",
-                "src": "assets/projects/legion-setup-auto-battle/store-system/StoreSystem3.png"
+                "border": false
               }
             ]
           }
@@ -479,16 +598,16 @@
         "title": "Equipment System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed a equipment system.",
+        "summary": "Equipping items on characters following each slot's rules.",
         "tabs": [
           {
-            "title": "Equipment System",
+            "title": "Slots and Rules",
             "skills": [
               "gameplay-programming",
               "ui-programming"
             ],
             "content": [
-              "Explain the **purpose** of the equipment system.",
+              "**Goal:** let the player equip items on characters only where they make sense.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -497,9 +616,9 @@
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Class",
-                  "Items",
-                  "Skills"
+                  "**Slot by type:** each character has head, armor, shield, equipment, utility, two accessory and five skill slots, and each slot only accepts its own item type.",
+                  "**Rules between slots:** a two-handed weapon can't be equipped together with a shield, and skills can only be equipped by characters of their class.",
+                  "**Upgrade on the slot:** dropping an item on top of another one that forms a recipe upgrades it right on the character, without going through the forge."
                 ]
               }
             ],
@@ -508,103 +627,42 @@
                 "type": "video",
                 "src": "assets/projects/legion-setup-auto-battle/equipment-system/EquipmentSystem.mp4",
                 "autoplay": true,
-                "caption": "store system"
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Tooltip System",
+        "title": "Drag and Drop System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed a tooltip system.",
+        "summary": "Dragging and dropping items, classes and characters, with valid targets highlighted.",
         "tabs": [
           {
-            "title": "Tooltip System",
+            "title": "Drag and Drop",
             "skills": [
+              "gameplay-programming",
               "ui-programming",
-              "gameplay-programming"
+              "input-programming"
             ],
             "content": [
-              "Explain the **purpose** of the tooltip system.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Everything draggable:** items from the shop, inventory, equipment and forge, the classes and the characters on the grid can all be dragged, using the Input System.",
+                  "**Drop targets:** each drop area decides what to do with what was dropped, like buying, equipping, selling or forging. If it's dropped somewhere invalid, the item goes back to where it was.",
+                  "**Valid target highlight:** when you start dragging, the screen darkens and only the slots where the item can be dropped are highlighted."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
-                "src": "assets/projects/legion-setup-auto-battle/tooltip-system/TooltipSystem.mp4",
+                "src": "assets/projects/legion-setup-auto-battle/drag-system/DragSystem.mp4",
                 "autoplay": true,
-                "caption": "store system"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Item Forging System",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "summary": "Developed a forging system.",
-        "tabs": [
-          {
-            "title": "Forging System",
-            "skills": [
-              "gameplay-programming",
-              "ui-programming"
-            ],
-            "content": [
-              "Explain the **purpose** of the forging system.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              },
-              {
-                "text": "Forging System"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/legion-setup-auto-battle/forging-system/ForgingSystem.mp4",
-                "autoplay": true,
-                "caption": "forging system"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Grid System",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "summary": "Developed a grid system.",
-        "tabs": [
-          {
-            "title": "Grid System",
-            "skills": [
-              "gameplay-programming",
-              "ui-programming"
-            ],
-            "content": [
-              "Explain the **purpose** of the grid system.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              },
-              {
-                "text": "Grid System"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/legion-setup-auto-battle/grid-system/GridSystem.mp4",
-                "autoplay": true,
-                "caption": "grid system"
+                "border": false
               }
             ]
           }
@@ -614,18 +672,29 @@
         "title": "Round System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed a Round system.",
+        "summary": "Match progression system based on rounds.",
         "tabs": [
           {
-            "title": "Round System",
+            "title": "Round Progression",
             "skills": [
-              "gameplay-programming"
+              "gameplay-programming",
+              "systems-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Round system.",
+              "**Goal:** control the pace of the match, changing the game as rounds go by.",
               {
                 "type": "heading",
                 "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Phases:** each round has a shop phase, where the player builds the team, and a battle phase.",
+                  "**What changes each round:** the gold received, the characters' base HP and the shop's rarity chances, all defined in config ScriptableObjects.",
+                  "**Wins and losses:** the match ends when the player reaches the max number of wins or the loss limit.",
+                  "**Survival mode:** after reaching the max wins in normal mode, the player can turn on survival mode and keep playing up to a higher win limit."
+                ]
               }
             ],
             "media": [
@@ -633,7 +702,81 @@
                 "type": "image",
                 "src": "assets/projects/legion-setup-auto-battle/round-system/RoundSystem.png",
                 "autoplay": true,
-                "caption": "Round System"
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Grid System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Character positions in the arena set by the grid slots in the UI.",
+        "tabs": [
+          {
+            "title": "Grid Positioning",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming",
+              "input-programming"
+            ],
+            "content": [
+              "**Goal:** let the player choose where each character starts the battle, improving their strategy.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**UI grid linked to the arena:** each slot in the UI grid points to a slot in the 3D arena. The 5 character slots show each one's icon and color.",
+                  "**Drag to reposition:** the player drags a character's slot to another free spot on the grid, and the character moves to the matching position in the arena."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/legion-setup-auto-battle/grid-system/GridSystem.mp4",
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Tooltip System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Item and character info on hover, with stats calculated in real time.",
+        "tabs": [
+          {
+            "title": "Item and Character Tooltips",
+            "skills": [
+              "ui-programming",
+              "gameplay-programming"
+            ],
+            "content": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Item tooltip:** shows the name in its rarity color, the type, the skill's class and calculated stats like damage, cooldown, DPS and stamina cost.",
+                  "**Character tooltip:** shows the class, HP, weapon damage and total stamina, adding up the equipped items and effect bonuses.",
+                  "**Screen position:** the tooltip follows the cursor and switches sides depending on its position so it doesn't go off screen, and the background adjusts to the text size.",
+                  "**Warnings:** the same system shows quick messages, like when the player tries an action that isn't allowed."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/legion-setup-auto-battle/tooltip-system/TooltipSystem.mp4",
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -643,74 +786,58 @@
         "title": "Inventory System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed the inventory system.",
+        "summary": "Implementation of the player's item inventory.",
         "tabs": [
           {
-            "title": "Inventory System",
+            "title": "Inventory",
             "skills": [
               "gameplay-programming",
               "ui-programming"
             ],
             "content": [
-              "Explain the **purpose** of the inventory system.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Automatic sorting:** when an item leaves, the others are reorganized so there are no empty spots in the middle.",
+                  "**Forge selection:** clicking a forge slot opens the inventory in full screen, and clicking an item sends it straight to the forge."
+                ]
               }
             ],
-            "media": []
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/legion-setup-auto-battle/inventory-system/Inventory1.mp4",
+                "autoplay": true,
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/legion-setup-auto-battle/inventory-system/Inventory2.mp4",
+                "autoplay": true,
+                "border": false
+              }
+            ]
           }
         ]
       },
       {
-        "title": "Input Drag System",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "summary": "Developed the input drag system.",
-        "tabs": [
-          {
-            "title": "Input Drag System",
-            "skills": [
-              "gameplay-programming",
-              "ui-programming"
-            ],
-            "content": [
-              "Explain the **purpose** of the input drag system.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": []
-          }
-        ]
-      },
-      {
-        "title": "Game Assembly & Integration",
-        "primaryArea": "programming",
-        "relatedAreas": [
-          "game-design",
-          "art",
-          "audio"
-        ],
-        "summary": "Responsible for assembling and integrating the game's components in Unity."
-      },
-      {
-        "title": "Audio Mixer Implementation",
+        "title": "Audio Mixer",
         "primaryArea": "programming",
         "relatedAreas": [
           "audio"
         ],
         "skills": [
-          "audio-programming"
+          "audio-programming",
+          "ui-programming"
         ],
-        "summary": "Implementation of Audio Mixer."
+        "summary": "Audio Mixer with master, music, ambience and sound effects channels, controlled by sliders in the options menu and saved between sessions."
       },
       {
         "title": "Battle Arena",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "Created Battle Arena.",
+        "summary": "Created the 3D arena where battles take place, from modeling to implementation in the game.",
         "tabs": [
           {
             "title": "Battle Arena",
@@ -721,13 +848,18 @@
               "enviroment-art"
             ],
             "content": [
-              "Explain the **purpose** of the Battle Arena.",
               {
                 "type": "heading",
-                "text": "Implementation"
+                "text": "Process"
               },
               {
-                "text": "Battle Arena"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Modeling:** 3D modeling of the arena.",
+                  "**UV mapping and texturing:** the arena's UVs and textures.",
+                  "**Game implementation:** importing it into Unity and setting up the arena in the battle scene."
+                ]
               }
             ],
             "media": [
@@ -744,49 +876,99 @@
         ]
       },
       {
-        "title": "Post-Processing Setup",
+        "title": "Post-Processing and Lighting",
         "primaryArea": "art",
-        "relatedAreas": [
-          ""
+        "relatedAreas": [],
+        "skills": [
+          "technical-art"
         ],
-        "summary": "Post-Processing and Lightning Setup"
+        "summary": "Set up the post-processing and lighting of the battle scene."
       }
     ],
     "learnings": [
-      "Working with version control in a team of 8 people.",
-      "Structuring gameplay code to be reused across levels."
+      {
+        "title": "User Interface and Interaction (UI/UX)",
+        "items": [
+          "Built complex interfaces with Layout Groups that rearrange themselves based on their content.",
+          "Created dynamic tooltips that show each item's stats and effects in real time.",
+          "Developed a drag and drop system with the Input System, where each area decides what to do with the dropped item."
+        ]
+      },
+      {
+        "title": "Status Effects",
+        "items": [
+          "Implemented a status system with duration and stackable effects."
+        ]
+      },
+      {
+        "title": "Combat Feedback",
+        "items": [
+          "Built a robust combat feedback system."
+        ]
+      },
+      {
+        "title": "Item Rolls",
+        "items": [
+          "Developed item rolls based on rarity and filters."
+        ]
+      },
+      {
+        "title": "Data-Driven Architecture",
+        "items": [
+          "Structured a fully data-driven item and effect architecture with ScriptableObjects. New items and effects are created as data, without writing new code for each one."
+        ]
+      },
+      {
+        "title": "Crafting and Fusion Systems",
+        "items": [
+          "Developed the real-time logic for checking recipes and combining items (forging)."
+        ]
+      },
+      {
+        "title": "Characters and Animation",
+        "items": [
+          "Swapped character skins, Animator Controllers and Avatars in real time, keeping animations working on every swap."
+        ]
+      },
+      {
+        "title": "Dynamic Audio",
+        "items": [
+          "Created a dynamic audio system that reacts to battle events like attacks, misses, damage, healing and deaths."
+        ]
+      },
+      {
+        "title": "Performance Profiling",
+        "items": [
+          "Learned to use the Unity Profiler to check the game's performance."
+        ]
+      }
     ]
   },
   "gallery": [
     {
       "type": "youtube",
       "src": "https://youtu.be/SVll1e44tSo",
-      "caption": "[Placeholder] Gameplay"
+      "caption": "Gameplay"
     },
     {
       "type": "image",
-      "src": "assets/projects/legion-setup-auto-battle/screenshot/Screenshot1.png",
-      "caption": "Screenshot 1"
+      "src": "assets/projects/legion-setup-auto-battle/screenshot/Screenshot1.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/legion-setup-auto-battle/screenshot/Screenshot2.png",
-      "caption": "Screenshot 2"
+      "src": "assets/projects/legion-setup-auto-battle/screenshot/Screenshot2.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/legion-setup-auto-battle/screenshot/Screenshot3.png",
-      "caption": "Screenshot 3"
+      "src": "assets/projects/legion-setup-auto-battle/screenshot/Screenshot3.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/legion-setup-auto-battle/screenshot/Screenshot4.png",
-      "caption": "Screenshot 3"
+      "src": "assets/projects/legion-setup-auto-battle/screenshot/Screenshot4.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/legion-setup-auto-battle/screenshot/Screenshot5.png",
-      "caption": "Screenshot 3"
+      "src": "assets/projects/legion-setup-auto-battle/screenshot/Screenshot5.png"
     }
   ]
 }

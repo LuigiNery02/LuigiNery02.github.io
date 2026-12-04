@@ -351,6 +351,19 @@
     }
   },
   {
+    "id": "game-design-documentation",
+    "name": "Game Design Documentation",
+    "area": "game-design",
+    "icon": "assets/icons/game-design.svg",
+    "order": 4,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
     "id": "rigging",
     "name": "Rigging",
     "area": "animation",

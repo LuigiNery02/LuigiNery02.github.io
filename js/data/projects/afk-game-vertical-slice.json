@@ -12,7 +12,7 @@
   },
   "general": {
     "year": 2025,
-    "status": "abandoned",
+    "status": "completed",
     "technologies": [
       "unity",
       "csharp"
@@ -21,67 +21,66 @@
       "windows"
     ],
     "genres": [
-      "strategy"
+      "auto-battler",
+      "idle",
+      "rpg"
     ],
     "teamSize": 2
   },
   "order": 2,
   "details": {
     "about": [
-      "AFK Game developed as a freelance project for New Art Studios, by a team of 2 people.",
-      "Describe here the premise of the game, its main mechanics and what makes it unique."
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "**AFK Game** is a 3D auto battler where the player creates their own characters, each one with a unique code, and sends them into battle. By battling, the characters level up, improve their attributes and unlock new skills.",
+      "The player can also leave the characters battling while away from the game and get the rewards when they come back. The idea was that, in the future, the characters could be sold as NFTs.",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I worked as a freelancer for New Art Studios, as the developer and only programmer on the project. I received the game design and implemented it, and I also assembled the whole game in Unity.",
+      {
+        "type": "heading",
+        "text": "Outcome"
+      },
+      "The project was a vertical slice. It was finished and delivered, but it never became a full game afterwards."
     ],
     "contributions": [
       {
-        "title": "Character System",
+        "title": "Auto Combat",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed a character system.",
+        "summary": "Team selection, character AI, damage and skills.",
         "tabs": [
           {
-            "title": "Character Creation",
+            "title": "Character Selection",
             "skills": [
               "gameplay-programming",
-              "systems-programming",
               "ui-programming"
             ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the character creation."
-            ],
-            "media": [
+              "**Goal:** let the player build the battle team with the characters they created.",
               {
-                "type": "video",
-                "src": "assets/projects/afk-game-vertical-slice/character-system/CharacterSystem1.mp4",
-                "autoplay": true
+                "type": "heading",
+                "text": "Implementation"
               },
               {
-                "type": "video",
-                "src": "assets/projects/afk-game-vertical-slice/character-system/CharacterSystem2.mp4",
-                "autoplay": true
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**From 1 to 5 characters:** the player picks the characters they want to take into battle and can unpick them before it starts.",
+                  "**Pick order:** each picked character takes the next free position in the arena, so the order the player picks them in defines each one's position in the battle."
+                ]
               }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Combat System",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "summary": "Developed a combat system.",
-        "tabs": [
-          {
-            "title": "Character Battle Selection",
-            "skills": [
-              "gameplay-programming"
-            ],
-            "content": [
-              "Explain the **purpose** of the character battle selection."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/afk-game-vertical-slice/combat-system/CombatSystem1.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           },
@@ -93,7 +92,7 @@
               "animation-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Character AI.",
+              "**Goal:** make the characters fight on their own: pick a target, move to it and attack.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -102,9 +101,9 @@
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Enemy Target Selection",
-                  "Character Movement System",
-                  "Attack Range"
+                  "**Closest target:** the character looks for the closest enemy that's still alive.",
+                  "**Target in front:** the character casts a Raycast forward and attacks the first enemy it finds. If it doesn't find anyone, it looks for the closest one.",
+                  "**Range:** melee characters walk until they're close to the target, and ranged characters stop at a certain distance and shoot projectiles."
                 ]
               }
             ],
@@ -112,136 +111,349 @@
               {
                 "type": "video",
                 "src": "assets/projects/afk-game-vertical-slice/combat-system/CombatSystem2.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           },
           {
-            "title": "Damage System",
+            "title": "Damage",
             "skills": [
               "gameplay-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Damage System.",
+              "**Goal:** calculate each attack based on the attributes of both the attacker and the target.",
               {
                 "type": "heading",
                 "text": "Implementation"
               },
               {
-                "text": "Esquivar"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Hit or dodge:** the chance to hit compares the attacker's accuracy with the target's dodge. If the attack misses, a dodge text shows up above the target.",
+                  "**Physical and magic defense:** depending on the attack type, the damage is reduced by the target's physical or magic defense, up to a reduction limit.",
+                  "**Critical:** every attack has a chance to be critical, which multiplies the damage.",
+                  "**Effects on the target:** before taking HP, the damage goes through the effects active on the target, like barriers or marks that increase the damage taken."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/afk-game-vertical-slice/combat-system/CombatSystem3.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           },
           {
             "title": "Skills",
             "skills": [
-              "gameplay-programming"
+              "gameplay-programming",
+              "systems-programming",
+              "ai-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Skills.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Active and passive:** each character equips one active and one passive class skill, and one active and one passive weapon skill.",
+                  "**Player activation:** during the battle, the player selects a character and uses its active skills whenever they want. Each one has an SP cost, a cast time and a cooldown.",
+                  "**Enemy activation:** enemies have their own behavior that picks one of their skills at random and tries to use it from time to time.",
+                  "**Event-based passives:** passive skills listen to combat events, like attacking, taking damage, defeating an enemy or healing an ally, and act on their own when the event happens.",
+                  "**Class resources:** each class has its own resource used by its skills, like the Warrior's Willpower and the Elementalist's Elemental Charges."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/afk-game-vertical-slice/combat-system/CombatSystem4.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           },
           {
-            "title": "Character's Info",
+            "title": "Character Info",
             "skills": [
               "gameplay-programming",
               "ui-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Character's Info.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Character buttons:** during the battle there's a button for each character on the team, with the class icon and the current SP.",
+                  "**Info panel:** clicking a character shows its nickname, level, class, weapon, equipment and active skills with their name and description.",
+                  "**Skill state:** the skill icon turns gray while the skill can't be used."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/afk-game-vertical-slice/combat-system/CombatSystem5.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Offline Progression System",
+        "title": "Character System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed a AFK system.",
+        "summary": "Creation, management and progression of unique characters.",
         "tabs": [
           {
-            "title": "Offline Progression System",
+            "title": "Character Creation",
+            "skills": [
+              "gameplay-programming",
+              "systems-programming",
+              "ui-programming"
+            ],
+            "content": [
+              "**Goal:** let the player create as many characters as they want, each one unique, and manage them at any time.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Creation:** the player picks the class, the weapon and two preferred attributes, and can also give the character a nickname.",
+                  "**Unique code:** every character gets a code generated in the `ABC.123.DEF.456` format. Before using it, the system checks if that code already exists and, if it does, generates another one.",
+                  "**Character data:** each character keeps its code, nickname, class, weapon, level, attributes, skills and equipment."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/afk-game-vertical-slice/character-system/CharacterSystem1.mp4",
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          },
+          {
+            "title": "Character Editing",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
+            "content": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Nickname and attributes:** the player can change the nickname and redefine the character's preferred attributes.",
+                  "**Skills:** the player chooses which skills to equip from the ones the character has already unlocked.",
+                  "**Equipment:** the player equips and unequips items from the inventory, and the character's stats are recalculated right away.",
+                  "**Delete and create:** when a character is deleted, its equipment goes back to the inventory. The player can also create new characters whenever they want."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/afk-game-vertical-slice/character-system/CharacterSystem2.mp4",
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          },
+          {
+            "title": "Progression and Attributes",
             "skills": [
               "gameplay-programming",
               "systems-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Offline Progression System."
+              "**Goal:** make each character grow in a different way as it battles.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Experience:** the character gains experience equal to the damage it deals to enemies, and the experience needed goes up every level.",
+                  "**Preferred attributes:** when leveling up, one attribute is picked at random to improve. Preferred attributes have a much higher chance of being picked, so two characters of the same class can end up very different.",
+                  "**Battle stats:** HP, SP, damage, accuracy, dodge, defense, attack speed and critical chance are calculated from the attributes, the class and the weapon, and equipment adds its bonuses on top.",
+                  "**New skills:** at some levels the character gets a new random skill, without repeating the ones it already has."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/afk-game-vertical-slice/character-system/CharacterSystem3.png",
+                "border": false,
+                "caption": "Character stats at level 1"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/afk-game-vertical-slice/character-system/CharacterSystem4.png",
+                "border": false,
+                "caption": "Character stats at level 20"
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/afk-game-vertical-slice/character-system/CharacterSystem5.png",
+                "border": false,
+                "caption": "Skill unlocked when leveling up"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Offline Progression (AFK)",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "System that keeps the characters battling for a time chosen by the player, even with the game closed.",
+        "tabs": [
+          {
+            "title": "Offline Progression",
+            "skills": [
+              "gameplay-programming",
+              "systems-programming"
+            ],
+            "content": [
+              "**Goal:** keep the characters earning rewards even while the player is away from the game.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Duration chosen by the player:** the player chooses how long the characters will battle. With the game open, battles restart on their own until the time runs out.",
+                  "**Time away from the game:** when the player leaves, the game saves the date and time, the remaining time and the team's characters. When they come back, it calculates how much time has passed with `DateTime`.",
+                  "**Battle simulation:** since the game was closed, the battles are simulated. The system estimates how many battles would fit in that time and decides each one by comparing the team's damage per second with the enemies'. Wins give rewards.",
+                  "**Back in the game:** if the time is over, the rewards screen shows up. If not, the player gets the rewards from the battles that already happened and the characters go back to battling for the time that's left."
+                ]
+              }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/afk-game-vertical-slice/afk-system/AFKSystem.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
         ]
+      },
+      {
+        "title": "Save System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "JSON save that keeps the characters, the inventory and the progress of the AFK battle.",
+        "tabs": [
+          {
+            "title": "Save System",
+            "skills": [
+              "systems-programming"
+            ],
+            "content": [
+              "**Goal:** keep the characters, the inventory and the progress of the AFK battle from one session to the next.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**JSON file:** all the data lives in a single class, which is converted to JSON and saved on the device, with the option to encrypt the file.",
+                  "**Interface:** the systems that have data implement the same interface, with one function to save and another to load. The save system finds all of them in the scene and calls those functions.",
+                  "**IDs:** skills and equipment are saved by ID and level. When loading, the game looks up those IDs in the lists and equips everything back on the characters."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/afk-game-vertical-slice/save-system/SaveSystem.png",
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Game Assembly and Integration",
+        "primaryArea": "programming",
+        "relatedAreas": [
+          "game-design",
+          "art",
+          "audio"
+        ],
+        "skills": [
+          "gameplay-programming",
+          "technical-art"
+        ],
+        "summary": "Assembled the whole game in Unity, choosing the art and audio assets and integrating them with the game design I received."
       }
     ],
     "learnings": [
-      "Working with version control in a team of 2 people.",
-      "Structuring gameplay code to be reused across levels."
+      {
+        "title": "Character Creation and Data",
+        "items": [
+          "Created a character system where each character keeps its own data, along with a unique code generator that never repeats."
+        ]
+      },
+      {
+        "title": "Auto Battle Combat",
+        "items": [
+          "Developed an automatic combat where AIs fight each other following the combat rules.",
+          "Created a skill system where skills trigger from combat events."
+        ]
+      },
+      {
+        "title": "Data Lookup and Save System",
+        "items": [
+          "Saved only the IDs and levels of each character's skills and equipment. When the game loads, I look up those IDs in the game's lists to equip everything again automatically."
+        ]
+      }
     ]
   },
   "gallery": [
     {
       "type": "video",
-      "src": "assets/projects/afk-game-vertical-slice/AFKGameVerticalSliceGameplay.mp4"
+      "src": "assets/projects/afk-game-vertical-slice/AFKGameVerticalSliceGameplay.mp4",
+      "caption": "Gameplay"
     },
     {
       "type": "image",
-      "src": "assets/projects/afk-game-vertical-slice/screenshots/Screenshot1.png",
-      "caption": "Screenshot 1"
+      "src": "assets/projects/afk-game-vertical-slice/screenshots/Screenshot1.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/afk-game-vertical-slice/screenshots/Screenshot2.png",
-      "caption": "Screenshot 2"
+      "src": "assets/projects/afk-game-vertical-slice/screenshots/Screenshot2.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/afk-game-vertical-slice/screenshots/Screenshot3.png",
-      "caption": "Screenshot 3"
+      "src": "assets/projects/afk-game-vertical-slice/screenshots/Screenshot3.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/afk-game-vertical-slice/screenshots/Screenshot4.png",
-      "caption": "Screenshot 4"
+      "src": "assets/projects/afk-game-vertical-slice/screenshots/Screenshot4.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/afk-game-vertical-slice/screenshots/Screenshot5.png",
-      "caption": "Screenshot 5"
+      "src": "assets/projects/afk-game-vertical-slice/screenshots/Screenshot5.png"
     }
   ]
 }

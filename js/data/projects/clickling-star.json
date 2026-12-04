@@ -7,7 +7,8 @@
     "subtype": ""
   },
   "organization": {
-    "name": "Luigi Games"
+    "name": "Luigi Games",
+    "icon": "assets/icons/luigi-games.svg"
   },
   "general": {
     "year": 2026,
@@ -19,10 +20,10 @@
       "cubase"
     ],
     "platforms": [
-      "windows"
+      "web"
     ],
     "genres": [
-      "action-adventure"
+      "idle"
     ],
     "teamSize": 1
   },
@@ -34,59 +35,84 @@
   ],
   "order": 9,
   "details": {
-    "about": [],
+    "about": [
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "**Clickling Star** is a clicker game. Mand is a star about to fade away due to a lack of energy, and the player needs to help her shine again. Each click on Mand generates energy, which can be spent on upgrades that produce energy automatically.",
+      "As the energy grows, Mand changes and the space around her gets more and more distorted.",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I made the game on my own, with the goal of learning Scratch. I chose a genre and mechanics I hadn't used in other games yet, so that, even though it's simple, it would be something new.",
+      "All the programming logic, art, music and sound effects were made by me."
+    ],
     "contributions": [
       {
         "title": "Click System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "Developed the click system.",
+        "summary": "Clicking the star generates energy, and the star reacts to the energy collected.",
         "tabs": [
           {
             "title": "Click System",
+            "skills": [
+              "gameplay-programming",
+              "audio-programming"
+            ],
             "content": [
-              "Explain the **purpose** of the Click System.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Click:** each click on Mand generates energy and plays the click sound.",
+                  "**A star that heats up:** Mand starts with a cold, bluish look and turns yellow when she reaches 100 energy.",
+                  "**Heat and distortion:** the energy effect behind the star spins and gets more distorted the more energy the player has, and the background also distorts to show the star's power."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/clickling-star/click-system/ClickSystem.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Clicks Per Second System",
+        "title": "Clicks per Second",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "Developed the Clicks Per Second System.",
+        "summary": "Upgrades bought with energy that generate automatic clicks.",
         "tabs": [
           {
-            "title": "Click System",
+            "title": "Clicks per Second",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
             "content": [
-              "Explain the **purpose** of the Clicks Per Second System.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Upgrades:** the player spends energy on upgrades that generate automatic clicks per second.",
+                  "**8 levels:** the upgrades go from 1 up to 30 billion clicks per second, with the cost going up at each level.",
+                  "**Repeat purchases:** each upgrade can be bought several times, adding up the clicks per second."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/clickling-star/clicks-per-second-system/ClicksPerSecondSystem.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -97,17 +123,26 @@
         "primaryArea": "art",
         "relatedAreas": [],
         "skills": [
-          "digital-illustration"
+          "digital-illustration",
+          "ui-art"
         ],
-        "summary": "Game Art.",
+        "summary": "All of the game's 2D art.",
         "tabs": [
           {
             "title": "Game Art",
             "content": [
-              "Explain the **purpose** of the Game Art.",
               {
                 "type": "heading",
-                "text": "Implementation"
+                "text": "Process"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Star:** I drew both versions of Mand, the cold one and the warm one, and the light effect behind her.",
+                  "**Background:** I drew the game's space background.",
+                  "**Interface:** I drew the buttons, the bar, the tabs and the energy and clicks per second icons."
+                ]
               }
             ],
             "media": [
@@ -120,40 +155,53 @@
               {
                 "type": "image",
                 "src": "assets/projects/clickling-star/game-art/ColdStar.png",
-                "width": "1/3"
+                "width": "1/3",
+                "border": false
               },
               {
                 "type": "image",
                 "src": "assets/projects/clickling-star/game-art/Light.png",
-                "width": "1/3"
+                "width": "1/3",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/clickling-star/game-art/Background.png"
+                "src": "assets/projects/clickling-star/game-art/Background.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/clickling-star/game-art/Button.png"
+                "src": "assets/projects/clickling-star/game-art/Button.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/clickling-star/game-art/Bar.png"
+                "src": "assets/projects/clickling-star/game-art/Bar.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/clickling-star/game-art/Tab.png"
+                "src": "assets/projects/clickling-star/game-art/Tab.png",
+                "width": "1/2",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/clickling-star/game-art/EnergyIcon.png"
+                "src": "assets/projects/clickling-star/game-art/Arrow.png",
+                "width": "1/2",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/clickling-star/game-art/ClicksPerSecondIcon.png"
+                "src": "assets/projects/clickling-star/game-art/EnergyIcon.png",
+                "width": "1/2",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/clickling-star/game-art/Arrow.png"
+                "src": "assets/projects/clickling-star/game-art/ClicksPersSecondIcon.png",
+                "width": "1/2",
+                "border": false
               }
             ]
           }
@@ -163,38 +211,16 @@
         "title": "Art Direction",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "Art Direction.",
-        "tabs": [
-          {
-            "title": "Art Direction",
-            "skills": [
-              "art-direction"
-            ],
-            "content": [
-              "Explain the **purpose** of the Art Direction.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": []
-          }
-        ]
-      },
-      {
-        "title": "Gameplay Design",
-        "primaryArea": "game-design",
-        "relatedAreas": [],
         "skills": [
-          "gameplay-design"
+          "art-direction"
         ],
-        "summary": "Design."
+        "summary": "I defined the game's visual style."
       },
       {
         "title": "Game Music",
         "primaryArea": "audio",
         "relatedAreas": [],
-        "summary": "Developed Game Music.",
+        "summary": "Composition and production of the game's music.",
         "tabs": [
           {
             "title": "Game Music",
@@ -203,17 +229,14 @@
               "music-production"
             ],
             "content": [
-              "Explain the **purpose** of the Game Music.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "I composed and produced the game's music."
             ],
             "media": [
               {
                 "type": "audio",
                 "src": "assets/projects/clickling-star/audio/music/StarTheme.mp3",
-                "caption": "Game Music"
+                "caption": "Game Music",
+                "border": false
               }
             ]
           }
@@ -223,7 +246,7 @@
         "title": "Sound Effects",
         "primaryArea": "audio",
         "relatedAreas": [],
-        "summary": "Developed Sound Effects.",
+        "summary": "Creation of the game's sound effects.",
         "tabs": [
           {
             "title": "Sound Effects",
@@ -231,55 +254,101 @@
               "sound-effects"
             ],
             "content": [
-              "Explain the **purpose** of the Sound Effects.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "I created the game's sound effects."
             ],
             "media": [
               {
                 "type": "audio",
                 "src": "assets/projects/clickling-star/audio/sound-effects/StarSFX.wav",
-                "caption": "Star Click Sound Effect"
+                "caption": "Star Click Sound Effect",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/clickling-star/audio/sound-effects/ArrowSFX.wav",
-                "caption": "Switch Tab Sound Effect"
+                "caption": "Switch Tab Sound Effect",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/clickling-star/audio/sound-effects/B1.wav",
-                "caption": "Button Positive Sound Effect"
+                "caption": "Button Positive Sound Effect",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/clickling-star/audio/sound-effects/B2.wav",
-                "caption": "Button Negative Sound Effect"
+                "caption": "Button Negative Sound Effect",
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Game Design",
+        "primaryArea": "game-design",
+        "relatedAreas": [],
+        "skills": [
+          "game-design-documentation",
+          "gameplay-design",
+          "narrative-design"
+        ],
+        "summary": "Planning the game in a design document.",
+        "tabs": [
+          {
+            "title": "Game Design Document",
+            "content": [
+              {
+                "type": "heading",
+                "text": "What the document defines"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Genre",
+                  "Mechanics",
+                  "Story",
+                  "Progression",
+                  "Art",
+                  "Sound",
+                  "Engine"
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "pdf",
+                "src": "assets/projects/clickling-star/documents/ClicklingStarGDD.pdf",
+                "border": false
               }
             ]
           }
         ]
       }
     ],
-    "learnings": []
+    "learnings": [
+      {
+        "title": "Scratch",
+        "items": [
+          "Learned a new technology, Scratch, bringing programming logic into its blocks."
+        ]
+      }
+    ]
   },
   "gallery": [
     {
       "type": "image",
-      "src": "assets/projects/clickling-star/screenshots/Screenshot1.png",
-      "caption": "Screenshot 1"
+      "src": "assets/projects/clickling-star/screenshots/Screenshot1.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/clickling-star/screenshots/Screenshot2.png",
-      "caption": "Screenshot 2"
+      "src": "assets/projects/clickling-star/screenshots/Screenshot2.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/clickling-star/screenshots/Screenshot3.png",
-      "caption": "Screenshot 3"
+      "src": "assets/projects/clickling-star/screenshots/Screenshot3.png"
     }
   ]
 }

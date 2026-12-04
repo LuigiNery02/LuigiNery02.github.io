@@ -26,42 +26,64 @@
     ],
     "teamSize": 1
   },
+  "playLinks": [
+    {
+      "store": "download",
+      "label": "Download for Windows",
+      "href": "./assets/side-projects/sally-face-game-character/download/SallyFaceGameCharacter.zip"
+    }
+  ],
   "order": 2,
   "details": {
     "about": [
-      "A collection of low poly props modeled for practice and reused in prototypes."
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "A study project about **game-ready characters**, where I chose Sally Face as the character.",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I did the whole process on my own: I created the entire character, from modeling to animation, and then implemented and programmed it in Unity."
     ],
     "contributions": [
       {
         "title": "Character Controller",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Modeled and unwrapped a set of low poly props.",
+        "summary": "Character movement and control.",
         "tabs": [
           {
-            "title": "Character Controller",
+            "title": "Movement and Interaction",
             "skills": [
               "gameplay-programming",
               "animation-programming",
               "audio-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Character Controller.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Movement:** the character idles, walks and runs.",
+                  "**Footsteps:** each of the character's steps plays a sound randomly picked from several footstep sounds.",
+                  "**Picking up the guitar:** the character can pick up the guitar in the environment."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/side-projects/sally-face-game-character/character-controller/CharacterController.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/side-projects/sally-face-game-character/character-controller/Interact.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           },
@@ -73,62 +95,119 @@
               "audio-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Playing Guitar.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Power chords:** with the guitar, the player can play the 7 power chords (C, D, E, F, G, A and B) and also raise or lower them by a half step, each with its own sound and animation.",
+                  "**Camera:** when the character starts playing, the camera switches to a fixed camera looking at him."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
-                "src": "assets/side-projects/sally-face-game-character/character-controller/PlayingGuitar.mp4"
+                "src": "assets/side-projects/sally-face-game-character/character-controller/PlayingGuitar.mp4",
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Third-Person Camera",
+        "title": "Controls",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "input-programming",
+          "ui-programming"
+        ],
+        "summary": "Controls built with the Input System, working with mouse and keyboard and with a gamepad, with the on-screen controls changing based on the device in use.",
+        "tabs": [
+          {
+            "title": "Controls",
+            "content": [
+              "**Goal:** let the player play with mouse and keyboard or with a gamepad, always seeing the right buttons on screen.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Input System:** all controls were built with the Input System, working with mouse and keyboard and with a gamepad.",
+                  "**Action maps:** the controls are split into two action maps, one for walking and one for playing the guitar. Only one of them is active at a time, and they switch when the character starts or stops playing.",
+                  "**Device switching:** the game detects which device the player is using, from mouse movement, a key press, or a gamepad button or stick, and switches instantly.",
+                  "**On-screen controls:** the interface shows the buttons of the device in use, both while walking and while playing the guitar."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/side-projects/sally-face-game-character/input/Input.mp4",
+                "border": false,
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3D Camera",
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
           "gameplay-programming"
         ],
-        "summary": "Modeled and unwrapped a set of low poly props."
-      },
-      {
-        "title": "Player Input",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "skills": [
-          "input-programming"
-        ],
-        "summary": "Player Input.",
-        "tabs": []
+        "summary": "Third-person camera that switches to a fixed camera when the character plays the guitar.",
+        "tabs": [
+          {
+            "title": "3D Camera",
+            "content": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Following the character:** the camera follows the character.",
+                  "**Rotating the camera:** the player rotates the camera around the character.",
+                  "**Fixed camera:** when the character starts playing the guitar, the camera switches to a fixed camera looking at him, and goes back to normal when he stops."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/side-projects/sally-face-game-character/camera/Camera.mp4",
+                "border": false,
+                "autoplay": true
+              }
+            ]
+          }
+        ]
       },
       {
         "title": "Sally Face",
         "primaryArea": "art",
         "relatedAreas": [],
-        "skills": [
-          "3d-character-art"
-        ],
-        "summary": "Modeled and unwrapped a set of low poly props.",
+        "summary": "Modeling, retopology, UV mapping and texturing of the character.",
         "tabs": [
           {
-            "title": "Modelling",
+            "title": "Modeling",
             "skills": [
+              "3d-character-art",
               "sculpting",
               "3d-modeling"
             ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Modelling and Texturing."
+              "**Goal:** create the high-resolution model of the character."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/sally-face-game-character/art/Modelling.jpg"
+                "src": "assets/side-projects/sally-face-game-character/art/Modelling.jpg",
+                "border": false
               }
             ]
           },
@@ -139,12 +218,13 @@
               "uv-mapping"
             ],
             "content": [
-              "Explain the **purpose** of the Modelling and Texturing."
+              "**Goal:** turn the model into a game-ready character, with a low polygon count and organized UVs."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/sally-face-game-character/art/Retopology.png"
+                "src": "assets/side-projects/sally-face-game-character/art/Retopology.png",
+                "border": false
               }
             ]
           },
@@ -154,23 +234,24 @@
               "texturing"
             ],
             "content": [
-              "Explain the **purpose** of the Modelling and Texturing."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/sally-face-game-character/art/Texturing1.png"
+                "src": "assets/side-projects/sally-face-game-character/art/Texturing1.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/side-projects/sally-face-game-character/art/Texturing2.png"
+                "src": "assets/side-projects/sally-face-game-character/art/Texturing2.png",
+                "border": false
               }
             ]
           },
           {
             "title": "Final Renders",
             "content": [
-              "Explain the **purpose** of the Modelling and Texturing.",
+              "The final result of the character.",
               {
                 "type": "link",
                 "label": "View on Sketchfab",
@@ -180,19 +261,23 @@
             "media": [
               {
                 "type": "sketchfab",
-                "src": "https://sketchfab.com/3d-models/sally-face-9eaf16dabf99481e80f9329f2cce874a"
+                "src": "https://sketchfab.com/3d-models/sally-face-9eaf16dabf99481e80f9329f2cce874a",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/side-projects/sally-face-game-character/art/Render1.png"
+                "src": "assets/side-projects/sally-face-game-character/art/Render1.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/side-projects/sally-face-game-character/art/Render2.png"
+                "src": "assets/side-projects/sally-face-game-character/art/Render2.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/side-projects/sally-face-game-character/art/Render3.png"
+                "src": "assets/side-projects/sally-face-game-character/art/Render3.png",
+                "border": false
               }
             ]
           }
@@ -202,40 +287,40 @@
         "title": "Guitar",
         "primaryArea": "art",
         "relatedAreas": [],
-        "skills": [
-          "3d-prop-art"
-        ],
-        "summary": "Guitar",
+        "summary": "Modeling, retopology, UV mapping and texturing of the guitar.",
         "tabs": [
           {
-            "title": "Modelling",
+            "title": "Modeling",
             "skills": [
+              "3d-prop-art",
               "sculpting",
               "3d-modeling"
             ],
             "content": [
-              "Explain the **purpose** of the Modelling and Texturing."
+              "**Goal:** create the high-resolution model of the guitar."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/sally-face-game-character/art/GuitarModelling.jpg"
+                "src": "assets/side-projects/sally-face-game-character/art/GuitarModelling.jpg",
+                "border": false
               }
             ]
           },
           {
-            "title": "Retopology",
+            "title": "Retopology and UV Mapping",
             "skills": [
               "retopology",
               "uv-mapping"
             ],
             "content": [
-              "Explain the **purpose** of the Modelling and Texturing."
+              "**Goal:** make the guitar game-ready, with a low polygon count and organized UVs."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/sally-face-game-character/art/GuitarRetopology.png"
+                "src": "assets/side-projects/sally-face-game-character/art/GuitarRetopology.png",
+                "border": false
               }
             ]
           },
@@ -245,37 +330,38 @@
               "texturing"
             ],
             "content": [
-              "Explain the **purpose** of the Modelling and Texturing."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/sally-face-game-character/art/GuitarTexturing.png"
+                "src": "assets/side-projects/sally-face-game-character/art/GuitarTexturing.png",
+                "border": false
               }
             ]
           },
           {
-            "title": "Final Renders",
+            "title": "Final Render",
             "content": [
-              "Explain the **purpose** of the Modelling and Texturing."
+              "The final result of the guitar."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/sally-face-game-character/art/GuitarRender.jpg"
+                "src": "assets/side-projects/sally-face-game-character/art/GuitarRender.jpg",
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Animations",
+        "title": "Rigging and Animations",
         "primaryArea": "animation",
         "relatedAreas": [],
-        "summary": "Modeled and unwrapped a set of low poly props.",
+        "summary": "Rigging, facial rigging of the eyes and the character's animations.",
         "tabs": [
           {
-            "title": "Animations",
+            "title": "Rigging and Animations",
             "skills": [
               "rigging",
               "weight-painting",
@@ -283,18 +369,12 @@
               "3d-animation"
             ],
             "content": [
-              "Explain the **purpose** of the Animations.",
               {
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Rigging",
-                  "Facial Rigging",
-                  "Weight Paint",
-                  "Idle Animation",
-                  "Walking Animation",
-                  "Running Animation",
-                  "Playing Guitar Animation"
+                  "**Rigging:** I rigged the body and did the facial rigging of the eyes.",
+                  "**Animations:** idle, walking, running and playing each of the 7 power chords."
                 ]
               }
             ],
@@ -302,39 +382,60 @@
               {
                 "type": "video",
                 "src": "assets/side-projects/sally-face-game-character/animation/Idle.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/side-projects/sally-face-game-character/animation/Walking.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/side-projects/sally-face-game-character/animation/Running.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/side-projects/sally-face-game-character/animation/PlayingGuitar.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Guitar Power Chords",
+        "title": "Power Chord Sounds",
         "primaryArea": "audio",
         "relatedAreas": [],
         "skills": [
           "sound-effects"
         ],
-        "summary": "Developed Guitar Power Chords."
+        "summary": "Sound effects for the guitar's 7 power chords."
       }
     ],
     "learnings": [
-      "[Placeholder] Keeping a consistent style across many small assets."
+      {
+        "title": "Game-Ready Character Pipeline",
+        "items": [
+          "I had already done each step in other projects, but here I went through the complete process of a more complex game-ready character in a single project: from modeling, retopology, texturing, rigging and animation all the way to implementing and programming it in Unity."
+        ]
+      },
+      {
+        "title": "Action Maps (Input System)",
+        "items": [
+          "I learned to split the controls into action maps: while the character is playing the guitar, the movement controls are disabled, and while he's walking, the guitar controls are disabled."
+        ]
+      },
+      {
+        "title": "Device-Adaptive Interface",
+        "items": [
+          "I created a system that changes the interface based on the device the player is using."
+        ]
+      }
     ]
   },
   "gallery": []

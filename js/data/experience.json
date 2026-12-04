@@ -8,8 +8,8 @@
       "Programmer"
     ],
     "type": "Freelance",
-    "start": "2026-03",
-    "end": "2026-10",
+    "start": "2025-12",
+    "end": "2026-08",
     "area": "programming",
     "image": "assets/projects/legion-setup-auto-battle/cover.jpg",
     "projectId": "legion-setup-auto-battle"
@@ -24,7 +24,7 @@
     ],
     "type": "Freelance",
     "start": "2025-04",
-    "end": "2025-11",
+    "end": "2025-08",
     "area": "programming",
     "image": "assets/projects/afk-game-vertical-slice/cover.png",
     "projectId": "afk-game-vertical-slice"

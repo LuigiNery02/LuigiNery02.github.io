@@ -7,7 +7,8 @@
     "subtype": ""
   },
   "organization": {
-    "name": "Luigi Games"
+    "name": "Luigi Games",
+    "icon": "assets/icons/luigi-games.svg"
   },
   "general": {
     "year": 2024,
@@ -33,38 +34,108 @@
     {
       "store": "google-play",
       "href": "https://play.google.com/store/apps/details?id=com.luigigames.mathcubes"
+    },
+    {
+      "store": "itch-io",
+      "label": "View on itch.io",
+      "href": "https://luiginery.itch.io/math-cubes"
     }
   ],
   "order": 4,
   "details": {
     "about": [
-      "Math Cubes Description",
-      "Space Cube Github"
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "**Math Cubes** is a casual and addictive game where the goal is to match cubes of the same value to create cubes with double the value and score as many points as possible. The player needs to arrange the cubes on the board with strategy, because if the space fills up and any cube touches the \"limit line\", the game is over.",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I developed Math Cubes on my own, shortly after finishing college, as a study project focused on common mechanics in mobile games. I handled every part of the game: programming, art, music, game design and publishing.",
+      "It was my first game published on the Play Store and my first experience working with ads. Even with monetization, the main focus was learning, from ad integration and daily rewards to recreating mechanics inspired by similar games.",
+      {
+        "type": "heading",
+        "text": "Open Source"
+      },
+      "The game has a beta version that can be played on itch.io, with its code open on GitHub.",
+      {
+        "type": "link",
+        "label": "Play the Beta Version",
+        "href": "https://luiginery.itch.io/space-cube"
+      },
+      {
+        "type": "link",
+        "label": "Beta Version Source Code",
+        "href": "https://github.com/LuigiNery02/Space-Cube"
+      }
     ],
     "contributions": [
       {
-        "title": "Cube Combination",
+        "title": "Core Mechanic",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed a cube combination system.",
+        "summary": "Throwing and combining cubes.",
         "tabs": [
           {
-            "title": "Cube Combination",
+            "title": "Drag and Throw",
             "skills": [
-              "gameplay-programming"
+              "gameplay-programming",
+              "input-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Cube Combination.",
+              "**Goal:** let the player aim and throw the cubes with a single finger.",
               {
                 "type": "heading",
                 "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Aim:** the player drags their finger on the screen to move the cube sideways, with a marker showing where it will land.",
+                  "**Throw:** when the finger is released, the cube is thrown forward and the next cube shows up right after.",
+                  "**Touch events:** the touch area tells the current cube when the player touches, drags and releases, so only the cube being aimed responds."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/math-cubes/cube-combination/CubeCombination.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          },
+          {
+            "title": "Cube Combination",
+            "skills": [
+              "gameplay-programming"
+            ],
+            "content": [
+              "**Goal:** match cubes of the same value to create bigger cubes and score points.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Combination:** when two cubes of the same value touch, both disappear and a cube with double the value shows up in their place, getting a small push.",
+                  "**Score:** each combination adds points based on the value of the new cube.",
+                  "**Limit line:** if any cube touches the limit line, the game is over."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/math-cubes/cube-combination/CubeCombination.mp4",
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -74,7 +145,7 @@
         "title": "Special Cubes",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed the special cubes.",
+        "summary": "Cubes with special effects.",
         "tabs": [
           {
             "title": "X Cube",
@@ -82,17 +153,14 @@
               "gameplay-programming"
             ],
             "content": [
-              "Explain the **purpose** of the X Cube.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "**Effect:** combines with any cube it touches, doubling its value, without needing the same number."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/math-cubes/special-cube/SpecialCube1.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           },
@@ -102,45 +170,14 @@
               "gameplay-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Explosive Cube.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "**Effect:** explodes when it touches another cube, clearing space on the board."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/math-cubes/special-cube/SpecialCube2.mp4",
-                "autoplay": true
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Shop",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "summary": "Developed the shop.",
-        "tabs": [
-          {
-            "title": "Shop",
-            "skills": [
-              "gameplay-programming"
-            ],
-            "content": [
-              "[Placeholder] Explain the **purpose** of the Shop.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/math-cubes/shop/Shop.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -150,7 +187,7 @@
         "title": "Challenge Mode",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed the Challenge Mode.",
+        "summary": "A second game mode, where the player needs to reach an exact value.",
         "tabs": [
           {
             "title": "Challenge Mode",
@@ -158,17 +195,27 @@
               "gameplay-programming"
             ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Challenge Mode.",
+              "**Goal:** give the player a different way to play.",
               {
                 "type": "heading",
                 "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Random value:** at the start of the match, the game picks a value the player needs to reach.",
+                  "**Win or lose:** if the score lands exactly on the value, the player wins. If it goes past it, they lose.",
+                  "**Reward:** winning the challenge gives a lot more coins than a normal match."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/math-cubes/challenge-mode/ChallengeMode.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -178,7 +225,7 @@
         "title": "Ad System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed the Ad System.",
+        "summary": "Ads using Unity Ads.",
         "tabs": [
           {
             "title": "Ad System",
@@ -186,67 +233,117 @@
               "systems-programming"
             ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Ad System.",
+              "**Goal:** monetize the game without getting in the way of the match, and give the player the option to earn rewards by watching ads.",
               {
                 "type": "heading",
                 "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Banner:** an ad stays at the bottom of the screen during the match.",
+                  "**Interstitial:** a fullscreen ad shows up at the end of the match.",
+                  "**Rewarded ad:** the player can watch an ad to get a special cube. The reward is only given if the ad is watched until the end.",
+                  "**Loading:** each ad is loaded before being shown, and the next one is loaded as soon as the current one ends."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/math-cubes/ad-system/AdSystem.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Input Drag System",
+        "title": "Daily Reward",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed the input drag system.",
+        "summary": "Coin reward every 24 hours, with values that change each day.",
         "tabs": [
           {
-            "title": "Input Drag System",
+            "title": "Daily Reward",
             "skills": [
-              "gameplay-programming"
+              "gameplay-programming",
+              "systems-programming"
             ],
             "content": [
-              "Explain the **purpose** of the input drag system.",
+              "**Goal:** give the player a reason to come back to the game every day.",
               {
                 "type": "heading",
                 "text": "Implementation"
-              }
-            ],
-            "media": []
-          }
-        ]
-      },
-      {
-        "title": "Daily Reward System",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "summary": "Developed the Daily Reward System.",
-        "tabs": [
-          {
-            "title": "Daily Reward System",
-            "skills": [
-              "gameplay-programming"
-            ],
-            "content": [
-              "[Placeholder] Explain the **purpose** of the Daily Reward System.",
+              },
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Every 24 hours:** the game saves the date and time of the last claim and only unlocks the next reward after 24 hours.",
+                  "**Internet time:** the date is fetched from the internet, so changing the phone's clock doesn't unlock the reward early.",
+                  "**Consecutive days:** each day has a different coin value, and after the last day the cycle starts over.",
+                  "**Reminder:** when claiming, the game schedules a notification to let the player know when the next reward is available."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/math-cubes/daily-reward-system/DailyRewardSystem.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Push Notifications",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "skills": [
+          "systems-programming"
+        ],
+        "summary": "Local notifications on Android that reach the player even with the game closed, reminding them to come back and play and letting them know when the daily reward is available, in Portuguese or English."
+      },
+      {
+        "title": "Shop",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Shop with scenery items and music bought with coins.",
+        "tabs": [
+          {
+            "title": "Shop",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
+            "content": [
+              "**Goal:** give the player a reason to collect coins and make the game their own.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Coins:** the player earns coins at the end of each match, based on the score, and from the daily reward.",
+                  "**Categories:** the shop has items that change the scenery, like the limit line and the walls, and music.",
+                  "**Buy and equip:** each item can be locked, bought or equipped, and only one item per category stays equipped.",
+                  "**Music preview:** before buying, the player can listen to a snippet of each song."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/math-cubes/shop/Shop.mp4",
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -256,29 +353,31 @@
         "title": "Game Settings",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "Developed the Game Settings.",
+        "summary": "Volume and language settings.",
         "tabs": [
           {
             "title": "Game Settings",
             "skills": [
-              "systems-programming",
-              "ui-programming"
+              "ui-programming",
+              "audio-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Game Settings.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Volume:** the player adjusts the master, music and sound effects volumes, each one linked to an Audio Mixer group.",
+                  "**Language:** the game has Portuguese and English. The first time, the language is chosen based on the phone's language.",
+                  "**Saved settings:** the player's choices are kept the next time they open the game."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/math-cubes/game-settings/GameSettings.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -291,31 +390,22 @@
         "skills": [
           "systems-programming"
         ],
-        "summary": "Developed the Save System."
+        "summary": "JSON save that keeps coins, shop items, special cubes and the daily reward progress."
       },
       {
-        "title": "Push Notifications",
+        "title": "Object Pool",
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
           "systems-programming"
         ],
-        "summary": "Developed the Push Notifications."
-      },
-      {
-        "title": "Object Pooling",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "skills": [
-          "systems-programming"
-        ],
-        "summary": "Developed the Object Pooling."
+        "summary": "The cubes that disappear in combinations go back to an Object Pool and are reused."
       },
       {
         "title": "Game Art",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "Developed the Game Art.",
+        "summary": "The game's art, from particles to the interface.",
         "tabs": [
           {
             "title": "Game Art",
@@ -327,52 +417,80 @@
               "visual-effects"
             ],
             "content": [
-              "Explain the **purpose** of the Game Art.",
               {
                 "type": "heading",
-                "text": "Implementation"
+                "text": "Process"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Game art:** I created the game's art, including the skybox. The toon shaders come from a ready-made asset, which I chose and set up to match the art style.",
+                  "**Particles:** I made the particle effects, like the cube combination and the explosive cube's explosion.",
+                  "**Interface:** I created the art for the game's interface.",
+                  "**Cover and banners:** I made the game's cover art and banners."
+                ]
               }
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/projects/math-cubes/game-art/GameArt0.jpg"
+                "src": "assets/projects/math-cubes/game-art/GameArt0.jpg",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/math-cubes/game-art/GameArt1.png"
+                "src": "assets/projects/math-cubes/game-art/GameArt1.png",
+                "border": false,
+                "width": "1/3"
               },
               {
                 "type": "image",
-                "src": "assets/projects/math-cubes/game-art/GameArt2.png"
+                "src": "assets/projects/math-cubes/game-art/GameArt2.png",
+                "border": false,
+                "width": "1/3"
               },
               {
                 "type": "image",
-                "src": "assets/projects/math-cubes/game-art/GameArt3.png"
+                "src": "assets/projects/math-cubes/game-art/GameArt3.png",
+                "border": false,
+                "width": "1/3"
               },
               {
                 "type": "image",
-                "src": "assets/projects/math-cubes/game-art/GameArt4.png"
+                "src": "assets/projects/math-cubes/game-art/GameArt4.png",
+                "border": false,
+                "width": "1/3"
               },
               {
                 "type": "image",
-                "src": "assets/projects/math-cubes/game-art/GameArt5.png"
+                "src": "assets/projects/math-cubes/game-art/GameArt5.png",
+                "border": false,
+                "width": "1/3"
               },
               {
                 "type": "image",
-                "src": "assets/projects/math-cubes/game-art/GameArt6.png"
+                "src": "assets/projects/math-cubes/game-art/GameArt6.png",
+                "border": false,
+                "width": "1/3"
               },
               {
                 "type": "image",
-                "src": "assets/projects/math-cubes/game-art/GameArt7.png"
+                "src": "assets/projects/math-cubes/game-art/GameArt7.png",
+                "border": false,
+                "width": "1/3"
               },
               {
                 "type": "image",
-                "src": "assets/projects/math-cubes/game-art/GameArt8.png"
+                "src": "assets/projects/math-cubes/game-art/GameArt8.png",
+                "border": false,
+                "width": "1/3"
               },
               {
                 "type": "image",
-                "src": "assets/projects/math-cubes/game-art/GameArt9.png"
+                "src": "assets/projects/math-cubes/game-art/GameArt9.png",
+                "border": false,
+                "width": "1/3"
               }
             ]
           }
@@ -382,24 +500,10 @@
         "title": "Art Direction",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "Art Direction.",
-        "tabs": [
-          {
-            "title": "Art Direction",
-            "skills": [
-              "art-direction"
-            ],
-            "content": [
-              "Explain the **purpose** of the Art Direction.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-            ]
-          }
-        ]
+        "skills": [
+          "art-direction"
+        ],
+        "summary": "I defined the game's visual style, and chose and applied toon shaders that make the art look better and match that style."
       },
       {
         "title": "Game Music",
@@ -409,10 +513,35 @@
           "music-composition",
           "music-production"
         ],
-        "summary": "Developed all the Game Music.",
+        "summary": "Composition and production of all the game's music.",
+        "tabs": [
+          {
+            "title": "Game Music",
+            "content": [
+              {
+                "type": "heading",
+                "text": "Process"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Music:** I composed and produced all of the game's music."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "soundcloud",
+                "src": "https://soundcloud.com/luiginery/sets/math-cubes-game-soundtrack",
+                "border": false
+              }
+            ]
+          }
+        ],
         "links": [
           {
-            "label": "[Placeholder] Listen to all songs",
+            "label": "Listen to all songs",
             "href": "https://soundcloud.com/luiginery/sets/math-cubes-game-soundtrack"
           }
         ]
@@ -424,16 +553,16 @@
         "skills": [
           "gameplay-design"
         ],
-        "summary": "Developed all the Game Design."
+        "summary": "I designed the game's overall structure."
       },
       {
-        "title": "PlayStore Publishing",
+        "title": "Play Store Publishing",
         "primaryArea": "production",
         "relatedAreas": [],
         "skills": [
           "publishing"
         ],
-        "summary": "Publishing the Game on Play Store."
+        "summary": "I handled all the documentation needed to publish the game on the Play Store, ran quality and security tests, and recruited 20 testers, adjusting the game based on their feedback."
       },
       {
         "title": "Landing Page",
@@ -442,7 +571,7 @@
         "skills": [
           "frontend-development"
         ],
-        "summary": "Landing Page.",
+        "summary": "I created a landing page for the game.",
         "links": [
           {
             "label": "Landing Page",
@@ -451,7 +580,39 @@
         ]
       }
     ],
-    "learnings": []
+    "learnings": [
+      {
+        "title": "Core Gameplay",
+        "items": [
+          "Programmed the logic of the game's core mechanic: throwing cubes and combining the ones with the same value."
+        ]
+      },
+      {
+        "title": "Ad Monetization",
+        "items": [
+          "Integrated regular ads and rewarded ads using Unity Ads."
+        ]
+      },
+      {
+        "title": "Player Retention",
+        "items": [
+          "Created a daily reward based on dates, fetching the time from the internet so the player can't cheat by changing the clock.",
+          "Implemented push notifications that reach the player even with the game closed."
+        ]
+      },
+      {
+        "title": "Play Store Publishing",
+        "items": [
+          "Published my first game on the Play Store, going through the documentation and testing with players."
+        ]
+      },
+      {
+        "title": "Web Development",
+        "items": [
+          "Created a landing page for the game."
+        ]
+      }
+    ]
   },
   "gallery": [
     {
@@ -461,28 +622,23 @@
     },
     {
       "type": "image",
-      "src": "assets/projects/math-cubes/screenshots/Screenshot1.png",
-      "caption": "Screenshot 1"
+      "src": "assets/projects/math-cubes/screenshots/Screenshot1.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/math-cubes/screenshots/Screenshot2.png",
-      "caption": "Screenshot 2"
+      "src": "assets/projects/math-cubes/screenshots/Screenshot2.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/math-cubes/screenshots/Screenshot3.png",
-      "caption": "Screenshot 3"
+      "src": "assets/projects/math-cubes/screenshots/Screenshot3.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/math-cubes/screenshots/Screenshot4.png",
-      "caption": "Screenshot 4"
+      "src": "assets/projects/math-cubes/screenshots/Screenshot4.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/math-cubes/screenshots/Screenshot5.png",
-      "caption": "Screenshot 5"
+      "src": "assets/projects/math-cubes/screenshots/Screenshot5.png"
     }
   ]
 }

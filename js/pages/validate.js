@@ -12,15 +12,19 @@ import {
     loadExperience,
     loadAbout
 } from "../systems/data-loader.js";
-import { getEmbedId, EMBED_TYPES } from "../systems/embeds.js";
+import { getEmbedId, EMBED_TYPES, EMBED_SERVICES } from "../systems/embeds.js";
 import { isSafeUrl } from "../systems/rich-text.js";
 
 const problems = [];
 const fileChecks = [];
 
-const MEDIA_TYPES = ["image", "video", "audio"];
+const MEDIA_TYPES = ["image", "video", "audio", "pdf"];
 
 function getMediaFileType(src) {
+    if (/\.pdf$/i.test(src)) {
+        return "pdf";
+    }
+
     if (/\.(mp4|webm|mov|ogv)$/i.test(src)) {
         return "video";
     }
@@ -101,7 +105,7 @@ function checkMedia(file, items, description) {
         }
 
         if (EMBED_TYPES.includes(item.type)) {
-            const service = item.type === "youtube" ? "YouTube" : "Sketchfab";
+            const service = EMBED_SERVICES[item.type];
 
             if (!getEmbedId(item)) {
                 error(file, `${label}: "${item.src}" is not a valid ${service} link.`);
@@ -115,7 +119,7 @@ function checkMedia(file, items, description) {
         }
 
         if (!MEDIA_TYPES.includes(item.type)) {
-            error(file, `${label}: "type" must be "image", "video", "audio", "youtube" or "sketchfab".`);
+            error(file, `${label}: "type" must be "image", "video", "audio", "pdf", "youtube", "sketchfab" or "soundcloud".`);
         } else if (isText(item.src)) {
             const fileType = getMediaFileType(item.src);
 
@@ -302,6 +306,20 @@ function checkProject(file, project, indexEntry, collection, data) {
 
     (details.contributions ?? []).forEach((contribution, index) => {
         checkContribution(file, contribution, index, data.areas, data.skillDefinitions);
+    });
+
+    (Array.isArray(details.learnings) ? details.learnings : []).forEach((learning, index) => {
+        if (typeof learning === "string") {
+            return;
+        }
+
+        if (!isText(learning?.title)) {
+            error(file, `learnings[${index}]: a group needs a "title".`);
+        }
+
+        if (!Array.isArray(learning?.items) || learning.items.length === 0 || !learning.items.every(isText)) {
+            error(file, `learnings[${index}]: "items" must be a non-empty list of texts.`);
+        }
     });
 
     if (details.areaOverviews !== undefined) {
@@ -529,6 +547,24 @@ function checkSiteContent(siteContent, projectsIndex, sideProjectsIndex, data) {
             `skills.${areaId} (technologies.json or skills.json)`
         );
     });
+
+    const game = siteContent.game;
+
+    if (game) {
+        if (!isText(game.title)) {
+            error(file, `game: "title" is missing.`);
+        }
+
+        checkFile(file, game.src, "game.src");
+
+        if (game.cover !== undefined) {
+            checkFile(file, game.cover, "game.cover");
+        }
+
+        if (game.aspectRatio !== undefined && !/^\d+(\.\d+)?\s*\/\s*\d+(\.\d+)?$/.test(game.aspectRatio)) {
+            error(file, `game: "aspectRatio" must look like "16 / 10".`);
+        }
+    }
 }
 
 function checkExperience(experience, projectsIndex, sideProjectsIndex, areas) {

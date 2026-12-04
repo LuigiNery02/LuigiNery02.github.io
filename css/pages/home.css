@@ -21,8 +21,151 @@
     padding-block-end: 40px;
 }
 
-.main-section.skills-section {
+.main-section.skills-section,
+.main-section.experience-section {
     min-height: auto;
+}
+
+.main-section.game-section[hidden] {
+    display: none;
+}
+
+.game-container {
+    padding-inline: 20px;
+    padding-block-end: 40px;
+}
+
+.game-embed {
+    width: 100%;
+    max-width: calc((100svh - var(--header-height) - 260px) * 1.6);
+    margin-inline: auto;
+    overflow: hidden;
+    background-color: var(--card-background-color);
+    border: 2px solid var(--card-border-color);
+    border-radius: 12px;
+}
+
+.game-embed-stage {
+    position: relative;
+    aspect-ratio: var(--game-aspect-ratio, 16 / 9);
+    background-color: #1c1c1c;
+}
+
+.game-embed-frame {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.game-embed-cover {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    width: 100%;
+    padding: 0;
+    color: var(--primary-color);
+    background-color: #1c1c1c;
+    border: none;
+    cursor: pointer;
+}
+
+.game-embed-cover-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.55);
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.game-embed-play {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 84px;
+    height: 84px;
+    padding-left: 6px;
+    box-sizing: border-box;
+    font-size: 32px;
+    color: var(--background-color);
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+}
+
+.game-embed-label {
+    position: relative;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #9a9a9a;
+    transition: color 0.2s ease;
+}
+
+.game-embed-cover:hover .game-embed-play,
+.game-embed-cover:focus-visible .game-embed-play {
+    transform: scale(1.08);
+}
+
+.game-embed-cover:hover .game-embed-label,
+.game-embed-cover:focus-visible .game-embed-label {
+    color: var(--primary-color);
+}
+
+.game-embed-cover:hover .game-embed-cover-image,
+.game-embed-cover:focus-visible .game-embed-cover-image {
+    filter: brightness(0.4);
+    transform: scale(1.03);
+}
+
+.game-embed-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 16px;
+    border-top: 2px solid var(--card-border-color);
+}
+
+.game-embed-hint {
+    font-size: 13px;
+    color: #9a9a9a;
+}
+
+.game-embed-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    height: 36px;
+    padding: 0 14px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--primary-color);
+    background-color: var(--card-background-color);
+    border: 1px solid var(--secondary-color);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+}
+
+.game-embed-button:hover:not(:disabled),
+.game-embed-button:focus-visible {
+    background-color: #3a3a3a;
+    border-color: var(--card-border-color);
+}
+
+.game-embed-button:disabled {
+    opacity: 0.4;
+    cursor: default;
 }
 
 @media (min-width: 805px) {

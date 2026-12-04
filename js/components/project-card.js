@@ -1,5 +1,5 @@
 import { fitTextToWidth } from "../systems/fit-text.js";
-import { getProjectAreas, isProjectPlayable } from "../systems/project-data.js";
+import { getProjectAreas, isProjectPlayable, sortByAreaOrder } from "../systems/project-data.js";
 
 const STATUS_ICONS = {
     completed: { image: "assets/icons/status/completed.svg", label: "Completed" },
@@ -76,9 +76,11 @@ export function createProjectCard(project, technologies, areas) {
     const areaContainer = document.createElement("div");
     areaContainer.classList.add("project-card-areas");
 
-    const projectAreas = getProjectAreas(project)
-        .map(areaId => areas.find(item => item.id === areaId))
-        .filter(Boolean);
+    const projectAreas = sortByAreaOrder(
+        getProjectAreas(project)
+            .map(areaId => areas.find(item => item.id === areaId))
+            .filter(Boolean)
+    );
 
     projectAreas.slice(0, VISIBLE_CARD_AREAS).forEach(area => {
         const tag = document.createElement("span");

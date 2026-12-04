@@ -7,7 +7,8 @@
     "subtype": ""
   },
   "organization": {
-    "name": "Luigi Games"
+    "name": "Luigi Games",
+    "icon": "assets/icons/luigi-games.svg"
   },
   "general": {
     "year": 2026,
@@ -23,29 +24,40 @@
       "windows"
     ],
     "genres": [
-      "strategy"
+      "beat-em-up"
     ],
     "teamSize": 1
   },
   "order": 13,
   "details": {
-    "about": [],
+    "about": [
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "A 3D beat 'em up that's still in development and doesn't have a name yet. The idea is to have anime-style art and fully dynamic audio, made with FMOD.",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I'm developing the game on my own. For now the focus is on the mechanics, which is why the characters are ready-made VRoid Studio models, which I'll texture and customize later."
+    ],
     "contributions": [
       {
-        "title": "Character Controller",
+        "title": "Character State Machine",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Character Controller.",
+        "summary": "State machine shared between the player and the enemies, controlling everything the character can do.",
         "tabs": [
           {
-            "title": "Character State Machine",
+            "title": "State Machine",
             "skills": [
               "systems-programming",
               "gameplay-programming",
               "animation-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Character State Machine.",
+              "**Goal:** make sure the character only does one thing at a time and that each action can only be interrupted by the right actions.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -54,20 +66,21 @@
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Free",
-                  "Attacking",
-                  "Attacking Finisher",
-                  "Dodging",
-                  "Blocking",
-                  "Stunned",
-                  "Parrying",
-                  "Hurt",
-                  "Fall",
-                  "Dead"
+                  "**10 states:** free, attacking, finishing the combo, dodging, blocking, stunned, parrying, hurt, fallen and dead.",
+                  "**Allowed transitions:** each state defines which states it can go to. For example, in the middle of a combo's final hit, the character only leaves it by finishing the hit, getting hurt or getting knocked down.",
+                  "**Player and enemies:** the same state machine is used by the player and by the enemies.",
+                  "**Systems that react:** animations, sound effects and facial expressions listen to state changes and react on their own, each one configured as data in the Inspector."
                 ]
               }
             ],
-            "media": []
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/character-controller/Attacking.mp4",
+                "autoplay": true,
+                "border": false
+              }
+            ]
           },
           {
             "title": "Free State",
@@ -76,19 +89,11 @@
               "animation-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Free State.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              },
               {
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Idle",
-                  "Walking",
-                  "Running",
-                  "Jumping"
+                  "**Movement:** the character idles, walks, runs and jumps."
                 ]
               }
             ],
@@ -97,25 +102,29 @@
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/character-controller/Idle.mp4",
                 "autoplay": true,
-                "caption": "Idle"
+                "caption": "Idle",
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/character-controller/Walking.mp4",
                 "autoplay": true,
-                "caption": "Walking"
+                "caption": "Walking",
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/character-controller/Running.mp4",
                 "autoplay": true,
-                "caption": "Running"
+                "caption": "Running",
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/character-controller/Jumping.mp4",
                 "autoplay": true,
-                "caption": "Jumping"
+                "caption": "Jumping",
+                "border": false
               }
             ]
           },
@@ -126,17 +135,12 @@
               "animation-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Free State.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              },
               {
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Attacking",
-                  "Attacking Finisher"
+                  "**Attacking:** during regular hits, the player can still chain the next attack, dodge, block or parry.",
+                  "**Final hit:** the combo's last hit can't be canceled by the player, and can only be interrupted if the character gets hurt or knocked down."
                 ]
               }
             ],
@@ -145,27 +149,33 @@
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/character-controller/Attacking.mp4",
                 "autoplay": true,
-                "caption": "Attacking"
+                "caption": "Attacking",
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/character-controller/AttackingFinisher.mp4",
                 "autoplay": true,
-                "caption": "Attacking Finisher"
+                "caption": "Attacking Finisher",
+                "border": false
               }
             ]
           },
           {
-            "title": "Dodging State",
+            "title": "Dodge",
             "skills": [
               "gameplay-programming",
               "animation-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Free State.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Evade:** the character dashes quickly in the direction it's facing and takes no damage during the dodge.",
+                  "**Pass through enemies:** during the dodge, the character passes through enemies.",
+                  "**Cooldown:** after dodging, the player has to wait a moment before dodging again."
+                ]
               }
             ],
             "media": [
@@ -173,21 +183,25 @@
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/character-controller/Dodging.mp4",
                 "autoplay": true,
-                "caption": "Dodging"
+                "caption": "Dodging",
+                "border": false
               }
             ]
           },
           {
-            "title": "Blocking State",
+            "title": "Block and Stun",
             "skills": [
               "gameplay-programming",
               "animation-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Free State.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Block stamina:** each blocked hit uses stamina, which only recovers when the player isn't blocking.",
+                  "**Stunned:** if the stamina runs out while blocking, the character is stunned for a few seconds and left vulnerable."
+                ]
               }
             ],
             "media": [
@@ -195,43 +209,33 @@
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/character-controller/Blocking.mp4",
                 "autoplay": true,
-                "caption": "Blocking"
-              }
-            ]
-          },
-          {
-            "title": "Stunned State",
-            "skills": [
-              "gameplay-programming",
-              "animation-programming"
-            ],
-            "content": [
-              "Explain the **purpose** of the Free State.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
+                "caption": "Blocking",
+                "border": false
+              },
               {
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/character-controller/Stunned.mp4",
                 "autoplay": true,
-                "caption": "Stunned"
+                "caption": "Stunned",
+                "border": false
               }
             ]
           },
           {
-            "title": "Parrying State",
+            "title": "Parry",
             "skills": [
               "gameplay-programming",
               "animation-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Free State.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Short window:** the parry is active for a fraction of a second.",
+                  "**Successful parry:** if a hit lands on the player during that window, the damage is canceled, the character turns to the attacker and the parry cooldown is reset.",
+                  "**Missed parry:** if no hit comes, the player has to wait for the cooldown before trying again."
+                ]
               }
             ],
             "media": [
@@ -239,29 +243,26 @@
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/character-controller/Parrying.mp4",
                 "autoplay": true,
-                "caption": "Parrying"
+                "caption": "Parrying",
+                "border": false
               }
             ]
           },
           {
-            "title": "Damage State",
+            "title": "Damage States",
             "skills": [
               "gameplay-programming",
               "animation-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Free State.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              },
               {
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Hurt",
-                  "Fall",
-                  "Dead"
+                  "**Hurt:** regular hits leave the character hurt for a moment, interrupting what it was doing.",
+                  "**Fallen:** strong hits knock the character down for a while.",
+                  "**Dead:** when health runs out, the character dies, and this state takes priority over every other one.",
+                  "**Defined by the attack:** each attack defines the damage, the knockback force and how long the target stays hurt or down."
                 ]
               }
             ],
@@ -270,19 +271,22 @@
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/character-controller/Hurt.mp4",
                 "autoplay": true,
-                "caption": "Hurt"
+                "caption": "Hurt",
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/character-controller/Fall.mp4",
                 "autoplay": true,
-                "caption": "Fall"
+                "caption": "Fall",
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/character-controller/Dead.mp4",
                 "autoplay": true,
-                "caption": "Dead"
+                "caption": "Dead",
+                "border": false
               }
             ]
           }
@@ -292,7 +296,7 @@
         "title": "Combat System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed a combat system.",
+        "summary": "Data-driven combos and encounters with enemy waves.",
         "tabs": [
           {
             "title": "Combo System",
@@ -301,7 +305,7 @@
               "systems-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Combo System.",
+              "**Goal:** create varied combos without having to write new code for each attack.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -310,8 +314,11 @@
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Light Attack",
-                  "Heavy Attack"
+                  "**Attacks as data:** each combo is a list of hits, and each hit defines its type (light or heavy), animation, duration, damage, hitbox, camera shake, visual effects and sounds.",
+                  "**Sequences:** the system compares the sequence of light and heavy hits the player pressed with the available combos. If the sequence breaks, a new combo starts.",
+                  "**Buffered hit:** pressing an attack during another one stores the next hit, which comes out as soon as the current one ends.",
+                  "**Ground and air:** there are separate combos for the ground and the air, and each weapon can have its own combos.",
+                  "**Hitbox from the animation:** the hitbox turns on and off through animation events, at the exact moment of the hit."
                 ]
               }
             ],
@@ -319,21 +326,25 @@
               {
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/combat-system/LightAttack1.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/combat-system/LightAttack2.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/combat-system/HeavyAttack.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               },
               {
                 "type": "video",
-                "src": "assets/projects/beat-em-up-project/combat-system/ComboSettings.mp4"
+                "src": "assets/projects/beat-em-up-project/combat-system/ComboSettings.mp4",
+                "border": false
               }
             ]
           },
@@ -344,102 +355,27 @@
               "audio-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Encounters.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Arena:** when entering the encounter area, walls close off the arena.",
+                  "**Waves:** enemies show up in waves, and the next wave only starts when everyone in the current one is defeated.",
+                  "**Music:** each wave changes the battle music through FMOD, and the end of the encounter changes the music again and opens the arena."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/combat-system/Encounter1.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/beat-em-up-project/combat-system/Encounter2.png"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Weapon System",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "summary": "Weapon System.",
-        "tabs": [
-          {
-            "title": "Weapon System",
-            "skills": [
-              "gameplay-programming",
-              "systems-programming"
-            ],
-            "content": [
-              "Explain the **purpose** of the Weapon System.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/beat-em-up-project/weapon-system/WeaponSystem1.mp4",
-                "autoplay": true
-              },
-              {
-                "type": "image",
-                "src": "assets/projects/beat-em-up-project/weapon-system/WeaponSystem2.png"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "FMOD",
-        "primaryArea": "programming",
-        "relatedAreas": [
-          "audio"
-        ],
-        "summary": "FMOD.",
-        "tabs": [
-          {
-            "title": "Battle Music",
-            "skills": [
-              "audio-programming"
-            ],
-            "content": [
-              "Explain the **purpose** of the Battle Music.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "image",
-                "src": "assets/projects/beat-em-up-project/audio/fmod/FmodMusic.png"
-              }
-            ]
-          },
-          {
-            "title": "SFX",
-            "skills": [
-              "audio-programming"
-            ],
-            "content": [
-              "Explain the **purpose** of the SFX.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/beat-em-up-project/audio/fmod/FmodSFX.mp4"
+                "src": "assets/projects/beat-em-up-project/combat-system/Encounter2.png",
+                "border": false
               }
             ]
           }
@@ -449,27 +385,143 @@
         "title": "Enemy AI",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed Enemy AI.",
+        "summary": "Enemies that chase the player, line up to attack and take turns attacking.",
         "tabs": [
           {
-            "title": "Combo System",
+            "title": "Enemy AI",
             "skills": [
-              "gameplay-programming",
               "ai-programming",
-              "audio-programming"
+              "gameplay-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Enemy AI.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Chase:** when the player gets close, the enemy starts chasing them.",
+                  "**Line up to attack:** the enemy positions itself on the same line as the player before attacking, with a small margin so it doesn't keep stepping in and out of attack position.",
+                  "**Taking turns:** a coordinator limits how many enemies attack at the same time, and the others wait their turn.",
+                  "**Enemy combos:** enemies use the same combo system as the player, picking one of their combos at random, and cancel the attack if the player leaves their range."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/enemy-ai/EnemyAI.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Dynamic Audio (FMOD)",
+        "primaryArea": "programming",
+        "relatedAreas": [
+          "audio"
+        ],
+        "summary": "Dynamic music and sound effects with FMOD.",
+        "tabs": [
+          {
+            "title": "Battle Music",
+            "skills": [
+              "audio-programming"
+            ],
+            "content": [
+              "**Goal:** make the music follow what's happening in the game.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**One event, several states:** the music is a single FMOD event with a state parameter.",
+                  "**Changed by encounters:** encounters change that parameter at each wave, and the music switches sections in FMOD."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/beat-em-up-project/audio/fmod/FmodMusic.png",
+                "border": false
+              }
+            ]
+          },
+          {
+            "title": "Sound Effects",
+            "skills": [
+              "audio-programming"
+            ],
+            "content": [
+              "**Goal:** create sound effects that don't get repetitive during fights.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Sounds per hit:** each hit has its own swing and impact sound, defined in the combo data.",
+                  "**Sounds per state and movement:** changing state, jumping and landing play their own sounds.",
+                  "**No repetition:** in FMOD, each effect is an event with several sounds that picks one at random, with variations in pitch and volume, so the same sound never plays exactly the same way."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/audio/fmod/FmodSFX.mp4",
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Weapon System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Weapons with their own combos and limited uses.",
+        "tabs": [
+          {
+            "title": "Weapon System",
+            "skills": [
+              "gameplay-programming",
+              "systems-programming"
+            ],
+            "content": [
+              "**Goal:** add variety to combat with weapons that change the player's attacks.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Pick up and swap:** the player picks up the closest weapon, and the weapon they were holding drops to the ground.",
+                  "**Weapon combos:** each weapon is a ScriptableObject with its own combos and animations.",
+                  "**Limited uses:** each hit that lands uses up one of the weapon's uses, and it breaks when they run out."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/beat-em-up-project/weapon-system/WeaponSystem1.mp4",
+                "autoplay": true,
+                "border": false
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/beat-em-up-project/weapon-system/WeaponSystem2.png",
+                "border": false
               }
             ]
           }
@@ -479,48 +531,53 @@
         "title": "Skill Tree",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "Developed Skill Tree.",
+        "summary": "Skill tree unlocked with points earned by defeating enemies.",
         "tabs": [
           {
             "title": "Skill Tree",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
             "content": [
-              "Explain the **purpose** of the Skill Tree.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Points:** defeating enemies gives skill points.",
+                  "**Prerequisites:** each skill has a cost and can require other skills to be unlocked first.",
+                  "**Skills as data:** each skill is a ScriptableObject with its own bonuses."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/beat-em-up-project/skill-tree/SkillTree.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Player Input",
+        "title": "Controls",
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
           "input-programming"
         ],
-        "summary": "Player Input.",
-        "tabs": []
+        "summary": "Controls built with the Input System for different types of devices."
       },
       {
-        "title": "Object Pooling",
+        "title": "Object Pool",
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
           "systems-programming"
         ],
-        "summary": "Developed the Object Pooling."
+        "summary": "Enemies and visual effects are reused through Object Pools, and each object goes back to its initial state when it's reused."
       },
       {
         "title": "Game Music",
@@ -530,7 +587,22 @@
           "music-composition",
           "music-production"
         ],
-        "summary": "Developed the Game Music.",
+        "summary": "Composition and production of the game's music.",
+        "tabs": [
+          {
+            "title": "Game Music",
+            "content": [
+              "I composed and produced the game's music, split into sections that FMOD switches between during encounters."
+            ],
+            "media": [
+              {
+                "type": "soundcloud",
+                "src": "https://soundcloud.com/luiginery/sets/beat-em-up-project-soundtrack",
+                "border": false
+              }
+            ]
+          }
+        ],
         "links": [
           {
             "label": "Listen",
@@ -539,7 +611,40 @@
         ]
       }
     ],
-    "learnings": []
+    "learnings": [
+      {
+        "title": "Character State Machine",
+        "items": [
+          "Created a complex state machine for the characters, used by both the player and the enemies."
+        ]
+      },
+      {
+        "title": "Combat Mechanics",
+        "items": [
+          "Programmed combat mechanics like combos, dodging, blocking, parrying and weapons."
+        ]
+      },
+      {
+        "title": "Data-Driven Combos",
+        "items": [
+          "Created a data-driven combo and attack system, where each attack is configured as data, without needing new code."
+        ]
+      },
+      {
+        "title": "Dynamic Audio with FMOD",
+        "items": [
+          "Learned to use FMOD.",
+          "Changed the game's music through parameters in FMOD events.",
+          "Created dynamic, non-repetitive sound effects in FMOD."
+        ]
+      },
+      {
+        "title": "VRoid Studio",
+        "items": [
+          "Learned to use VRoid Studio to create anime-style characters."
+        ]
+      }
+    ]
   },
   "gallery": []
 }

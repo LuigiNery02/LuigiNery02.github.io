@@ -7,10 +7,11 @@
     "subtype": ""
   },
   "organization": {
-    "name": "Luigi Games"
+    "name": "Luigi Games",
+    "icon": "assets/icons/luigi-games.svg"
   },
   "general": {
-    "year": 2026,
+    "year": 2024,
     "status": "working",
     "technologies": [
       "unity",
@@ -20,21 +21,27 @@
       "windows"
     ],
     "genres": [
-      "strategy"
+      "metroidvania",
+      "shooter"
     ],
     "teamSize": 4
   },
   "order": 16,
   "details": {
     "about": [
-    ],
-    "contributions": [
       {
-      }
+        "type": "heading",
+        "text": "Overview"
+      },
+      "**Lost Planet** is a 2D single-player side scroller, a fast-paced metroidvania shooter with an epic adventure. Play as Prodigus, a human soldier exploring a star system to uncover humanity's whereabouts and their elusive golden world. Battle a hostile alien force in a gripping journey that determines the fate of humanity. Unravel cosmic secrets and triumph against the odds in this thrilling, action-packed adventure!",
+      {
+        "type": "heading",
+        "text": "Development"
+      },
+      "Lost Planet is a project that began in February 2024 with a team of four developers. The game is planned to be released on Steam and aims for high quality."
     ],
-    "learnings": [
-    ]
+    "contributions": [],
+    "learnings": []
   },
-  "gallery": [
-  ]
+  "gallery": []
 }

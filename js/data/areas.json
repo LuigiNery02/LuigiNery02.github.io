@@ -30,7 +30,7 @@
     "name": "Game Design",
     "color": "#E2A04A",
     "group": "game-development",
-    "order": 3
+    "order": 5
   },
   {
     "id": "art",
@@ -45,11 +45,21 @@
         "name": "Sketchfab",
         "url": "https://sketchfab.com/LuigiNery",
         "icon": "assets/icons/sketchfab.svg"
+      },
+      {
+        "name": "itch.io",
+        "url": "https://luiginery3d.itch.io",
+        "icon": "fa-brands fa-itch-io"
+      },
+      {
+        "name": "CGTrader",
+        "url": "https://www.cgtrader.com/designers/luiginery3d",
+        "icon": "assets/icons/cgtrader.svg"
       }
     ],
     "color": "#52A879",
     "group": "game-development",
-    "order": 4,
+    "order": 3,
     "subareas": [
       {
         "id": "2d-art",
@@ -66,7 +76,7 @@
     "name": "Animation",
     "color": "#E27AB8",
     "group": "game-development",
-    "order": 5
+    "order": 6
   },
   {
     "id": "audio",
@@ -80,7 +90,7 @@
     ],
     "color": "#A879D8",
     "group": "game-development",
-    "order": 6
+    "order": 4
   },
   {
     "id": "production",

@@ -19,7 +19,8 @@
       "android"
     ],
     "genres": [
-      "puzzle"
+      "strategy",
+      "educational"
     ],
     "teamSize": 4
   },
@@ -31,31 +32,55 @@
   ],
   "order": 11,
   "details": {
-    "about": [],
+    "about": [
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "**Capitão Saúde** is an educational children's game made to teach kids about disease prevention in a fun and accessible way. With a playful approach and a cartoon visual style, the game uses turn-based strategy mechanics, encouraging learning through interaction.",
+      "The game addresses the topic of cancer in a light, child-friendly way.",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I programmed the whole game and composed all of its music, on a team of 4 people.",
+      "It was my first college game to be published and my first experience developing a mobile game."
+    ],
     "contributions": [
       {
         "title": "Battle System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "Developed the Battle System.",
+        "summary": "Turn-based combat, with battles of different compositions.",
         "tabs": [
           {
             "title": "Battle System",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "Explain the **purpose** of the Battle System.",
+              "**Goal:** teach about disease prevention through battles that are easy for kids to understand.",
               {
                 "type": "heading",
                 "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Turns:** the player and the enemies act one at a time.",
+                  "**Varied battles:** battles change in the number of characters and enemies.",
+                  "**Actions:** the player can attack, heal and choose which enemy takes the attack.",
+                  "**Enemies:** each enemy has its own abilities and randomly picks which character to attack."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/capitao-saude/battle-system/BattleSystem.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -68,58 +93,85 @@
         "skills": [
           "systems-programming"
         ],
-        "summary": "Developed a save system."
+        "summary": "Save built with PlayerPrefs that keeps the stages the player has unlocked."
       },
       {
         "title": "Game Music",
         "primaryArea": "audio",
         "relatedAreas": [],
         "skills": [
-          "music-composition",
-          "music-production"
+          "music-composition"
         ],
-        "summary": "Developed all the Game Music.",
+        "summary": "Composition of all the game's music.",
+        "tabs": [
+          {
+            "title": "Game Music",
+            "content": [
+              "I composed all of the game's music, including the menu theme, the battle theme and the boss theme."
+            ],
+            "media": [
+              {
+                "type": "soundcloud",
+                "src": "https://soundcloud.com/luiginery/sets/capitao-saude-game-soundtrack",
+                "border": false
+              }
+            ]
+          }
+        ],
         "links": [
           {
-            "label": "[Placeholder] Listen to all songs",
+            "label": "Listen to all songs",
             "href": "https://soundcloud.com/luiginery/sets/capitao-saude-game-soundtrack"
           }
         ]
       }
     ],
     "learnings": [
+      {
+        "title": "Mobile Development",
+        "items": [
+          "Worked on a mobile game for the first time and learned how a mobile game works."
+        ]
+      },
+      {
+        "title": "Turn-Based Logic",
+        "items": [
+          "Learned how the logic of a turn-based system works. I made it in a very complex way, but after finishing the game I found ways to improve that logic."
+        ]
+      },
+      {
+        "title": "Saving with PlayerPrefs",
+        "items": [
+          "Learned to save with PlayerPrefs. It's not the most recommended way, but it's how I learned the programming logic behind a save system."
+        ]
+      }
     ]
   },
   "gallery": [
     {
-        "type": "youtube",
-        "src": "https://www.youtube.com/watch?v=Qg2eoMXX-zU",
-        "caption": "Gameplay"
-      },
-      {
-        "type": "image",
-        "src": "assets/projects/capitao-saude/screenshots/Screenshot1.png",
-        "caption": "Screenshot 1"
-      },
-      {
-        "type": "image",
-        "src": "assets/projects/capitao-saude/screenshots/Screenshot2.png",
-        "caption": "Screenshot 2"
-      },
-      {
-        "type": "image",
-        "src": "assets/projects/capitao-saude/screenshots/Screenshot3.png",
-        "caption": "Screenshot 3"
-      },
-      {
-        "type": "image",
-        "src": "assets/projects/capitao-saude/screenshots/Screenshot4.png",
-        "caption": "Screenshot 4"
-      },
-      {
-        "type": "image",
-        "src": "assets/projects/capitao-saude/screenshots/Screenshot5.png",
-        "caption": "Screenshot 5"
-      }
+      "type": "youtube",
+      "src": "https://www.youtube.com/watch?v=Qg2eoMXX-zU",
+      "caption": "Gameplay"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/capitao-saude/screenshots/Screenshot1.png"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/capitao-saude/screenshots/Screenshot2.png"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/capitao-saude/screenshots/Screenshot3.png"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/capitao-saude/screenshots/Screenshot4.png"
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/capitao-saude/screenshots/Screenshot5.png"
+    }
   ]
 }

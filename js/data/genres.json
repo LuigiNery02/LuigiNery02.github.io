@@ -14,5 +14,45 @@
   {
     "id": "strategy",
     "name": "Strategy"
+  },
+  {
+    "id": "auto-battler",
+    "name": "Auto Battler"
+  },
+  {
+    "id": "rpg",
+    "name": "RPG"
+  },
+  {
+    "id": "idle",
+    "name": "Idle"
+  },
+  {
+    "id": "horror",
+    "name": "Horror"
+  },
+  {
+    "id": "roguelite",
+    "name": "Roguelite"
+  },
+  {
+    "id": "shooter",
+    "name": "Shooter"
+  },
+  {
+    "id": "educational",
+    "name": "Educational"
+  },
+  {
+    "id": "beat-em-up",
+    "name": "Beat 'em Up"
+  },
+  {
+    "id": "party",
+    "name": "Party"
+  },
+  {
+    "id": "metroidvania",
+    "name": "Metroidvania"
   }
 ]

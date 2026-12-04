@@ -7,7 +7,8 @@
     "subtype": ""
   },
   "organization": {
-    "name": "Luigi Games"
+    "name": "Luigi Games",
+    "icon": "assets/icons/luigi-games.svg"
   },
   "general": {
     "year": 2026,
@@ -17,22 +18,46 @@
       "csharp"
     ],
     "platforms": [
-      "windows"
+      "windows",
+      "web",
+      "android"
     ],
     "genres": [
-      "strategy"
+      "party"
     ],
     "teamSize": 1
   },
   "order": 15,
   "details": {
     "about": [
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "**Fire vs Water** is a collection of 20 casual minigames that can be played solo or in local multiplayer, on different platforms.",
+      "The idea is to produce many different short games, learning to develop a variety of mechanics in a single project."
     ],
-    "contributions": [
-    ],
+    "contributions": [],
     "learnings": [
+      {
+        "title": "Cross-Platform Development",
+        "items": [
+          "Learned to develop a project for multiple platforms (Windows, web and mobile), with the game detecting at runtime whether the player is using touch or keyboard controls."
+        ]
+      },
+      {
+        "title": "Data-Driven Input",
+        "items": [
+          "Created a data-driven input system, where each minigame has an input profile that defines which types of input it uses and how the touch screen is split between two players."
+        ]
+      },
+      {
+        "title": "Ad Mediation with Unity LevelPlay",
+        "items": [
+          "Learned another one of Unity's ad systems, LevelPlay, which handles ad mediation."
+        ]
+      }
     ]
   },
-  "gallery": [
-  ]
+  "gallery": []
 }

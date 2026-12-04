@@ -7,10 +7,11 @@
     "subtype": ""
   },
   "organization": {
-    "name": "Luigi Games"
+    "name": "Luigi Games",
+    "icon": "assets/icons/luigi-games.svg"
   },
   "general": {
-    "year": 2022,
+    "year": 2025,
     "status": "completed",
     "technologies": [
       "unity",
@@ -24,7 +25,8 @@
       "windows"
     ],
     "genres": [
-      "action-adventure"
+      "horror",
+      "puzzle"
     ],
     "teamSize": 1
   },
@@ -36,33 +38,41 @@
   ],
   "order": 8,
   "details": {
-    "about": [],
+    "about": [
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "**Who Am I?** is a first-person horror game that takes place entirely inside a house. The player wakes up at home, but something feels off: every room hides secrets, and they need to uncover their true identity while solving challenging puzzles and surviving the creatures that now live there.",
+      "The story is never told directly. The game is full of references and clues, and only by connecting the dots does the player understand who they're controlling. The idea was to encourage players to come up with their own theories.",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I developed the game on my own, handling the programming, 3D art, game design, story and music.",
+      "The project started as a study of 3D objects and environments, first-person camera, 3D audio and textures, but it ended up becoming a full horror game. I started it in 2022, paused it that same year, and picked it back up at the start of 2025, when I finished the game."
+    ],
     "contributions": [
       {
         "title": "Character Controller",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Character Controller.",
+        "summary": "Character movement and control.",
         "tabs": [
           {
-            "title": "Behaviours",
+            "title": "Movement",
             "skills": [
               "gameplay-programming",
               "audio-programming"
             ],
             "content": [
-              "Explain the **purpose** of the behaviours.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              },
               {
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Walk",
-                  "Running",
-                  "Crouch"
+                  "**Walk, run and crouch:** each movement has its own speed. When crouching, the character's height lowers gradually.",
+                  "**Head bob:** the camera bobs while the character walks, faster when running and slower when crouching.",
+                  "**Footsteps:** the footstep sound changes based on the movement, higher-pitched when running and lower when crouching."
                 ]
               }
             ],
@@ -70,96 +80,50 @@
               {
                 "type": "video",
                 "src": "assets/projects/who-am-i/character-controller/Walking.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/projects/who-am-i/character-controller/Running.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/projects/who-am-i/character-controller/Crouch.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "First-Person Camera",
+        "title": "Enemy AI",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "First-Person Camera.",
+        "summary": "Creatures that patrol the house and chase the player.",
         "tabs": [
           {
-            "title": "First-Person Camera",
-            "skills": [
-              "gameplay-programming"
-            ],
-            "content": [
-              "Explain the **purpose** of the First-Person Camera.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/who-am-i/camera/Camera.mp4",
-                "autoplay": true
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Interact",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "summary": "Interact.",
-        "tabs": [
-          {
-            "title": "Modelling",
-            "skills": [
-              "gameplay-programming"
-            ],
-            "content": [
-              "Explain the **purpose** of the Interact.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/who-am-i/interact/Interact.mp4",
-                "autoplay": true
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Enemies",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "summary": "Enemies.",
-        "tabs": [
-          {
-            "title": "Enemies",
+            "title": "Enemy AI",
             "skills": [
               "ai-programming",
               "gameplay-programming",
               "animation-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Enemies.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Patrol:** the enemies walk between points in the house using the NavMesh and open doors along the way.",
+                  "**Field of view:** each enemy sees in a cone in front of it, and a Raycast checks if there are walls or objects between it and the player.",
+                  "**Chase:** when it sees the player, the enemy runs after them. If it loses sight of the player, it goes to the last position where it saw them and then goes back to patrolling.",
+                  "**Looking at the player:** when the player is close, the enemy turns its head toward them, using Animation Rigging.",
+                  "**Jumpscare:** if the enemy catches the player, the camera shows only the enemy's jumpscare, using its own render layer.",
+                  "**Mask and gramophone:** using the mask makes the enemies stop chasing the player and keep patrolling. When the gramophone is turned on, its music draws the enemies' attention, and they stay around it until it stops playing."
+                ]
               }
             ],
             "media": [
@@ -167,47 +131,96 @@
                 "type": "video",
                 "src": "assets/projects/who-am-i/enemy-ai/Patrolling.mp4",
                 "autoplay": true,
-                "caption": "Patrolling"
+                "caption": "Patrolling",
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/projects/who-am-i/enemy-ai/Chasing.mp4",
                 "autoplay": true,
-                "caption": "Chasing"
+                "caption": "Chasing",
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/projects/who-am-i/enemy-ai/Jumpscare.mp4",
                 "autoplay": true,
-                "caption": "Jumpscare"
+                "caption": "Jumpscare",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/enemy-ai/Gramophone.mp4",
+                "autoplay": true,
+                "caption": "Gramophone",
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Puzzle",
+        "title": "Puzzles",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Puzzle.",
+        "summary": "Logic for the puzzles the player solves to progress through the house.",
         "tabs": [
           {
-            "title": "Puzzle",
+            "title": "Puzzles",
             "skills": [
               "gameplay-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Puzzle.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Puzzles in sequence:** each solved puzzle unlocks a new part of the house and a new objective, like unlocking a door, finding the mask or gathering scattered parts.",
+                  "**On-screen objectives:** at each step, the current objective shows up on the screen for a few seconds."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/who-am-i/puzzle/Puzzle.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Interaction",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "System for interacting with the objects in the house.",
+        "tabs": [
+          {
+            "title": "Interaction",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
+            "content": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Detection:** a Raycast from the camera detects the interactive object the player is looking at.",
+                  "**Outline and message:** the object gets an outline and a message shows what can be done with it.",
+                  "**Interactive objects:** each object inherits from the same base and defines what happens when interacted with, like doors, switches, keys and items.",
+                  "**Special interactions:** some interactions ask the player to hold the button to perform a special interaction."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/interact/Interact.mp4",
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -217,7 +230,7 @@
         "title": "Mask",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Mask.",
+        "summary": "Mask that makes the player invisible to the enemies for a limited time.",
         "tabs": [
           {
             "title": "Mask",
@@ -226,17 +239,59 @@
               "ui-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Mask.",
+              "**Goal:** give the player a way to escape from the enemies.",
               {
                 "type": "heading",
                 "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Invisible:** while wearing the mask, the enemies can't see the player and stop chasing them.",
+                  "**Limited time:** a bar shows how much mask time is left. When it runs out, it needs to recharge before it can be used again.",
+                  "**Visual feedback:** when the mask is put on, a Post-Processing vignette closes in on the player's view."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/who-am-i/mask/Mask.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "First-Person Camera",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "First-person camera controlled by the player.",
+        "tabs": [
+          {
+            "title": "First-Person Camera",
+            "skills": [
+              "gameplay-programming"
+            ],
+            "content": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Character's view:** the camera sits on the character's head, using Cinemachine.",
+                  "**Mouse and gamepad:** the player looks around with the mouse or the gamepad's analog stick."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/camera/Camera.mp4",
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -246,7 +301,7 @@
         "title": "Inventory",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Inventory.",
+        "summary": "Inventory with the important items the player finds.",
         "tabs": [
           {
             "title": "Inventory",
@@ -255,44 +310,56 @@
               "ui-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Inventory.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Slots:** each collected item takes the next free slot, with its image.",
+                  "**Puzzle items:** the mask, the keys and the parts are kept in the inventory and used to unlock the puzzles."
+                ]
               }
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/projects/who-am-i/inventory/Inventory.png"
+                "src": "assets/projects/who-am-i/inventory/Inventory.png",
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Player Input",
+        "title": "Controls",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Player Input.",
+        "summary": "Controls that work with two types of devices.",
         "tabs": [
           {
-            "title": "Player Input",
+            "title": "Controls",
             "skills": [
               "input-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Player Input.",
+              "**Goal:** let the player play with two types of devices.",
               {
                 "type": "heading",
                 "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Keyboard, mouse and gamepad:** using the Input System, every action in the game works both on keyboard and mouse and on a gamepad."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/who-am-i/player-input/PlayerInput.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -302,25 +369,32 @@
         "title": "Game Settings",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Game Settings.",
+        "summary": "Video, audio and language settings.",
         "tabs": [
           {
             "title": "Game Settings",
             "skills": [
-              "systems-programming"
+              "ui-programming",
+              "audio-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Game Settingst.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Video:** resolution, graphics quality and fullscreen options.",
+                  "**Audio:** volume settings.",
+                  "**Language:** language options.",
+                  "**Saved settings:** the player's choices are kept the next time they open the game."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/who-am-i/game-settings/GameSettings.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -333,13 +407,13 @@
         "skills": [
           "systems-programming"
         ],
-        "summary": "Developed a save system."
+        "summary": "JSON save that keeps the solved puzzles, the items and the last place in the house where the player was."
       },
       {
         "title": "Characters",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "Characters.",
+        "summary": "Modeling and texturing of the creatures and the main character.",
         "tabs": [
           {
             "title": "Enemy 1",
@@ -351,20 +425,18 @@
               "texturing"
             ],
             "content": [
-              "Explain the **purpose** of the Characters.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "Modeling and texturing of creature 1."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/projects/who-am-i/game-art/characters/Enemy1.png"
+                "src": "assets/projects/who-am-i/game-art/characters/Enemy1.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/who-am-i/game-art/characters/Enemy12.png"
+                "src": "assets/projects/who-am-i/game-art/characters/Enemy12.png",
+                "border": false
               }
             ]
           },
@@ -378,20 +450,18 @@
               "texturing"
             ],
             "content": [
-              "Explain the **purpose** of the Characters.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "Modeling and texturing of creature 2."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/projects/who-am-i/game-art/characters/Enemy2.png"
+                "src": "assets/projects/who-am-i/game-art/characters/Enemy2.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/who-am-i/game-art/characters/Enemy22.png"
+                "src": "assets/projects/who-am-i/game-art/characters/Enemy22.png",
+                "border": false
               }
             ]
           },
@@ -405,57 +475,68 @@
               "texturing"
             ],
             "content": [
-              "Explain the **purpose** of the Characters.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "Modeling and texturing of the main character."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/projects/who-am-i/game-art/characters/MainCharacter.jpg"
+                "src": "assets/projects/who-am-i/game-art/characters/MainCharacter.jpg",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/who-am-i/game-art/characters/MainCharacter2.png"
+                "src": "assets/projects/who-am-i/game-art/characters/MainCharacter2.png",
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Scenary",
+        "title": "Scenery",
         "primaryArea": "art",
-        "relatedAreas": [],
-        "skills": [
-          ""
+        "relatedAreas": [
+          "game-design"
         ],
-        "summary": "Scenary.",
+        "summary": "Modeling and texturing of the house and its objects.",
         "tabs": [
           {
-            "title": "Scenary",
+            "title": "Scenery",
             "skills": [
               "3d-modeling",
+              "3d-prop-art",
               "enviroment-art",
               "texturing",
               "technical-art"
             ],
             "content": [
-              "Explain the **purpose** of the Scenary.",
               {
                 "type": "heading",
-                "text": "Implementation"
+                "text": "Process"
               },
               {
-                "type": "heading",
-                "text": "LOD"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Planning:** before modeling, I planned where each puzzle, each hiding spot and each object in the house would be.",
+                  "**Modeling and texturing:** I modeled and textured the whole scenery and its objects.",
+                  "**LOD:** I used Unity's LOD system on some objects."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
-                "src": "assets/projects/who-am-i/game-art/scenary/Scenary.mp4"
+                "src": "assets/projects/who-am-i/game-art/scenary/Scenary.mp4",
+                "autoplay": true,
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/projects/who-am-i/game-art/scenary/LOD.mp4",
+                "autoplay": true,
+                "border": false,
+                "caption": "LOD"
               }
             ]
           }
@@ -465,21 +546,39 @@
         "title": "Art Direction",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "Art Direction.",
+        "skills": [
+          "art-direction"
+        ],
+        "summary": "I defined the game's visual style, using lighting and Post-Processing to create the horror atmosphere."
+      },
+      {
+        "title": "Gramophone Music",
+        "primaryArea": "audio",
+        "relatedAreas": [],
+        "skills": [
+          "music-composition",
+          "music-production"
+        ],
+        "summary": "Composition and production of the gramophone music.",
         "tabs": [
           {
-            "title": "Art Direction",
-            "skills": [
-              "art-direction"
-            ],
+            "title": "Gramophone Theme",
             "content": [
-              "Explain the **purpose** of the Art Direction.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "I composed and produced the gramophone music."
             ],
-            "media": []
+            "media": [
+              {
+                "type": "soundcloud",
+                "src": "https://soundcloud.com/luiginery/sets/who-am-i",
+                "border": false
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Listen to the theme",
+            "href": "https://soundcloud.com/luiginery/sets/who-am-i"
           }
         ]
       },
@@ -490,7 +589,7 @@
         "skills": [
           "gameplay-design"
         ],
-        "summary": "Gameplay Design."
+        "summary": "I defined the mechanics, the puzzles and the balance between exploring, solving puzzles and escaping from the creatures."
       },
       {
         "title": "Level Design",
@@ -499,66 +598,88 @@
         "skills": [
           "level-design"
         ],
-        "summary": "Level Design & Environmental Layout."
+        "summary": "I planned the house and the game's progression, deciding where each puzzle would be and the creatures' paths."
       },
       {
-        "title": "Environmental & Implicit Narrative Design",
+        "title": "Implicit Narrative",
         "primaryArea": "game-design",
         "relatedAreas": [],
         "skills": [
           "narrative-design"
         ],
-        "summary": "Environmental & Implicit Narrative Design."
-      },
-      {
-        "title": "Music Theme",
-        "primaryArea": "audio",
-        "relatedAreas": [],
-        "skills": [
-          "music-composition",
-          "music-production"
-        ],
-        "summary": "Developed a save system with three save slots, encryption, and checkpoint support.",
-        "links": [
-          {
-            "label": "Listen to the theme",
-            "href": "https://soundcloud.com/luiginery/sets/who-am-i"
-          }
-        ]
+        "summary": "I created the game's story and tone. Nothing is said directly: the story is told through clues spread around the house, and the player needs to connect the dots to find out who the character is."
       }
     ],
-    "learnings": []
+    "learnings": [
+      {
+        "title": "First-Person Camera",
+        "items": [
+          "Implemented a first-person camera."
+        ]
+      },
+      {
+        "title": "Post-Processing",
+        "items": [
+          "Used Post-Processing to create the game's atmosphere."
+        ]
+      },
+      {
+        "title": "Raycast",
+        "items": [
+          "Used Raycast to detect interactive objects and for the enemies' vision."
+        ]
+      },
+      {
+        "title": "Render Layers",
+        "items": [
+          "Used render layers in the jumpscare."
+        ]
+      },
+      {
+        "title": "Animation Rigging",
+        "items": [
+          "Learned to use Unity's Animation Rigging to make the enemies look at the player."
+        ]
+      },
+      {
+        "title": "Input System with Multiple Devices",
+        "items": [
+          "Used the Input System to make the game work with more than one device."
+        ]
+      },
+      {
+        "title": "Optimization (LOD)",
+        "items": [
+          "Used Unity's LOD system on 3D objects."
+        ]
+      }
+    ]
   },
   "gallery": [
     {
       "type": "youtube",
       "src": "https://www.youtube.com/watch?v=MrUbAadsoMQ",
-      "caption": "[Placeholder] Gameplay trailer"
+      "caption": "Trailer"
     },
     {
       "type": "image",
-      "src": "assets/projects/who-am-i/screenshots/Screenshot1.png",
-      "caption": "[Placeholder] Screenshot 1"
+      "src": "assets/projects/who-am-i/screenshots/Screenshot1.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/who-am-i/screenshots/Screenshot2.png",
-      "caption": "[Placeholder] Screenshot 2"
+      "src": "assets/projects/who-am-i/screenshots/Screenshot2.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/who-am-i/screenshots/Screenshot3.png",
-      "caption": "[Placeholder] Screenshot 3"
+      "src": "assets/projects/who-am-i/screenshots/Screenshot3.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/who-am-i/screenshots/Screenshot4.png",
-      "caption": "[Placeholder] Screenshot 4"
+      "src": "assets/projects/who-am-i/screenshots/Screenshot4.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/who-am-i/screenshots/Screenshot5.png",
-      "caption": "[Placeholder] Screenshot 5"
+      "src": "assets/projects/who-am-i/screenshots/Screenshot5.png"
     }
   ]
 }

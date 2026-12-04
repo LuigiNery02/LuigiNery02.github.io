@@ -8,7 +8,8 @@
     "subtype": ""
   },
   "organization": {
-    "name": "Universidade Anhembi Morumbi"
+    "name": "Acre Entertainment",
+    "icon": "assets/icons/acre-entertainment.svg"
   },
   "general": {
     "year": 2022,
@@ -26,9 +27,10 @@
       "windows"
     ],
     "genres": [
-      "action-adventure"
+      "horror",
+      "puzzle"
     ],
-    "teamSize": 8
+    "teamSize": 7
   },
   "playLinks": [
     {
@@ -38,32 +40,39 @@
   ],
   "order": 6,
   "details": {
-    "about": [],
+    "about": [
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "**Nosferatu of Vampire Terrible Phantomes** is a 3D horror game that mixes hide and seek and puzzle solving, with a bit of free exploration through the rooms. The player is investigator Henry Scofield, who needs to escape the vampire Nosferatu, using movement and the objects in the scenery to avoid being found. The goal is to explore the castle and find notes that reveal Nosferatu's habits and weaknesses, leading to the creation of his legend.",
+      "The game was developed in college, inspired by the classic 1922 horror film Nosferatu: A Symphony of Horror. The idea was to stay true to the film, keeping its dark and mysterious atmosphere, with fully black and white visuals and background music that recalls the era and the film's style.",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I worked as a programmer and 3D artist on a team of 7 people. I also made the game's trailer."
+    ],
     "contributions": [
       {
         "title": "Character Controller",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Character Controller.",
+        "summary": "Character movement and control.",
         "tabs": [
           {
-            "title": "Behaviours",
+            "title": "Movement",
             "skills": [
-              "gameplay-programming"
+              "gameplay-programming",
+              "animation-programming"
             ],
             "content": [
-              "Explain the **purpose** of the behaviours.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              },
               {
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Idle",
-                  "Walk",
-                  "Running"
+                  "**Walk:** the character walks around the castle, with idle and walking animations.",
+                  "**Run:** the player can run to escape from Nosferatu."
                 ]
               }
             ],
@@ -71,17 +80,23 @@
               {
                 "type": "video",
                 "src": "assets/projects/nosferatu/character-controller/Idle.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false,
+                "caption": "Idle"
               },
               {
                 "type": "video",
                 "src": "assets/projects/nosferatu/character-controller/Walking.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false,
+                "caption": "Walking"
               },
               {
                 "type": "video",
                 "src": "assets/projects/nosferatu/character-controller/Running.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false,
+                "caption": "Running"
               }
             ]
           }
@@ -91,7 +106,7 @@
         "title": "Chair Puzzle",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Chair Puzzle.",
+        "summary": "Puzzle where the player needs to turn every chair to face the table.",
         "tabs": [
           {
             "title": "Chair Puzzle",
@@ -99,45 +114,54 @@
               "gameplay-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Chair Puzzle.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Rotate the chairs:** the player interacts with the chairs to change their rotation.",
+                  "**Check:** the puzzle checks each chair's rotation and, when they're all facing the table, it's solved."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/nosferatu/chair-puzzle/ChairPuzzle.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Checkpoint",
+        "title": "Checkpoints",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Checkpoint.",
+        "summary": "Checkpoints that take the player back to saved areas.",
         "tabs": [
           {
-            "title": "Checkpoint",
+            "title": "Checkpoints",
             "skills": [
-              "systems-programming"
+              "systems-programming",
+              "gameplay-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Checkpoint.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Castle areas:** when passing through certain areas, the player's position is saved as a checkpoint.",
+                  "**Back after dying:** when the player dies, they go back to the last checkpoint they passed."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/nosferatu/checkpoint/Checkpoint.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -150,7 +174,7 @@
         "skills": [
           "systems-programming"
         ],
-        "summary": "Developed a save system."
+        "summary": "Manual save that keeps only the progress made up to that point, in an encrypted JSON file."
       },
       {
         "title": "Henry (Main Character)",
@@ -159,29 +183,38 @@
         "skills": [
           "3d-character-art"
         ],
-        "summary": "Developed the main character",
+        "summary": "Modeling and texturing of Henry, the main character.",
         "tabs": [
           {
-            "title": "Modelling",
+            "title": "Modeling and Texturing",
             "skills": [
               "3d-modeling",
-              "sculpting"
+              "sculpting",
+              "texturing"
             ],
             "content": [
-              "Explain the **purpose** of the Modelling."
+              "I modeled and textured Henry, the game's main character. His clothes were made in Marvelous Designer."
             ],
             "media": [
               {
-                "type": "image",
-                "src": "assets/projects/nosferatu/game-art/henry/Henry1.png"
+                "type": "sketchfab",
+                "src": "https://sketchfab.com/3d-models/henry-8282a4efccf64edf898d17fbfc67dd26",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/nosferatu/game-art/henry/Henry2.png"
+                "src": "assets/projects/nosferatu/game-art/henry/Henry1.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/nosferatu/game-art/henry/Henry3.png"
+                "src": "assets/projects/nosferatu/game-art/henry/Henry2.png",
+                "border": false
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/henry/Henry3.png",
+                "border": false
               }
             ]
           }
@@ -200,35 +233,44 @@
         "skills": [
           "3d-character-art"
         ],
-        "summary": "Developed the Nosferatu",
+        "summary": "Modeling and texturing of Nosferatu.",
         "tabs": [
           {
-            "title": "Modelling",
+            "title": "Modeling and Texturing",
             "skills": [
               "3d-modeling",
               "sculpting",
               "texturing"
             ],
             "content": [
-              "Explain the **purpose** of the Modelling."
+              "I modeled and textured Nosferatu, the game's villain. His pants were made in Marvelous Designer."
             ],
             "media": [
               {
-                "type": "image",
-                "src": "assets/projects/nosferatu/game-art/nosferatu/Nosferatu4.png"
+                "type": "sketchfab",
+                "src": "https://sketchfab.com/3d-models/nosferatu-438cc3544c4d4cf7b92d90186cbe2c97",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/nosferatu/game-art/nosferatu/Nosferatu2.png"
+                "src": "assets/projects/nosferatu/game-art/nosferatu/Nosferatu4.png",
+                "border": false
+              },
+              {
+                "type": "image",
+                "src": "assets/projects/nosferatu/game-art/nosferatu/Nosferatu2.png",
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/projects/nosferatu/game-art/nosferatu/Nosferatu3.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/nosferatu/game-art/nosferatu/Nosferatu1.png"
+                "src": "assets/projects/nosferatu/game-art/nosferatu/Nosferatu1.png",
+                "border": false
               }
             ]
           }
@@ -246,31 +288,41 @@
         "relatedAreas": [
           "animation"
         ],
-        "skills": [
-          "3d-character-art"
-        ],
-        "summary": "Developed the Rat",
+        "summary": "Modeling and animation of the rat that shows up at the start of the tutorial.",
         "tabs": [
           {
-            "title": "Modelling",
+            "title": "Modeling",
             "skills": [
               "3d-modeling",
-              "sculpting",
-              "rigging",
-              "animation"
+              "sculpting"
             ],
             "content": [
-              "Explain the **purpose** of the Modelling."
+              "I modeled the rat that shows up at the start of the tutorial."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/projects/nosferatu/game-art/rat/Rat1.png"
-              },
+                "src": "assets/projects/nosferatu/game-art/rat/Rat1.png",
+                "border": false
+              }
+            ]
+          },
+          {
+            "title": "Rig and Animation",
+            "skills": [
+              "rigging",
+              "character-animation",
+              "3d-animation"
+            ],
+            "content": [
+              "I made the rat's rig and its running animation."
+            ],
+            "media": [
               {
                 "type": "video",
                 "src": "assets/projects/nosferatu/game-art/rat/Rat2.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -280,95 +332,117 @@
         "title": "Furniture and Props",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "Developed Furniture and Props",
+        "summary": "Modeling and texturing of various furniture and objects for the castle.",
         "tabs": [
           {
-            "title": "Modelling",
+            "title": "Furniture and Props",
             "skills": [
-              "enviroment-art",
               "3d-modeling",
+              "3d-prop-art",
+              "enviroment-art",
               "texturing"
             ],
             "content": [
-              "Explain the **purpose** of the Modelling."
+              "I modeled and textured various objects for the castle, like barrels, tables, chairs, plates, cutlery and rugs."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects1.png"
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects1.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects2.png"
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects2.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects3.png"
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects3.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects4.png"
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects4.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects5.png"
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects5.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects6.png"
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects6.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects7.png"
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects7.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects8.png"
+                "src": "assets/projects/nosferatu/game-art/scenary-objects/ScenaryObjects8.png",
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Video Editing",
+        "title": "Trailer",
         "primaryArea": "video-editing",
         "relatedAreas": [],
-        "skills": [],
-        "summary": "I created the game trailer."
+        "summary": "I created and edited the game's official trailer."
       }
     ],
-    "learnings": []
+    "learnings": [
+      {
+        "title": "Teamwork",
+        "items": [
+          "It was the first 3D game I made as part of a team, which brought me new lessons about working in a group."
+        ]
+      },
+      {
+        "title": "Clothing with Marvelous Designer",
+        "items": [
+          "Used Marvelous Designer to make the characters' clothes, like Henry's clothes and Nosferatu's pants."
+        ]
+      },
+      {
+        "title": "Puzzle Programming",
+        "items": [
+          "Programmed a puzzle following the game design, going through the puzzle logic stage."
+        ]
+      }
+    ]
   },
   "gallery": [
     {
       "type": "youtube",
       "src": "https://www.youtube.com/watch?v=TstXEQ7cR3I",
-      "caption": "Gameplay trailer"
+      "caption": "Trailer"
     },
     {
       "type": "image",
-      "src": "assets/projects/nosferatu/screenshots/Screenshot1.png",
-      "caption": "Screenshot 1"
+      "src": "assets/projects/nosferatu/screenshots/Screenshot1.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/nosferatu/screenshots/Screenshot2.png",
-      "caption": "Screenshot 2"
+      "src": "assets/projects/nosferatu/screenshots/Screenshot2.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/nosferatu/screenshots/Screenshot3.png",
-      "caption": "Screenshot 3"
+      "src": "assets/projects/nosferatu/screenshots/Screenshot3.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/nosferatu/screenshots/Screenshot4.png",
-      "caption": "Screenshot 4"
+      "src": "assets/projects/nosferatu/screenshots/Screenshot4.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/nosferatu/screenshots/Screenshot5.png",
-      "caption": "Screenshot 5"
+      "src": "assets/projects/nosferatu/screenshots/Screenshot5.png"
     }
   ]
 }

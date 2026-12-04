@@ -7,14 +7,15 @@
     "subtype": ""
   },
   "organization": {
-    "name": "Acre Entertainment"
+    "name": "Acre Entertainment",
+    "icon": "assets/icons/acre-entertainment.svg"
   },
   "general": {
     "year": 2025,
     "status": "completed",
     "technologies": ["unity", "csharp", "premiere"],
     "platforms": ["windows"],
-    "genres": ["action-adventure"],
+    "genres": ["platformer", "puzzle"],
     "teamSize": 8
   },
   "playLinks": [
@@ -25,66 +26,95 @@
   ],
   "order": 10,
   "details": {
-    "about": [],
+    "about": [
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "**The Package** is a puzzle-focused 2D platformer, with a lot of variety in enemies and traversal across the missions. Its story is a spin-off continuation of Philip K. Dick's short story \"Paycheck\".",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "The game was released in 2021, developed by college classmates. In 2025 I joined the project to program and implement the save system, which had been one of the players' biggest issues since release, since not having it caused a lot of frustration.",
+      "I also made the game's trailer."
+    ],
     "contributions": [
       {
         "title": "Save System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "systems-programming"
-        ],
-        "summary": "Developed a save system."
+        "summary": "Save and checkpoint system added to the game after its release.",
+        "tabs": [
+          {
+            "title": "Save and Checkpoints",
+            "skills": [
+              "systems-programming",
+              "gameplay-programming"
+            ],
+            "content": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**JSON file:** the player's progress is stored in a JSON file.",
+                  "**Everything that needs saving:** the objects that need to be saved, like the levers already used and the unlocked chapters, follow the same interface to save and load their data.",
+                  "**Checkpoints:** the levels have checkpoints, and the player returns to the last checkpoint when dying or loading the game."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/the-package/save-system/SaveSystem.mp4",
+                "border": false,
+                "autoplay": true
+              }
+            ]
+          }
+        ]
       },
       {
-        "title": "Checkpoint System",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "skills": [
-          "systems-programming"
-        ],
-        "summary": "Checkpoint System."
-      },
-      {
-        "title": "Video Editing",
+        "title": "Trailer",
         "primaryArea": "video-editing",
         "relatedAreas": [],
-        "skills": [],
-        "summary": "I created the game trailer."
+        "summary": "I created and edited the game's official trailer."
       }
     ],
-    "learnings": []
+    "learnings": [
+      {
+        "title": "Working on an Already Released Game",
+        "items": [
+          "Joined a project that was already finished and released, and had to understand code written by other people to add a new system without breaking what already existed."
+        ]
+      }
+    ]
   },
   "gallery": [
     {
       "type": "youtube",
       "src": "https://www.youtube.com/watch?v=IezBvzx7nkg",
-      "caption": "Gameplay trailer"
+      "caption": "Trailer"
     },
     {
       "type": "image",
-      "src": "assets/projects/the-package/screenshots/Screenshot1.png",
-      "caption": "Screenshot 1"
+      "src": "assets/projects/the-package/screenshots/Screenshot1.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/the-package/screenshots/Screenshot2.png",
-      "caption": "Screenshot 2"
+      "src": "assets/projects/the-package/screenshots/Screenshot2.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/the-package/screenshots/Screenshot3.png",
-      "caption": "Screenshot 3"
+      "src": "assets/projects/the-package/screenshots/Screenshot3.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/the-package/screenshots/Screenshot4.png",
-      "caption": "Screenshot 4"
+      "src": "assets/projects/the-package/screenshots/Screenshot4.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/the-package/screenshots/Screenshot5.png",
-      "caption": "Screenshot 5"
+      "src": "assets/projects/the-package/screenshots/Screenshot5.png"
     }
   ]
 }

@@ -7,7 +7,8 @@
     "subtype": ""
   },
   "organization": {
-    "name": "Luigi Games"
+    "name": "Luigi Games",
+    "icon": "assets/icons/luigi-games.svg"
   },
   "general": {
     "year": 2022,
@@ -26,9 +27,10 @@
       "windows"
     ],
     "genres": [
-      "action-adventure"
+      "roguelite",
+      "shooter"
     ],
-    "teamSize": 8
+    "teamSize": 1
   },
   "playLinks": [
     {
@@ -38,32 +40,41 @@
   ],
   "order": 7,
   "details": {
-    "about": [],
+    "about": [
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "**Save Your Sound** is a survival game where the player needs to survive 10 minutes against the terrifying Sound-Eaters, upgrading the character with incredible abilities to defeat everyone around.",
+      "The game has a strong focus on music, and the soundtrack sets the pace of the match: the match lasts exactly 10 minutes, the same length as the music, and every time the track changes, new enemies show up. On top of that, the player's shots follow the same key as the music, creating an experience synchronized with the sound.",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I developed the game on my own, and it was my first experience working in every area of game development: programming, art, animation, music and game design.",
+      "The project was a study in recreating similar games, but with more focus on interaction with the music. I'm currently planning a remake of the game to improve the gameplay and expand on its original ideas."
+    ],
     "contributions": [
       {
         "title": "Character Controller",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "Developed the character controller.",
+        "summary": "Character movement and control.",
         "tabs": [
           {
             "title": "Character Controller",
+            "skills": [
+              "gameplay-programming",
+              "animation-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Character Controller.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              },
               {
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Movement",
-                  "Jump",
-                  "Shoot"
+                  "**Movement:** the character walks and jumps, with the movement animations blended by a Blend Tree.",
+                  "**Aim and shoot:** the player aims with the mouse and shoots musical notes at the enemies.",
+                  "**Ammo and reload:** shots use ammo, and the character needs to reload when it runs out."
                 ]
               }
             ],
@@ -71,104 +82,29 @@
               {
                 "type": "video",
                 "src": "assets/projects/save-your-sound/character-controller/CharacterController.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Third-Person Camera",
+        "title": "Audio System",
         "primaryArea": "programming",
-        "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
+        "relatedAreas": [
+          "audio"
         ],
-        "summary": "Developed the Third-Person Camera.",
+        "summary": "The music sets the pace of the match, and shots and jumps follow the key of the music.",
         "tabs": [
           {
-            "title": "Third-Person Camera",
-            "content": [
-              "[Placeholder] Explain the **purpose** of the Third-Person Camera.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+            "title": "Audio System",
+            "skills": [
+              "audio-programming",
+              "gameplay-programming"
             ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/save-your-sound/camera/Camera.mp4",
-                "autoplay": true
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Level System",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "Developed the Level System.",
-        "tabs": [
-          {
-            "title": "Level System",
             "content": [
-              "[Placeholder] Explain the **purpose** of the Level System.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/save-your-sound/level-system/LevelSystem.mp4",
-                "autoplay": true
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Skills",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "Developed the Skills.",
-        "tabs": [
-          {
-            "title": "Skills",
-            "content": [
-              "[Placeholder] Explain the **purpose** of the Skills.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": []
-          }
-        ]
-      },
-      {
-        "title": "Enemies",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "skills": [
-          "gameplay-programming",
-          "ai-programming"
-        ],
-        "summary": "Developed the Enemies.",
-        "tabs": [
-          {
-            "title": "Enemies",
-            "content": [
-              "Explain the **purpose** of the Enemies.",
+              "**Goal:** make the music part of the gameplay.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -177,11 +113,116 @@
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Sound Eater 1",
-                  "Sound Eater 2",
-                  "Sound Eater 3",
-                  "Sound Eater Boss 1",
-                  "Sound Eater Boss 2"
+                  "**Match length:** the match lasts exactly 10 minutes, the same length as the music.",
+                  "**Track change:** every time the track changes, new enemies show up.",
+                  "**Sounds in the music's key:** each shot plays a note and each jump plays a chord, following the key of the part of the music that's playing."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/audio-system/AudioSystem.mp4",
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Abilities and Levels",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "XP, levels and ability choices.",
+        "tabs": [
+          {
+            "title": "XP and Levels",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
+            "content": [
+              "**Goal:** make the character grow stronger during the match.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Collect XP:** defeated enemies drop XP, which the player collects to level up.",
+                  "**Level up:** with each level, the XP needed for the next level goes up.",
+                  "**Ability choice:** when leveling up, the game pauses and shows three ability options for the player to choose from."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/level-system/LevelSystem.mp4",
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          },
+          {
+            "title": "Abilities",
+            "skills": [
+              "gameplay-programming"
+            ],
+            "content": [
+              "**Goal:** make each match different, based on the abilities the player chooses.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Weapon upgrades:** abilities that improve the shots, like damage and speed.",
+                  "**Character upgrades:** abilities that improve the character, like health and speed.",
+                  "**New abilities:** abilities that bring new mechanics, like a shield, missile, bomb, area damage and double XP."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/save-your-sound/level-system/LevelSystem.mp4",
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Enemies and Bosses",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "AI for five types of enemies.",
+        "tabs": [
+          {
+            "title": "Enemies",
+            "skills": [
+              "ai-programming",
+              "gameplay-programming"
+            ],
+            "content": [
+              "**Goal:** create enemies that keep the pressure on the player during the 10 minutes of the match.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Chase:** every enemy chases the player using the NavMesh.",
+                  "**Waves driven by the music:** every time the music track changes, new enemies start showing up.",
+                  "**Five types:** three types of Sound-Eaters and two bosses, each one with its own behavior."
                 ]
               }
             ],
@@ -189,92 +230,96 @@
               {
                 "type": "video",
                 "src": "assets/projects/save-your-sound/enemies/Enemies.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           },
           {
-            "title": "Sound Eater 1",
+            "title": "Sound-Eater 1",
+            "skills": [
+              "ai-programming"
+            ],
             "content": [
-              "Explain the **purpose** of the Sound Eater 1.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "**Behavior:** chases the player and deals damage on contact."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/save-your-sound/enemies/SoundEater1.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           },
           {
-            "title": "Sound Eater 2",
+            "title": "Sound-Eater 2",
+            "skills": [
+              "ai-programming"
+            ],
             "content": [
-              "Explain the **purpose** of the Sound Eater 2.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "**Behavior:** chases the player and deals damage on contact, with better speed and HP than Sound-Eater 1."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/save-your-sound/enemies/SoundEater2.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           },
           {
-            "title": "Sound Eater 3",
+            "title": "Sound-Eater 3",
+            "skills": [
+              "ai-programming"
+            ],
             "content": [
-              "Explain the **purpose** of the Sound Eater 3.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "**Behavior:** chases the player, deals damage on contact and shoots a homing energy blast at the player."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/save-your-sound/enemies/SoundEater3.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           },
           {
-            "title": "Sound Eater Boss 1",
+            "title": "Sound-Eater Boss 1",
+            "skills": [
+              "ai-programming",
+              "gameplay-programming"
+            ],
             "content": [
-              "Explain the **purpose** of the Sound Eater Boss 1.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "**Behavior:** chases the player, deals damage on contact, fires a large energy blast forward and explodes when it dies."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/save-your-sound/enemies/SoundEaterBoss1.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           },
           {
-            "title": "Sound Eater Boss 2",
+            "title": "Sound-Eater Boss 2",
+            "skills": [
+              "ai-programming",
+              "gameplay-programming"
+            ],
             "content": [
-              "Explain the **purpose** of the Sound Eater Boss 2.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "**Behavior:** chases the player, deals damage on contact and fires an energy blast that follows the player.",
+              "**Second phase:** if it loses too much health, it grows, and the blast gets bigger too."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/save-your-sound/enemies/SoundEaterBoss2.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -284,56 +329,72 @@
         "title": "Score System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming"
-        ],
-        "summary": "Developed the Score System.",
+        "summary": "Score calculated from the player's actions in the match.",
         "tabs": [
           {
             "title": "Score System",
+            "skills": [
+              "gameplay-programming",
+              "ui-programming"
+            ],
             "content": [
-              "Explain the **purpose** of the Score System.",
+              "**Goal:** give the player a reason to play again and beat their result.",
               {
                 "type": "heading",
                 "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Points per action:** the player earns points for defeated enemies, defeated bosses and the time they survived.",
+                  "**Results screen:** at the end of the match, a screen shows the points from each part and the total.",
+                  "**High score:** the highest score is saved."
+                ]
               }
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/projects/save-your-sound/score-system/ScoreSystem2.png"
+                "src": "assets/projects/save-your-sound/score-system/ScoreSystem2.png",
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/save-your-sound/score-system/ScoreSystem1.png"
+                "src": "assets/projects/save-your-sound/score-system/ScoreSystem1.png",
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Audio System",
+        "title": "Third-Person Camera",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "gameplay-programming",
-          "audio-programming"
-        ],
-        "summary": "Developed the Audio System.",
+        "summary": "Camera that follows the character and is controlled with the mouse.",
         "tabs": [
           {
-            "title": "Audio System",
+            "title": "Third-Person Camera",
+            "skills": [
+              "gameplay-programming"
+            ],
             "content": [
-              "Explain the **purpose** of the Audio System.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Follow the character:** the camera follows the character from behind.",
+                  "**Mouse control:** the player rotates the camera with the mouse, with adjustable sensitivity."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
-                "src": "assets/projects/save-your-sound/audio-system/AudioSystem.mp4"
+                "src": "assets/projects/save-your-sound/camera/Camera.mp4",
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -343,248 +404,243 @@
         "title": "Game Settings",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "systems-programming"
-        ],
-        "summary": "Developed the Game Settings.",
+        "summary": "Language and volume settings.",
         "tabs": [
           {
             "title": "Game Settings",
+            "skills": [
+              "ui-programming",
+              "audio-programming"
+            ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Game Settings.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Language:** the game has Portuguese and English.",
+                  "**Volume:** the player adjusts the master, music and sound effects volumes, each one linked to an Audio Mixer group.",
+                  "**Saved settings:** the player's choices are kept the next time they open the game."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/save-your-sound/game-settings/GameSettings.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Object Pooling",
+        "title": "Object Pool",
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
           "systems-programming"
         ],
-        "summary": "Developed the Object Pooling."
+        "summary": "Shots, enemies and effects are reused through an Object Pool."
       },
       {
-        "title": "3D Art",
+        "title": "3D Characters",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "Developed the 3D Art.",
+        "summary": "Modeling and texturing of the main character and all the enemies.",
         "tabs": [
           {
             "title": "Main Character",
             "skills": [
               "3d-character-art",
+              "sculpting",
               "3d-modeling",
               "texturing"
             ],
             "content": [
-              "Explain the **purpose** of the Main Character.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              },
-              {
-                "type": "link",
-                "label": "View on Sketchfab",
-                "href": "https://sketchfab.com/3d-models/beeth-4566606178f145a8ae70ba14df9b7473"
-              }
+              "I modeled and textured the game's main character."
             ],
             "media": [
               {
                 "type": "sketchfab",
-                "src": "https://sketchfab.com/3d-models/beeth-4566606178f145a8ae70ba14df9b7473"
+                "src": "https://sketchfab.com/3d-models/beeth-4566606178f145a8ae70ba14df9b7473",
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/projects/save-your-sound/game-art/beeth/Beeth1.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               },
               {
                 "type": "image",
-                "src": "assets/projects/save-your-sound/game-art/beeth/Beeth2.png"
+                "src": "assets/projects/save-your-sound/game-art/beeth/Beeth2.png",
+                "border": false
               }
             ]
           },
           {
-            "title": "Sound Eater 1",
+            "title": "Sound-Eater 1",
             "skills": [
               "3d-character-art",
+              "sculpting",
               "3d-modeling",
               "texturing"
             ],
             "content": [
-              "Explain the **purpose** of the Sound Eater 1.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "I modeled and textured Sound-Eater 1."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/save-your-sound/game-art/sound-eater-1/SoundEater1.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           },
           {
-            "title": "Sound Eater 2",
+            "title": "Sound-Eater 2",
             "skills": [
               "3d-character-art",
+              "sculpting",
               "3d-modeling",
               "texturing"
             ],
             "content": [
-              "Explain the **purpose** of the Sound Eater 2.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "I modeled and textured Sound-Eater 2."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/save-your-sound/game-art/sound-eater-2/SoundEater2.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           },
           {
-            "title": "Sound Eater 3",
+            "title": "Sound-Eater 3",
             "skills": [
               "3d-character-art",
+              "sculpting",
               "3d-modeling",
               "texturing"
             ],
             "content": [
-              "Explain the **purpose** of the Sound Eater 3.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "I modeled and textured Sound-Eater 3."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/save-your-sound/game-art/sound-eater-3/SoundEater3.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           },
           {
-            "title": "Sound Eater Boss 1",
+            "title": "Sound-Eater Boss 1",
             "skills": [
               "3d-character-art",
+              "sculpting",
               "3d-modeling",
               "texturing"
             ],
             "content": [
-              "Explain the **purpose** of the Sound Eater Boss 1.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "I modeled and textured the first boss."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/save-your-sound/game-art/sound-eater-boss-1/SoundEaterBoss1.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           },
           {
-            "title": "Sound Eater Boss 2",
+            "title": "Sound-Eater Boss 2",
             "skills": [
               "3d-character-art",
+              "sculpting",
               "3d-modeling",
               "texturing"
             ],
             "content": [
-              "Explain the **purpose** of the Sound Eater Boss 2.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "I modeled and textured the second boss."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/save-your-sound/game-art/sound-eater-boss-2/SoundEaterBoss2.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
+          }
+        ],
+        "links": [
+          {
+            "label": "3D Model",
+            "href": "https://sketchfab.com/3d-models/beeth-4566606178f145a8ae70ba14df9b7473"
           }
         ]
       },
       {
-        "title": "Particles",
+        "title": "Visual Effects",
         "primaryArea": "art",
         "relatedAreas": [],
-        "skills": [
-          "visual-effects"
-        ],
-        "summary": "Developed Particles.",
+        "summary": "Particle effects.",
         "tabs": [
           {
-            "title": "Particles",
+            "title": "Visual Effects",
+            "skills": [
+              "visual-effects"
+            ],
             "content": [
-              "Explain the **purpose** of the Particles.",
               {
                 "type": "heading",
-                "text": "Implementation"
-              }
+                "text": "Process"
+              },
+              "**Particles:** I created the particle effects for the character's actions, like shooting and jumping, and also particles that appear in the game's menu."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/save-your-sound/game-art/particles/Particles.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Art Direction",
+        "title": "Cover Art",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "Art Direction.",
-        "tabs": [
-          {
-            "title": "Art Direction",
-            "skills": [
-              "art-direction"
-            ],
-            "content": [
-              "Explain the **purpose** of the Art Direction.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-            ]
-          }
-        ]
+        "skills": [
+          "digital-illustration"
+        ],
+        "summary": "I created the game's cover art."
+      },
+      {
+        "title": "Art Direction",
+        "primaryArea": "art",
+        "relatedAreas": [
+          "audio"
+        ],
+        "skills": [
+          "art-direction"
+        ],
+        "summary": "I defined the game's visual and sound style, to give the project a unique identity."
       },
       {
         "title": "Game Music",
         "primaryArea": "audio",
         "relatedAreas": [],
-        "summary": "Developed Game Music.",
+        "summary": "Composition of the menu music and the game's main soundtrack.",
         "tabs": [
           {
             "title": "Game Music",
@@ -593,22 +649,31 @@
               "music-production"
             ],
             "content": [
-              "Explain the **purpose** of the Game Music.",
               {
                 "type": "heading",
-                "text": "Implementation"
+                "text": "Process"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Menu music:** I composed the menu music.",
+                  "**Main soundtrack:** I composed the main soundtrack, 10 minutes long, the same length as the match."
+                ]
               }
             ],
             "media": [
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/game-music/MenuMusic.mp3",
-                "caption": "Menu Music"
+                "caption": "Menu Music",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/game-music/GameMusic.mp3",
-                "caption": "Game Music"
+                "caption": "Game Music",
+                "border": false
               }
             ]
           }
@@ -618,7 +683,7 @@
         "title": "Sound Effects",
         "primaryArea": "audio",
         "relatedAreas": [],
-        "summary": "Developed Sound Effects.",
+        "summary": "Sound effects for the musical note shots, the interface and the battle.",
         "tabs": [
           {
             "title": "Chords",
@@ -626,47 +691,50 @@
               "sound-effects"
             ],
             "content": [
-              "Explain the **purpose** of the Sound Effects.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "Chords played when the character jumps, based on the key of the music."
             ],
             "media": [
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/chords/ChordAm.wav",
-                "caption": "ChordAm"
+                "caption": "ChordAm",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/chords/ChordB.wav",
-                "caption": "ChordB"
+                "caption": "ChordB",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/chords/ChordC.wav",
-                "caption": "ChordC"
+                "caption": "ChordC",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/chords/ChordEm.wav",
-                "caption": "ChordEm"
+                "caption": "ChordEm",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/chords/ChordF.wav",
-                "caption": "ChordF"
+                "caption": "ChordF",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/chords/ChordFm.wav",
-                "caption": "ChordFm"
+                "caption": "ChordFm",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/chords/ChordG.wav",
-                "caption": "ChordG"
+                "caption": "ChordG",
+                "border": false
               }
             ]
           },
@@ -676,185 +744,241 @@
               "sound-effects"
             ],
             "content": [
-              "Explain the **purpose** of the Sound Effects.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "Musical notes played by the character's shots, based on the key of the music."
             ],
             "media": [
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/notes/NoteA3.wav",
-                "caption": "NoteA3"
+                "caption": "NoteA3",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/notes/NoteA5.wav",
-                "caption": "NoteA5"
+                "caption": "NoteA5",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/notes/NoteC3.wav",
-                "caption": "NoteC3"
+                "caption": "NoteC3",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/notes/NoteC4.wav",
-                "caption": "NoteC4"
+                "caption": "NoteC4",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/notes/NoteC5.wav",
-                "caption": "NoteC5"
+                "caption": "NoteC5",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/notes/NoteC6.wav",
-                "caption": "NoteC6"
+                "caption": "NoteC6",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/notes/NoteD3.wav",
-                "caption": "NoteD3"
+                "caption": "NoteD3",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/notes/NoteD5.wav",
-                "caption": "NoteD5"
+                "caption": "NoteD5",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/notes/NoteE3.wav",
-                "caption": "NoteE3"
+                "caption": "NoteE3",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/notes/NoteE5.wav",
-                "caption": "NoteE5"
+                "caption": "NoteE5",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/notes/NoteG3.wav",
-                "caption": "NoteG3"
+                "caption": "NoteG3",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/notes/NoteG5.wav",
-                "caption": "NoteG5"
+                "caption": "NoteG5",
+                "border": false
               }
             ]
           },
           {
-            "title": "UI",
+            "title": "Interface",
             "skills": [
               "sound-effects"
             ],
             "content": [
-              "Explain the **purpose** of the Sound Effects.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "Sounds for the interface buttons, also made with musical notes."
             ],
             "media": [
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/ui/UI_C.wav",
-                "caption": "UI Note C SFX"
+                "caption": "UI Note C SFX",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/ui/UI_D.wav",
-                "caption": "UI Note D SFX"
+                "caption": "UI Note D SFX",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/ui/UI_E.wav",
-                "caption": "UI Note E SFX"
+                "caption": "UI Note E SFX",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/ui/UI_G.wav",
-                "caption": "UI Note G SFX"
+                "caption": "UI Note G SFX",
+                "border": false
               }
             ]
           },
           {
-            "title": "Battle Sound Effects",
+            "title": "Battle",
             "skills": [
               "sound-effects"
             ],
             "content": [
-              "Explain the **purpose** of the Sound Effects.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
+              "Sounds for the bosses' attacks, damage and death."
             ],
             "media": [
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/gameplay/Boss1Attack.wav",
-                "caption": "Boss 1 Attack"
+                "caption": "Boss 1 Attack",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/gameplay/Boss1Explosion2.wav",
-                "caption": "Boss 1 Explosion"
+                "caption": "Boss 1 Explosion",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/gameplay/Boss2Attack.wav",
-                "caption": "Boss 2 Attack"
+                "caption": "Boss 2 Attack",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/gameplay/Boss2Upgrade.wav",
-                "caption": "Boss 2 Upgrade"
+                "caption": "Boss 2 Upgrade",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/gameplay/Death.wav",
-                "caption": "Death"
+                "caption": "Death",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/gameplay/WrongNote.wav",
-                "caption": "Hit"
+                "caption": "Hit",
+                "border": false
               },
               {
                 "type": "audio",
                 "src": "assets/projects/save-your-sound/sfx/gameplay/WrongNote2.wav",
-                "caption": "Hit Version 2"
+                "caption": "Hit Version 2",
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Gameplay Design",
+        "title": "Enemy Animation",
+        "primaryArea": "animation",
+        "relatedAreas": [],
+        "skills": [
+          "rigging",
+          "character-animation",
+          "3d-animation"
+        ],
+        "summary": "I made the rig and animations for all the enemies in the game."
+      },
+      {
+        "title": "Game Design",
         "primaryArea": "game-design",
         "relatedAreas": [],
         "skills": [
-          "gameplay-design"
+          "gameplay-design",
+          "level-design"
         ],
-        "summary": "Developed Audio Style.",
-        "tabs": [
-          {
-            "title": "Audio Style",
-            "content": [
-              "Explain the **purpose** of the Audio Style.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ]
-          }
-        ]
+        "summary": "I created the game's overall structure, including the mechanics, the level, and the placement of enemies and elements for a balanced progression."
       }
     ],
-    "learnings": []
+    "learnings": [
+      {
+        "title": "First 3D Game",
+        "items": [
+          "It was my first 3D game and my first contact with 3D development.",
+          "Programmed my first 3D character controller, with aiming for shooting."
+        ]
+      },
+      {
+        "title": "AI with NavMesh",
+        "items": [
+          "Used the NavMesh for the first time, so the enemies could chase the player around the scenery."
+        ]
+      },
+      {
+        "title": "Rigging and Animation",
+        "items": [
+          "Made character rigs and animations for the first time, on the game's enemies.",
+          "Used Unity's Animator for the first time, including Blend Trees to blend the movement animations."
+        ]
+      },
+      {
+        "title": "Optimization (Object Pool)",
+        "items": [
+          "Used an Object Pool to keep performance up with lots of enemies and shots on screen."
+        ]
+      },
+      {
+        "title": "Visual Effects (Particles)",
+        "items": [
+          "Created particle effects."
+        ]
+      },
+      {
+        "title": "Localization",
+        "items": [
+          "Learned how to set the game's language."
+        ]
+      },
+      {
+        "title": "Interactive Audio",
+        "items": [
+          "After finishing the game, I discovered FMOD, which led me to study and learn about it."
+        ]
+      }
+    ]
   },
   "gallery": [
     {
@@ -864,28 +988,23 @@
     },
     {
       "type": "image",
-      "src": "assets/projects/save-your-sound/screenshots/Screenshot1.png",
-      "caption": "Screenshot 1"
+      "src": "assets/projects/save-your-sound/screenshots/Screenshot1.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/save-your-sound/screenshots/Screenshot2.png",
-      "caption": "Screenshot 2"
+      "src": "assets/projects/save-your-sound/screenshots/Screenshot2.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/save-your-sound/screenshots/Screenshot3.png",
-      "caption": "Screenshot 3"
+      "src": "assets/projects/save-your-sound/screenshots/Screenshot3.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/save-your-sound/screenshots/Screenshot4.png",
-      "caption": "Screenshot 4"
+      "src": "assets/projects/save-your-sound/screenshots/Screenshot4.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/save-your-sound/screenshots/Screenshot5.png",
-      "caption": "Screenshot 5"
+      "src": "assets/projects/save-your-sound/screenshots/Screenshot5.png"
     }
   ]
 }

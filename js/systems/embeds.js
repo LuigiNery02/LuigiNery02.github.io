@@ -1,7 +1,13 @@
 const YOUTUBE_ID_PATTERN = /^[\w-]{11}$/;
 const SKETCHFAB_ID_PATTERN = /[0-9a-f]{32}/i;
 
-export const EMBED_TYPES = ["youtube", "sketchfab"];
+export const EMBED_TYPES = ["youtube", "sketchfab", "soundcloud"];
+
+export const EMBED_SERVICES = {
+    youtube: "YouTube",
+    sketchfab: "Sketchfab",
+    soundcloud: "SoundCloud"
+};
 
 function parseUrl(url) {
     try {
@@ -57,6 +63,22 @@ export function getSketchfabId(url) {
     return parsed.pathname.match(SKETCHFAB_ID_PATTERN)?.[0] ?? null;
 }
 
+export function getSoundCloudUrl(url) {
+    if (typeof url !== "string") {
+        return null;
+    }
+
+    const parsed = parseUrl(url);
+
+    if (!parsed || parsed.hostname.replace(/^www\.|^m\./, "") !== "soundcloud.com") {
+        return null;
+    }
+
+    const path = parsed.pathname.replace(/\/+$/, "");
+
+    return path.split("/").filter(Boolean).length >= 2 ? `https://soundcloud.com${path}` : null;
+}
+
 export function getEmbedId(item) {
     if (item.type === "youtube") {
         return getYouTubeId(item.src);
@@ -64,6 +86,10 @@ export function getEmbedId(item) {
 
     if (item.type === "sketchfab") {
         return getSketchfabId(item.src);
+    }
+
+    if (item.type === "soundcloud") {
+        return getSoundCloudUrl(item.src);
     }
 
     return null;
@@ -81,6 +107,28 @@ function getEmbedConfig(item) {
             src: `https://www.youtube-nocookie.com/embed/${id}?rel=0`,
             title: "YouTube video",
             allow: "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        };
+    }
+
+    if (item.type === "soundcloud") {
+        const params = new URLSearchParams({
+            url: id,
+            color: "#3a3a3a",
+            auto_play: "false",
+            hide_related: "true",
+            show_comments: "false",
+            show_reposts: "false",
+            show_teaser: "false",
+            visual: "true"
+        });
+
+        return {
+            src: `https://w.soundcloud.com/player/?${params}`,
+            title: "SoundCloud track",
+            loadingLabel: "Loading track",
+            icon: "fa-brands fa-soundcloud",
+            allow: "autoplay",
+            className: "embed-frame-audio"
         };
     }
 
@@ -121,6 +169,10 @@ export function createEmbed(item) {
 
     const wrapper = document.createElement("div");
     wrapper.className = "embed-frame";
+
+    if (config.className) {
+        wrapper.classList.add(config.className);
+    }
 
     const iframe = document.createElement("iframe");
     iframe.src = config.src;

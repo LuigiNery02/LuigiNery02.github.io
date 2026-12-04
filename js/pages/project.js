@@ -9,7 +9,7 @@ import {
     loadStores
 } from "../systems/data-loader.js";
 import { isSafeUrl, isExternalUrl } from "../systems/rich-text.js";
-import { getProjectAreas, getProjectSkills } from "../systems/project-data.js";
+import { getProjectAreas, getProjectSkills, sortByAreaOrder } from "../systems/project-data.js";
 import { renderRichContent, formatInline } from "../systems/rich-text.js";
 import { createGallery } from "../components/gallery.js";
 import { createAreaTag } from "../components/area-tag.js";
@@ -162,11 +162,30 @@ function renderLearnings(project) {
     }
 
     const list = document.querySelector(".project-learnings");
-    learnings.forEach(text => {
+
+    function createLearningItem(text) {
         const item = createElement("li");
         item.innerHTML = formatInline(text);
-        list.appendChild(item);
+        return item;
+    }
+
+    learnings.forEach(learning => {
+        if (typeof learning === "string") {
+            list.appendChild(createLearningItem(learning));
+            return;
+        }
+
+        const group = createElement("li", "project-learnings-group");
+        group.appendChild(createElement("h3", "project-learnings-title", learning.title));
+
+        const items = createElement("ul", "project-learnings-items");
+        (learning.items ?? []).forEach(text => items.appendChild(createLearningItem(text)));
+        group.appendChild(items);
+
+        list.appendChild(group);
     });
+
+    list.classList.toggle("project-learnings-grouped", learnings.some(learning => typeof learning !== "string"));
     showSection("learnings");
 }
 
@@ -270,9 +289,11 @@ function renderInfo(project, data) {
         addInfoRow(list, "Genres", genres.join(", "));
     }
 
-    const areas = getProjectAreas(project)
-        .map(id => findById(data.areas, id))
-        .filter(Boolean);
+    const areas = sortByAreaOrder(
+        getProjectAreas(project)
+            .map(id => findById(data.areas, id))
+            .filter(Boolean)
+    );
 
     if (areas.length > 0) {
         const container = createElement("div", "project-areas");
@@ -332,6 +353,75 @@ function renderInfo(project, data) {
     }
 
     workGroup.hidden = workList.children.length === 0;
+}
+
+const COLLAPSED_HEIGHT = 320;
+const COLLAPSE_MARGIN = 120;
+
+function makeCollapsible(element) {
+    if (!element || element.closest("[hidden]")) {
+        return;
+    }
+
+    if (element.scrollHeight <= COLLAPSED_HEIGHT + COLLAPSE_MARGIN) {
+        return;
+    }
+
+    element.classList.add("project-collapsible", "is-collapsed");
+    element.style.maxHeight = `${COLLAPSED_HEIGHT}px`;
+
+    const button = createElement("button", "project-expand-toggle secondary-texts");
+    button.type = "button";
+
+    const label = createElement("span");
+    const icon = createElement("i", "fa-solid fa-chevron-down");
+    icon.setAttribute("aria-hidden", "true");
+    button.append(label, icon);
+
+    let expanded = false;
+
+    element.addEventListener("transitionend", event => {
+        if (event.propertyName === "max-height" && expanded) {
+            element.style.maxHeight = "none";
+        }
+    });
+
+    function update() {
+        element.classList.toggle("is-collapsed", !expanded);
+        button.setAttribute("aria-expanded", String(expanded));
+        label.textContent = expanded ? "Show less" : "Show more";
+
+        if (expanded) {
+            element.style.maxHeight = `${element.scrollHeight}px`;
+            return;
+        }
+
+        if (element.style.maxHeight === "none") {
+            element.style.maxHeight = `${element.scrollHeight}px`;
+            element.offsetHeight;
+        }
+
+        element.style.maxHeight = `${COLLAPSED_HEIGHT}px`;
+    }
+
+    button.addEventListener("click", () => {
+        expanded = !expanded;
+        update();
+
+        if (!expanded) {
+            element.closest(".project-section")?.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+    });
+
+    update();
+    element.after(button);
+}
+
+function collapseLongSections() {
+    document.fonts.ready.then(() => {
+        makeCollapsible(document.querySelector(".project-about"));
+        makeCollapsible(document.querySelector(".project-learnings"));
+    });
 }
 
 const SIDEBAR_GAP = 20;
@@ -408,6 +498,7 @@ async function initializeProjectPage() {
     renderInfo(project, { technologies, areas, platforms, genres, skillDefinitions });
 
     document.querySelector(".project-body").hidden = false;
+    collapseLongSections();
     keepSidebarInView();
 }
 

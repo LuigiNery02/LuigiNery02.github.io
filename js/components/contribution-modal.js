@@ -2,7 +2,7 @@ import { renderRichContent } from "../systems/rich-text.js";
 import { createAreaTag } from "./area-tag.js";
 import { createStepNavigation } from "./step-navigation.js";
 import { createEmbed, EMBED_TYPES } from "../systems/embeds.js";
-import { getTabSkills } from "../systems/project-data.js";
+import { getTabSkills, sortByAreaOrder } from "../systems/project-data.js";
 import { createSkillTags } from "./skill-tags.js";
 import { createAudioPlayer } from "./audio-player.js";
 
@@ -172,6 +172,28 @@ function applyMediaWidth(figure, item) {
     figure.classList.toggle("contribution-media-borderless", item.border === false);
 }
 
+function createPdfViewer(item) {
+    const frame = createElement("div", "contribution-media-frame pdf-frame");
+
+    const viewer = createElement("iframe", "pdf-viewer");
+    viewer.src = `${item.src}#view=FitH`;
+    viewer.title = item.caption ?? "PDF document";
+    viewer.loading = "lazy";
+
+    const openLink = createElement("a", "contribution-media-expand");
+    openLink.href = item.src;
+    openLink.target = "_blank";
+    openLink.rel = "noopener noreferrer";
+    openLink.setAttribute("aria-label", "Open PDF in a new tab");
+
+    const icon = createElement("i", "fa-solid fa-up-right-from-square");
+    icon.setAttribute("aria-hidden", "true");
+    openLink.appendChild(icon);
+
+    frame.append(viewer, openLink);
+    return frame;
+}
+
 function createMedia(item, onExpand) {
     if (item.type === "audio") {
         const player = createAudioPlayer(item, "contribution-media-item audio-player");
@@ -200,6 +222,8 @@ function createMedia(item, onExpand) {
 
         frame.append(media, expandButton);
         figure.appendChild(frame);
+    } else if (item.type === "pdf") {
+        figure.appendChild(createPdfViewer(item));
     } else if (EMBED_TYPES.includes(item.type)) {
         const embed = createEmbed(item);
 
@@ -301,13 +325,11 @@ export function createContributionModal(areas, skillDefinitions = []) {
             tags.appendChild(createAreaTag(primaryArea, "primary"));
         }
 
-        (contribution.relatedAreas ?? []).forEach(id => {
-            const area = areas.find(item => item.id === id);
-
-            if (area) {
-                tags.appendChild(createAreaTag(area, "related"));
-            }
-        });
+        sortByAreaOrder(
+            (contribution.relatedAreas ?? [])
+                .map(id => areas.find(item => item.id === id))
+                .filter(Boolean)
+        ).forEach(area => tags.appendChild(createAreaTag(area, "related")));
 
         navigation.setSteps(tabs.map(tab => tab.label));
         footer.hidden = tabs.length < 2;

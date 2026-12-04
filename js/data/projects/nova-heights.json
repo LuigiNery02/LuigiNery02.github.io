@@ -7,14 +7,15 @@
     "subtype": "final-project"
   },
   "organization": {
-    "name": "Acre Entertainment"
+    "name": "Acre Entertainment",
+    "icon": "assets/icons/acre-entertainment.svg"
   },
   "general": {
     "year": 2023,
     "status": "completed",
     "technologies": ["unity", "csharp", "musescore", "cubase", "premiere"],
     "platforms": ["windows"],
-    "genres": ["action-adventure"],
+    "genres": ["action-adventure", "platformer"],
     "teamSize": 8
   },
   "playLinks": [
@@ -23,239 +24,264 @@
   "order": 3,
   "details": {
     "about": [
-      "Nova Heights is a 2D action-adventure game developed as the final project of the Game Design course, by a team of 8 people.",
-      "Describe here the premise of the game, its main mechanics and what makes it unique."
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "**Nova Heights** is a challenging 2D sidescroller, an atmospheric action-adventure focused on traversal, set in the fictional metropolis of Nova Heights. The player takes on the role of a police investigator who crosses dangerous environments in this huge city, faces enemies and exposes the illegal enterprise known as Tomorrowland.",
+      "The game was developed as a final graduation project (TCC), with research focused on the use of artificial intelligence in game development, a theme that shows up directly in the story. Development took nine months.",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I worked as a programmer on a team of 8 people. I programmed the Trinket System, the enemy AI, the save system, the interactive objects, the collectibles and the game settings.",
+      "I also composed and produced the music for the first level, set up the Audio Mixer and edited the official trailer.",
+      {
+        "type": "heading",
+        "text": "Outcome"
+      },
+      "The game was finished and published on itch.io. Even though it was finished, a few small polishing details were left."
     ],
     "contributions": [
       {
         "title": "Trinket System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed a save system with three save slots, encryption, and checkpoint support.",
+        "summary": "System of Extenders, equippable abilities that change the player's attributes and the way they play.",
         "tabs": [
           {
             "title": "Trinket System",
-            "skills": ["gameplay-programming", "ui-programming"],
+            "skills": ["gameplay-programming", "systems-programming", "ui-programming"],
             "content": [
-              "Explain the **purpose** of the Trinket System."
+              "**Goal:** give the player abilities they choose to equip, changing the way they play.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Equip and remove:** the player finds Extenders throughout the levels and, after accessing a virtual computer, equips or removes them.",
+                  "**Slots:** the player has 6 slots, and each Extender takes up a different number of them. A single Extender can take up to 3 slots on its own, so the player has to choose which ones to combine.",
+                  "**Extender details:** when hovering over an Extender, the computer shows its data and image. In the final game they all ended up with the same image, because the art for each one was never made.",
+                  "**Integration:** besides the system, I also implemented some of the Extenders individually."
+                ]
+              }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/trinket-system/TrinketSystem1.mp4",
+                "border": false,
                 "autoplay": true
               }
             ]
           },
           {
-            "title": "Extender Maximum Damage",
+            "title": "Damage Extender",
             "skills": ["gameplay-programming"],
             "content": [
-              "Describe what you personally implemented in this system."
+              "**Effect:** increases the damage of the player's attacks."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/trinket-system/TrinketSystem2.mp4",
+                "border": false,
                 "autoplay": true,
-                "caption": "Without Trinket"
+                "caption": "Without the Extender"
               },
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/trinket-system/TrinketSystem3.mp4",
+                "border": false,
                 "autoplay": true,
-                "caption": "With Trinket"
+                "caption": "With the Extender"
               }
             ]
           },
           {
-            "title": "Extender Maximum Health",
+            "title": "Health Extender",
             "skills": ["gameplay-programming"],
             "content": [
-              "Describe what you personally implemented in this system."
+              "**Effect:** increases the player's maximum health.",
+              "**Note:** in the video without the Extender, the health bar looks fuller than in the video with it. That's because the Extender increases the maximum health but doesn't restore the current health, so the percentage of health compared to the maximum gets smaller."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/trinket-system/TrinketSystem4.mp4",
+                "border": false,
                 "autoplay": true,
-                "caption": "Without Trinket"
+                "caption": "Without the Extender"
               },
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/trinket-system/TrinketSystem5.mp4",
+                "border": false,
                 "autoplay": true,
-                "caption": "With Trinket"
+                "caption": "With the Extender"
               }
             ]
           },
           {
-            "title": "Extender Reduce Roll Cooldown",
+            "title": "Roll Extender",
             "skills": ["gameplay-programming"],
             "content": [
-              "Describe what you personally implemented in this system."
+              "**Effect:** reduces the roll cooldown."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/trinket-system/TrinketSystem6.mp4",
+                "border": false,
                 "autoplay": true,
-                "caption": "Without Trinket"
+                "caption": "Without the Extender"
               },
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/trinket-system/TrinketSystem7.mp4",
+                "border": false,
                 "autoplay": true,
-                "caption": "With Trinket"
+                "caption": "With the Extender"
               }
             ]
           },
           {
-            "title": "Extender Increase Speed",
+            "title": "Speed Extender",
             "skills": ["gameplay-programming"],
             "content": [
-              "Describe what you personally implemented in this system."
+              "**Effect:** increases the player's movement speed."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/trinket-system/TrinketSystem8.mp4",
+                "border": false,
                 "autoplay": true,
-                "caption": "Without Trinket"
+                "caption": "Without the Extender"
               },
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/trinket-system/TrinketSystem9.mp4",
+                "border": false,
                 "autoplay": true,
-                "caption": "With Trinket"
+                "caption": "With the Extender"
               }
             ]
           },
           {
-            "title": "Extender Counter Attack",
+            "title": "Counter Attack Extender",
             "skills": ["gameplay-programming"],
             "content": [
-              "Describe what you personally implemented in this system."
+              "**Effect:** when the player takes damage, the enemy that attacked also takes damage."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/trinket-system/TrinketSystem10.mp4",
+                "border": false,
                 "autoplay": true
               }
             ]
           },
           {
-            "title": "Extender Energy Reduce Cost",
+            "title": "Energy Extender",
             "skills": ["gameplay-programming"],
             "content": [
-              "Describe what you personally implemented in this system."
+              "**Effect:** reduces the energy cost of Cyber Upgrades."
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/trinket-system/TrinketSystem11.mp4",
+                "border": false,
                 "autoplay": true,
-                "caption": "Without Trinket"
+                "caption": "Without the Extender"
               },
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/trinket-system/TrinketSystem12.mp4",
+                "border": false,
                 "autoplay": true,
-                "caption": "With Trinket"
+                "caption": "With the Extender"
               }
             ]
           }
         ]
       },
       {
-        "title": "Enemies",
+        "title": "Enemy AI",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed a save system with three save slots, encryption, and checkpoint support.",
+        "summary": "Three types of enemies programmed with a Behaviour Tree asset.",
         "tabs": [
           {
             "title": "Shooter",
-            "skills": ["ai-programming"],
+            "skills": ["ai-programming", "gameplay-programming"],
             "content": [
-              "Explain the **purpose** of the Shooter Enemy."
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Patrol:** walks between two points until it sees the player.",
+                  "**Field of view:** when the player enters its field of view, the enemy starts chasing.",
+                  "**Attack:** shoots at the player when it's at a certain distance and backs off when the player gets too close."
+                ]
+              }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/enemies/Shooter1.mp4",
-                "autoplay": true
-              }
-            ]
-          },
-          {
-            "title": "Flyer",
-            "skills": ["ai-programming"],
-            "content": [
-              "Explain the **purpose** of the Flyer Enemy."
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/nova-heights/enemies/Flyer1.mp4",
+                "border": false,
                 "autoplay": true
               }
             ]
           },
           {
             "title": "Jumper",
-            "skills": ["ai-programming"],
+            "skills": ["ai-programming", "gameplay-programming"],
             "content": [
-              "Explain the **purpose** of the Jumper Enemy."
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Field of view:** detects the player and decides when to attack.",
+                  "**Jump:** makes high jumps following a curve to the player's position.",
+                  "**Cannon:** also fires a cannon shot at the player's position."
+                ]
+              }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/enemies/Jumper1.mp4",
+                "border": false,
                 "autoplay": true
               }
             ]
-          }
-        ]
-      },
-      {
-        "title": "Interactive Objects",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "summary": "Developed a save system with three save slots, encryption, and checkpoint support.",
-        "tabs": [
+          },
           {
-            "title": "Interactive Objects",
-            "skills": ["gameplay-programming"],
+            "title": "Flyer",
+            "skills": ["ai-programming", "gameplay-programming"],
             "content": [
-              "Explain the **purpose** of the Interactive Objects."
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Air patrol:** flies around patrolling until it sees the player.",
+                  "**Chase:** chases the player through the air, going around platforms and walls.",
+                  "**Rotating weapon:** has a weapon that rotates a little less than 360 degrees to aim at the player."
+                ]
+              }
             ],
             "media": [
               {
                 "type": "video",
-                "src": "assets/projects/nova-heights/interactive-objects/InteractiveObjects.mp4",
-                "autoplay": true
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Collectibles",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "summary": "Developed a save system with three save slots, encryption, and checkpoint support.",
-        "tabs": [
-          {
-            "title": "Collectibles",
-            "skills": ["gameplay-programming"],
-            "content": [
-              "Explain the **purpose** of the Interactive Objects."
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/nova-heights/collectibles/Collectibles.mp4",
+                "src": "assets/projects/nova-heights/enemies/Flyer1.mp4",
+                "border": false,
                 "autoplay": true
               }
             ]
@@ -266,26 +292,94 @@
         "title": "Save System",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed a save system with three save slots, encryption, and checkpoint support.",
+        "summary": "Save system with three slots and checkpoints in the levels.",
         "tabs": [
           {
-            "title": "Save System and Checkpoint",
+            "title": "Save and Checkpoints",
             "skills": ["systems-programming"],
             "content": [
-              "Explain the **purpose** of the Interactive Objects."
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Three slots:** the player can have up to three different saves.",
+                  "**Encrypted data:** the save data is encrypted.",
+                  "**Checkpoints:** the levels have checkpoints, including the ones in secret areas, and the player returns to the last checkpoint when dying or loading the game."
+                ]
+              }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/save-system/SaveSystem.mp4",
+                "border": false,
                 "autoplay": true,
-                "caption": "save system"
+                "caption": "Save system"
               },
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/save-system/Checkpoint.mp4",
+                "border": false,
                 "autoplay": true,
-                "caption": "checkpoint"
+                "caption": "Checkpoint"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Interactive Objects and Collectibles",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Interaction with objects the player finds and uses in the levels, and collectibles that unlock content.",
+        "tabs": [
+          {
+            "title": "Interactive Objects",
+            "skills": ["gameplay-programming"],
+            "content": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Extenders in the levels:** Extenders scattered throughout the levels, which the player picks up and then become available to equip.",
+                  "**Extender computer:** the computer where the player equips and removes their Extenders.",
+                  "**Collectibles:** hidden objects throughout the levels that the player can collect."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/nova-heights/interactive-objects/InteractiveObjects.mp4",
+                "border": false,
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Collectibles",
+            "skills": ["gameplay-programming", "ui-programming"],
+            "content": [
+              "**Goal:** reward exploration with extra game content.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Unlocking:** when picking up a collectible, the player unlocks images, text logs and other content.",
+                  "**Collectibles menu:** the unlocked content becomes available in the game's main menu."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/nova-heights/collectibles/Collectibles.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           }
@@ -295,18 +389,27 @@
         "title": "Game Settings",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Developed a save system with three save slots, encryption, and checkpoint support.",
+        "summary": "Audio and display settings the player can adjust.",
         "tabs": [
           {
             "title": "Game Settings",
-            "skills": ["systems-programming", "ui-programming"],
+            "skills": ["ui-programming", "audio-programming"],
             "content": [
-              "Explain the **purpose** of the Game Settings."
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Separate volumes:** the player adjusts the master, music, sound effects, ambient sound and voice volumes, each one linked to an Audio Mixer group.",
+                  "**Fullscreen:** the player can switch between fullscreen and windowed.",
+                  "**Saved settings:** the player's choices are kept the next time they open the game."
+                ]
+              }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/nova-heights/settings/Settings.mp4",
+                "border": false,
                 "autoplay": true
               }
             ]
@@ -314,36 +417,26 @@
         ]
       },
       {
-        "title": "Audio Mixer Implementation",
-        "primaryArea": "programming",
-        "relatedAreas": [
-          "audio"
-        ],
-        "skills": [
-          "audio-programming"
-        ],
-        "summary": "Implementation of Audio Mixer."
-      },
-      {
-        "title": "Music Theme",
+        "title": "First Level Music",
         "primaryArea": "audio",
         "relatedAreas": [],
         "skills": ["music-composition", "music-production"],
-        "summary": "Developed a save system with three save slots, encryption, and checkpoint support.",
+        "summary": "Composition and production of the music for the game's first level.",
         "tabs": [
           {
-            "title": "Music Composition",
-            "content": [
-              "[Placeholder] Explain the **purpose** of the Music Composition.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
+            "title": "Composition and Production",
+            "content": [],
             "media": [
               {
                 "type": "image",
-                "src": "assets/projects/nova-heights/audio/MusicComposition.png"
+                "src": "assets/projects/nova-heights/audio/MusicComposition.png",
+                "border": false,
+                "caption": "Preview of the sheet music"
+              },
+              {
+                "type": "soundcloud",
+                "src": "https://soundcloud.com/luiginery/where-it-all-begins-nova-heights-soundtrack",
+                "border": false
               }
             ]
           }
@@ -353,47 +446,52 @@
         ]
       },
       {
-        "title": "Video Editing",
+        "title": "Official Trailer",
         "primaryArea": "video-editing",
         "relatedAreas": [],
-        "summary": ""
+        "summary": "I created and edited the game's official trailer, handling the whole editing process."
       }
     ],
     "learnings": [
-      "Working with version control in a team of 8 people.",
-      "Structuring gameplay code to be reused across levels."
+      {
+        "title": "Stat Modifiers",
+        "items": [
+          "Created the Trinket System, where Extenders change the player's attributes without those changes being permanent."
+        ]
+      },
+      {
+        "title": "AI with Behaviour Trees",
+        "items": [
+          "Learned to use Behaviour Trees to program enemies with different behaviors."
+        ]
+      }
     ]
   },
   "gallery": [
     {
       "type": "youtube",
       "src": "https://www.youtube.com/watch?v=PhPg7EUdfrA",
-      "caption": "Gameplay trailer"
+      "caption": "Trailer"
     },
     {
       "type": "image",
-      "src": "assets/projects/nova-heights/screenshots/Screenshot1.png",
-      "caption": "Screenshot 1"
+      "src": "assets/projects/nova-heights/screenshots/Screenshot1.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/nova-heights/screenshots/Screenshot2.png",
-      "caption": "Screenshot 2"
+      "src": "assets/projects/nova-heights/screenshots/Screenshot2.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/nova-heights/screenshots/Screenshot3.png",
-      "caption": "Screenshot 3"
+      "src": "assets/projects/nova-heights/screenshots/Screenshot3.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/nova-heights/screenshots/Screenshot4.png",
-      "caption": "Screenshot 4"
+      "src": "assets/projects/nova-heights/screenshots/Screenshot4.png"
     },
     {
       "type": "image",
-      "src": "assets/projects/nova-heights/screenshots/Screenshot5.png",
-      "caption": "Screenshot 5"
+      "src": "assets/projects/nova-heights/screenshots/Screenshot5.png"
     }
   ]
 }

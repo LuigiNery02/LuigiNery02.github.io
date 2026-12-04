@@ -4,7 +4,8 @@ import {
     loadAreas,
     loadPlatforms,
     loadSkillDefinitions,
-    loadStores
+    loadStores,
+    loadGenres
 } from "../systems/data-loader.js";
 import { getProjectAreas, getProjectSkills, isProjectPlayable } from "../systems/project-data.js";
 import { createProjectCard } from "../components/project-card.js";
@@ -70,13 +71,14 @@ async function initializeProjectsPage() {
     const emptyMessage = document.querySelector(".projects-empty");
     const collection = grid.dataset.collection;
 
-    const [projects, technologies, areas, platforms, skillDefinitions, stores] = await Promise.all([
+    const [projects, technologies, areas, platforms, skillDefinitions, stores, genres] = await Promise.all([
         loadProjects(collection),
         loadTechnologies(),
         loadAreas(),
         loadPlatforms(),
         loadSkillDefinitions(),
-        loadStores()
+        loadStores(),
+        loadGenres()
     ]);
 
     projects.sort((a, b) => a.order - b.order);
@@ -117,6 +119,12 @@ async function initializeProjectsPage() {
             label: "Type",
             source: null,
             getValues: project => [project.classification.type]
+        },
+        {
+            key: "genre",
+            label: "Genre",
+            source: genres,
+            getValues: project => project.general.genres ?? []
         },
         {
             key: "status",

@@ -1,7 +1,7 @@
 import { createAreaTag } from "./area-tag.js";
 import { createContributionModal, getContributionTabs } from "./contribution-modal.js";
 import { formatInline, isSafeUrl, isExternalUrl, renderRichContent } from "../systems/rich-text.js";
-import { getContributionSkills } from "../systems/project-data.js";
+import { getContributionSkills, sortByAreaOrder } from "../systems/project-data.js";
 import { createSkillTags } from "./skill-tags.js";
 
 const VISIBLE_CONTRIBUTIONS = 5;
@@ -118,9 +118,11 @@ function createContributionItem(contribution, areas, skillDefinitions, modal) {
     title.textContent = contribution.title;
     header.appendChild(title);
 
-    const relatedAreas = (contribution.relatedAreas ?? [])
-        .map(id => areas.find(area => area.id === id))
-        .filter(Boolean);
+    const relatedAreas = sortByAreaOrder(
+        (contribution.relatedAreas ?? [])
+            .map(id => areas.find(area => area.id === id))
+            .filter(Boolean)
+    );
 
     if (relatedAreas.length > 0) {
         const tags = document.createElement("div");

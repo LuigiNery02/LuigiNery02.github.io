@@ -7,7 +7,8 @@
     "subtype": ""
   },
   "organization": {
-    "name": "Luigi Games"
+    "name": "Luigi Games",
+    "icon": "assets/icons/luigi-games.svg"
   },
   "general": {
     "year": 2026,
@@ -17,22 +18,45 @@
       "csharp"
     ],
     "platforms": [
-      "windows"
+      "windows",
+      "web",
+      "android"
     ],
     "genres": [
-      "strategy"
+      "puzzle"
     ],
     "teamSize": 1
   },
   "order": 14,
   "details": {
-    "about": [],
+    "about": [
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "A 2D sliding puzzle game, still in development and without a final name. The goal is to arrange the tiles on the board in the right order.",
+      {
+        "type": "heading",
+        "text": "Project Origin"
+      },
+      "This year I had a job interview with a test to create a sliding puzzle, and I got a lot of tips and feedback on how to improve my code. I decided to redo the project following that feedback, but this time as a full game, not just a test.",
+      {
+        "type": "link",
+        "label": "Play the test version",
+        "href": "https://luiginery.itch.io/sliding-puzzle-tiles"
+      },
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I'm developing the game on my own, and I planned everything beforehand in a design document."
+    ],
     "contributions": [
       {
         "title": "Puzzle Logic",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Puzzle Logic.",
+        "summary": "Always-solvable shuffling and win checking.",
         "tabs": [
           {
             "title": "Puzzle Logic",
@@ -40,35 +64,7 @@
               "gameplay-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Puzzle Logic.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": [
-              {
-                "type": "video",
-                "src": "assets/projects/sliding-puzzle-tile-project/puzzle-logic/PuzzleLogic.mp4",
-                "autoplay": true
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Sliding Tile Logic",
-        "primaryArea": "programming",
-        "relatedAreas": [],
-        "summary": "Sliding Tile Logic.",
-        "tabs": [
-          {
-            "title": "Sliding Tile Logic",
-            "skills": [
-              "gameplay-programming"
-            ],
-            "content": [
-              "Explain the **purpose** of the Puzzle Logic.",
+              "**Goal:** build shuffled boards that always have a solution and know when the player has finished.",
               {
                 "type": "heading",
                 "text": "Implementation"
@@ -77,9 +73,42 @@
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "Click/Tap",
-                  "Drag",
-                  "AdjacentTiles"
+                  "**Shuffling with valid moves:** the board starts solved and is shuffled by making several random valid moves. This way, every generated puzzle has a solution.",
+                  "**Correct position:** each tile knows its number and the position it's in. When a tile reaches its correct position, the game checks if every tile is in place."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/projects/sliding-puzzle-tile-project/puzzle-logic/PuzzleLogic.mp4",
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Tile Movement",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Tiles that move with a click or a drag, including pushing their neighbors.",
+        "tabs": [
+          {
+            "title": "Tile Movement",
+            "skills": [
+              "gameplay-programming",
+              "input-programming"
+            ],
+            "content": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Click or tap:** clicking a tile next to the empty space makes it move right away, without having to drag.",
+                  "**Drag:** the player can also drag a tile into the empty space next to it.",
+                  "**Push neighbors:** if the empty space is in the same row or column but not right next to the tile, clicking it moves every tile between it and the empty space at once."
                 ]
               }
             ],
@@ -87,7 +116,8 @@
               {
                 "type": "video",
                 "src": "assets/projects/sliding-puzzle-tile-project/sliding-tile-logic/SlidingTileLogic.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -97,42 +127,98 @@
         "title": "Grid Selection",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "summary": "Grid Selection.",
+        "summary": "Choice between 3x3, 4x4 and 5x5 boards.",
         "tabs": [
           {
             "title": "Grid Selection",
             "skills": [
-              "gameplay-programming"
+              "gameplay-programming",
+              "ui-programming"
             ],
             "content": [
-              "Explain the **purpose** of the Grid Selection.",
               {
-                "type": "heading",
-                "text": "Implementation"
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Three sizes:** the player chooses between 3x3, 4x4 and 5x5 boards. Whatever the board size, the logic works the same for all of them without needing new code."
+                ]
               }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/projects/sliding-puzzle-tile-project/grid-selection/GridSelection.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Player Input",
+        "title": "Controls",
         "primaryArea": "programming",
         "relatedAreas": [],
         "skills": [
           "input-programming"
         ],
-        "summary": "Player Input.",
-        "tabs": []
+        "summary": "Controls built with the Input System, working with mouse and touch."
+      },
+      {
+        "title": "Game Design",
+        "primaryArea": "game-design",
+        "relatedAreas": [],
+        "skills": [
+          "game-design-documentation",
+          "gameplay-design"
+        ],
+        "summary": "Planning the game in a design document.",
+        "tabs": [
+          {
+            "title": "Game Design Document",
+            "content": [
+              "**Goal:** plan the whole game before starting, already thinking of it as a full game.",
+              {
+                "type": "heading",
+                "text": "What the document defines"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "Core mechanic and board sizes",
+                  "Difficulty levels and image mode",
+                  "Gallery of unlockable images",
+                  "Art direction, typography and audio",
+                  "Save, settings, languages and publishing"
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "pdf",
+                "src": "assets/projects/sliding-puzzle-tile-project/documents/SlidingPuzzleGDD.pdf",
+                "border": false
+              }
+            ]
+          }
+        ]
       }
     ],
-    "learnings": []
+    "learnings": [
+      {
+        "title": "Design Patterns (Observer and Singleton)",
+        "items": [
+          "I already used Observer and Singleton without knowing their names. In this project I learned the technical names and when it makes sense to use each one."
+        ]
+      },
+      {
+        "title": "Puzzle Parity",
+        "items": [
+          "Learned about puzzle parity: half of all possible sliding puzzle arrangements have no solution, so shuffling the tiles completely at random can generate an impossible puzzle."
+        ]
+      }
+    ]
   },
   "gallery": []
 }

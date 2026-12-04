@@ -9,6 +9,7 @@ import { loadSkills } from "../systems/skills.js";
 import { createProjectCard } from "../components/project-card.js";
 import { createSkillCard, getSkillLabel } from "../components/skill-card.js";
 import { createExperienceTimeline } from "../components/experience-timeline.js";
+import { createGameEmbed } from "../components/game-embed.js";
 import "../components/navigation.js";
 import "../systems/particles.js";
 import "../systems/image-fallback.js";
@@ -98,6 +99,19 @@ async function initializeHome() {
     document
         .querySelector(".experience-container")
         .appendChild(createExperienceTimeline(experience, areas));
+
+    renderGame(siteContent.game);
+}
+
+function renderGame(game) {
+    if (!game?.src) {
+        return;
+    }
+
+    const section = document.querySelector(".game-section");
+    section.querySelector(".game-section-title").textContent = game.title;
+    section.querySelector(".game-container").appendChild(createGameEmbed(game));
+    section.hidden = false;
 }
 
 initializeHome();

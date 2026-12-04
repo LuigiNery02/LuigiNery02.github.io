@@ -7,10 +7,11 @@
     "subtype": ""
   },
   "organization": {
-    "name": "67 Bits"
+    "name": "67 Bits",
+    "icon": "assets/icons/67-bits.png"
   },
   "general": {
-    "year": 2025,
+    "year": 2024,
     "status": "completed",
     "technologies": [
       "unity",
@@ -24,87 +25,97 @@
     ],
     "teamSize": 1
   },
+  "playLinks": [
+    {
+      "store": "github",
+      "label": "View on GitHub",
+      "href": "https://github.com/LuigiNery02/67Bits-Test"
+    }
+  ],
   "order": 1,
   "details": {
     "about": [
-      " A collection of low poly props modeled for practice and reused in prototypes."
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "A test from a job interview for a **generalist artist** position. I received a Unity project with the mechanics already done, in the style of those mobile games where you collect an item in one area and use it in another to build something.",
+      {
+        "type": "heading",
+        "text": "The Challenge"
+      },
+      "I had to implement all of the game's art without programming anything, using only what was already in the project. Creating the main character, the collected object, the built object, the environment, the UI, a mobile-game-style cover, the animations and defining the visual style were all required. The deadline was about one week.",
+      {
+        "type": "heading",
+        "text": "Visual Style"
+      },
+      "I chose a medieval style, with a dwarf as the main character, since in pop culture dwarves are usually shown as builders and miners, which matched what the game was about: mining and building."
     ],
     "contributions": [
       {
         "title": "Main Character",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "Modeled and unwrapped a set of low poly props.",
+        "summary": "Modeling and texturing of the dwarf.",
         "tabs": [
           {
-            "title": "Modelling and Texturing",
-            "skills":[
+            "title": "Modeling and Texturing",
+            "skills": [
               "3d-character-art",
+              "sculpting",
               "3d-modeling",
               "texturing"
             ],
             "content": [
-              "[Placeholder] Explain the **purpose** of the Modelling and Texturing."
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Dwarf:** I modeled and textured a medieval-style dwarf, designed to be seen from above, like in mobile games."
+                ]
+              }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/side-projects/67-bits-test/main-character/Modelling.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
         ]
       },
       {
-        "title": "Scenary Objects",
+        "title": "Environment and Props",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "Modeled and unwrapped a set of low poly props.",
+        "summary": "Modeling and texturing of the whole environment and its props.",
         "tabs": [
           {
-            "title": "Scenary Objects",
-            "skills":[
+            "title": "Environment and Props",
+            "skills": [
               "enviroment-art",
+              "3d-prop-art",
               "3d-modeling",
               "texturing"
             ],
             "content": [
-              "Explain the **purpose** of the Scenary Objects."
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Environment:** I modeled and textured the whole environment.",
+                  "**Collected and built objects:** I created the item the player collects and the object they build with it."
+                ]
+              }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/side-projects/67-bits-test/scenary-objects/ScenaryObjects.mp4",
-                "autoplay": true
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "2D Art",
-        "primaryArea": "art",
-        "relatedAreas": [],
-        "summary": "[Placeholder] Modeled and unwrapped a set of low poly props.",
-        "tabs": [
-          {
-            "title": "2D Art",
-            "skills":[
-              "digital-illustration",
-              "ui-art"
-            ],
-            "content": [
-              "Explain the **purpose** of the 2D Art."
-            ],
-            "media": [
-              {
-                "type": "image",
-                "src": "assets/side-projects/67-bits-test/cover.jpg"
-              },
-              {
-                "type": "image",
-                "src": "assets/side-projects/67-bits-test/2d-art/UI.png"
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -114,21 +125,76 @@
         "title": "Character Occlusion Highlight",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "Modeled and unwrapped a set of low poly props.",
+        "summary": "Highlights the character when they walk behind objects.",
         "tabs": [
           {
             "title": "Character Occlusion Highlight",
-            "skills":[
+            "skills": [
               "technical-art"
             ],
             "content": [
-              "Explain the **purpose** of the Character Occlusion Highlight."
+              "**Goal:** make sure the player never loses sight of the character when they walk behind objects in the environment.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Silhouette:** when the character is behind an object, the hidden part of them is shown highlighted.",
+                  "**Implementation:** done using only Unity's own features, without writing any code."
+                ]
+              }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/side-projects/67-bits-test/layer/Layer.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "UI and Cover",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "summary": "UI art and a mobile-game-style cover.",
+        "tabs": [
+          {
+            "title": "UI and Cover",
+            "skills": [
+              "ui-art",
+              "digital-illustration"
+            ],
+            "content": [
+              "**Goal:** give the game a UI and a cover that followed the same medieval style.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Cover:** I made a cover in the style of mobile game covers.",
+                  "**UI:** I created the art for the game's interface."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/67-bits-test/cover.jpg",
+                "border": false
+              },
+              {
+                "type": "image",
+                "src": "assets/side-projects/67-bits-test/2d-art/UI.png",
+                "border": false
               }
             ]
           }
@@ -138,93 +204,105 @@
         "title": "Art Direction",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "Art Direction.",
-        "tabs": [
-          {
-            "title": "Art Direction",
-            "skills": [
-              "art-direction"
-            ],
-            "content": [
-              "Explain the **purpose** of the Art Direction.",
-              {
-                "type": "heading",
-                "text": "Implementation"
-              }
-            ],
-            "media": []
-          }
-        ]
+        "skills": [
+          "art-direction"
+        ],
+        "summary": "Defining the visual style."
       },
       {
         "title": "Animations",
         "primaryArea": "animation",
         "relatedAreas": [],
-        "summary": "Modeled and unwrapped a set of low poly props.",
+        "summary": "Rigging and all of the character's animations.",
         "tabs": [
           {
             "title": "Main Character",
-            "skills":[
+            "skills": [
               "rigging",
               "weight-painting",
               "character-animation",
               "3d-animation"
             ],
             "content": [
-              "Explain the **purpose** of the 2D Art."
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Rigging:** I rigged the character.",
+                  "**Animations:** idle, walking, running, mining and building."
+                ]
+              }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/side-projects/67-bits-test/animation/Rigging.mp4",
                 "autoplay": true,
-                "caption": "Rigging"
+                "caption": "Rigging",
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/side-projects/67-bits-test/animation/Idle.mp4",
                 "autoplay": true,
-                "caption": "Idle"
+                "caption": "Idle",
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/side-projects/67-bits-test/animation/Walking.mp4",
                 "autoplay": true,
-                "caption": "Walking"
+                "caption": "Walking",
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/side-projects/67-bits-test/animation/Running.mp4",
                 "autoplay": true,
-                "caption": "Running"
+                "caption": "Running",
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/side-projects/67-bits-test/animation/Mining.mp4",
                 "autoplay": true,
-                "caption": "Mining"
+                "caption": "Mining",
+                "border": false
               },
               {
                 "type": "video",
                 "src": "assets/side-projects/67-bits-test/animation/Building.mp4",
                 "autoplay": true,
-                "caption": "Building"
+                "caption": "Building",
+                "border": false
               }
             ]
           },
           {
-            "title": "Buildable and Collectable",
-            "skills":[
+            "title": "Collectable and Buildable",
+            "skills": [
               "3d-animation"
             ],
             "content": [
-              "Explain the **purpose** of the Buildable and Collectable."
+              "**Goal:** show the player when an item is collected and when something is built.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Animations:** I animated the collected object and the built object."
+                ]
+              }
             ],
             "media": [
               {
                 "type": "video",
                 "src": "assets/side-projects/67-bits-test/animation/BuildableCollectable.mp4",
-                "autoplay": true
+                "autoplay": true,
+                "border": false
               }
             ]
           }
@@ -234,21 +312,22 @@
         "title": "Music",
         "primaryArea": "audio",
         "relatedAreas": [],
-        "summary": "Modeled and unwrapped a set of low poly props.",
+        "summary": "Creating the background music.",
         "tabs": [
           {
-            "title": "Layer",
-            "skills":[
+            "title": "Background Music",
+            "skills": [
               "music-composition",
               "music-production"
             ],
             "content": [
-              "Explain the **purpose** of the Music."
+              "**Goal:** create background music that matched the medieval style."
             ],
             "media": [
               {
                 "type": "audio",
-                "src": "assets/side-projects/67-bits-test/music/Music.mp3"
+                "src": "assets/side-projects/67-bits-test/music/Music.mp3",
+                "border": false
               }
             ]
           }
@@ -256,7 +335,18 @@
       }
     ],
     "learnings": [
-      "[Placeholder] Keeping a consistent style across many small assets."
+      {
+        "title": "Character Occlusion Highlight",
+        "items": [
+          "I learned how to highlight the character when they walk behind objects in the environment."
+        ]
+      },
+      {
+        "title": "Art Integration in Third-Party Projects",
+        "items": [
+          "I learned how to implement art in a project that I didn't program or produce, working only with what was already there."
+        ]
+      }
     ]
   },
   "gallery": [
@@ -266,28 +356,23 @@
     },
     {
       "type": "image",
-      "src": "assets/side-projects/67-bits-test/gallery/Screenshot1.png",
-      "caption": "[Placeholder] Screenshot 1"
+      "src": "assets/side-projects/67-bits-test/gallery/Screenshot1.png"
     },
     {
       "type": "image",
-      "src": "assets/side-projects/67-bits-test/gallery/Screenshot2.png",
-      "caption": "[Placeholder] Screenshot 2"
+      "src": "assets/side-projects/67-bits-test/gallery/Screenshot2.png"
     },
     {
       "type": "image",
-      "src": "assets/side-projects/67-bits-test/gallery/Screenshot3.png",
-      "caption": "[Placeholder] Screenshot 3"
+      "src": "assets/side-projects/67-bits-test/gallery/Screenshot3.png"
     },
     {
       "type": "image",
-      "src": "assets/side-projects/67-bits-test/gallery/Screenshot4.png",
-      "caption": "[Placeholder] Screenshot 4"
+      "src": "assets/side-projects/67-bits-test/gallery/Screenshot4.png"
     },
     {
       "type": "image",
-      "src": "assets/side-projects/67-bits-test/gallery/Screenshot5.png",
-      "caption": "[Placeholder] Screenshot 5"
+      "src": "assets/side-projects/67-bits-test/gallery/Screenshot5.png"
     }
   ]
 }

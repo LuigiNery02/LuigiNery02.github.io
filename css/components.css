@@ -611,7 +611,6 @@
     background-color: rgba(255, 255, 255, 0.08);
     border-color: var(--primary-color);
 }
-
 .rich-link {
     color: inherit;
     text-decoration: underline;
@@ -930,7 +929,7 @@
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 1px;
-    color: #9a9a9a;
+    color: var(--primary-color);
 }
 
 .contribution-modal-skills {
@@ -961,6 +960,10 @@
     margin: 0 0 12px;
     padding-left: 22px;
     opacity: 0.9;
+}
+
+.contribution-modal-content li + li {
+    margin-top: 12px;
 }
 
 .contribution-modal-content code {
@@ -1030,6 +1033,11 @@
     background-color: var(--card-background-color);
     border: 1px solid var(--secondary-color);
     border-radius: 8px;
+}
+
+.embed-frame.embed-frame-audio {
+    aspect-ratio: auto;
+    height: 300px;
 }
 
 .contribution-media-item .embed-frame iframe,
@@ -1659,11 +1667,11 @@ a.experience-preview-image[href]:focus-visible img {
 }
 
 .experience-entry-button:hover {
-    background-color: rgba(255, 255, 255, 0.04);
+    background-color: #2d2d2d;
 }
 
 .experience-entry-active .experience-entry-button {
-    background-color: rgba(255, 255, 255, 0.08);
+    background-color: #363636;
 }
 
 .experience-entry-active .experience-entry-button::before {
@@ -1759,6 +1767,26 @@ a.experience-preview-image[href]:focus-visible img {
 
 .contribution-media-expand:hover {
     background-color: rgba(0, 0, 0, 0.85);
+}
+
+.contribution-media-frame.pdf-frame {
+    width: 100%;
+    aspect-ratio: 210 / 297;
+    max-height: 80vh;
+}
+
+.contribution-media-item .pdf-viewer {
+    width: 100%;
+    height: 100%;
+    background-color: #525659;
+    border: none;
+}
+
+.pdf-frame .contribution-media-expand {
+    top: auto;
+    bottom: 14px;
+    right: 22px;
+    text-decoration: none;
 }
 
 .contribution-lightbox-stage {
@@ -2130,6 +2158,42 @@ a.experience-preview-image[href]:focus-visible img {
 
 .skill-modal-body::-webkit-scrollbar-thumb:hover {
     border-width: 2px;
+}
+
+.contribution-modal-body::-webkit-scrollbar,
+.contribution-modal-text::-webkit-scrollbar,
+.contribution-modal-media::-webkit-scrollbar {
+    width: 10px;
+}
+
+.contribution-modal-body::-webkit-scrollbar-track,
+.contribution-modal-text::-webkit-scrollbar-track,
+.contribution-modal-media::-webkit-scrollbar-track {
+    background-color: transparent;
+}
+
+.contribution-modal-body::-webkit-scrollbar-thumb,
+.contribution-modal-text::-webkit-scrollbar-thumb,
+.contribution-modal-media::-webkit-scrollbar-thumb {
+    background-color: #4a4a4a;
+    border: 3px solid var(--background-color);
+    border-radius: 999px;
+}
+
+.contribution-modal-body::-webkit-scrollbar-thumb:hover,
+.contribution-modal-text::-webkit-scrollbar-thumb:hover,
+.contribution-modal-media::-webkit-scrollbar-thumb:hover {
+    background-color: var(--card-border-color);
+    border-width: 2px;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+    .contribution-modal-body,
+    .contribution-modal-text,
+    .contribution-modal-media {
+        scrollbar-width: thin;
+        scrollbar-color: #4a4a4a transparent;
+    }
 }
 
 @supports not selector(::-webkit-scrollbar) {

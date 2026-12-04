@@ -1,6 +1,6 @@
 {
   "id": "gatinhos-travessos-edopro-mod",
-  "title": "Gatinhos Travessos (MOD EdroPRO)",
+  "title": "Gatinhos Travessos (EDOPro Mod)",
   "cover": "assets/side-projects/gatinhos-travessos-mod-edopro/cover.png",
   "classification": {
     "type": "personal",
@@ -16,358 +16,556 @@
     "platforms": ["windows"],
     "teamSize": 1
   },
+  "playLinks": [
+    {
+      "store": "download",
+      "label": "Download the Deck",
+      "href": "./assets/side-projects/gatinhos-travessos-mod-edopro/download/GatinhosTravessosDeck.zip"
+    }
+  ],
   "order": 4,
   "details": {
     "about": [
-      "A collection of low poly props modeled for practice and reused in prototypes."
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "A mod for **EDOPro**, a **Yu-Gi-Oh!** simulator. I created a new archetype called **Gatinhos Travessos** (Mischievous Kittens), with 23 cards designed to be played together.",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I designed each card, with its attributes and effects, and programmed all of them in Lua so they work inside the simulator.",
+      {
+        "type": "heading",
+        "text": "Tools"
+      },
+      "To add the cards to EDOPro I used **DataEditorX**, an editor for the simulator's card database. The cards were put together in the **YGOPro Card Maker**. The card artwork is not mine.",
+      {
+        "type": "link",
+        "label": "DataEditorX",
+        "href": "https://github.com/salix5/DataEditorX"
+      },
+      {
+        "type": "link",
+        "label": "YGOPro Card Maker",
+        "href": "https://ygopro.org/yugioh-card-maker/"
+      },
+      {
+        "type": "heading",
+        "text": "How to Play"
+      },
+      "Download the deck, extract the file and put the contents of the **expansions** folder inside EDOPro's **expansions** folder. The cards show up in the deck editor when you open the simulator.",
+      {
+        "type": "heading",
+        "text": "Archetype Identity"
+      },
+      "The archetype is focused on direct damage: almost every monster can attack the opponent's Life Points directly and deals 250 damage at the end of each turn. The other cards help summon, protect and power up the kittens. Each kitten is named after a god from a different mythology, such as Loki, Poseidon, Hórus and Rá."
     ],
     "contributions": [
       {
-        "title": "Cards Programming",
+        "title": "Effect Monsters",
         "primaryArea": "programming",
-        "relatedAreas": [],
-        "skills":[
-          "gameplay-programming"
-        ],
-        "summary": "cards"
-      },
-      {
-        "title": "Effect Monsters Cards Design",
-        "primaryArea": "game-design",
-        "relatedAreas": [],
-        "skills":[
-          "gameplay-design"
-        ],
-        "summary": "cards",
-        "tabs":[
+        "relatedAreas": ["game-design"],
+        "summary": "8 Level 2 monsters that search, summon and power up other Gatinhos Travessos.",
+        "tabs": [
           {
             "title": "Gatinhos-Travessos Loki",
-            "content":[
-              "Effect"
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "When Normal Summoned, adds a \"Gatinhos-Travessos\" card from the deck to the hand."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosLoki.png"
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosLoki.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosLokiVideo.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           },
           {
             "title": "Gatinhos-Travessos Hela",
-            "content":[
-              "Effect"
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Can be Special Summoned from the hand if you control a \"Gatinhos-Travessos\". When that happens, adds a \"Gatinhos-Travessos\" Spell or Trap from the deck to the hand."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosHela.png"
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosHela.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosHelaVideo.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           },
           {
             "title": "Gatinhos-Travessos Poseidon",
-            "content":[
-              "Effect"
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "All \"Gatinhos-Travessos\" gain 200 ATK for each \"Gatinhos-Travessos\" you control. Once per turn, can return one of them to the hand and deal 250 damage."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosPoseidon.png"
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosPoseidon.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosPoseidonVideo.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           },
           {
             "title": "Gatinhos-Travessos Maya",
-            "content":[
-              "Effect"
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Tuner monster. When summoned, lets you summon another \"Gatinhos-Travessos\" from the hand."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosMaya.png"
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosMaya.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosMayaVideo.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           },
           {
             "title": "Gatinhos-Travessos Dionísio",
-            "content":[
-              "Effect"
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "When summoned, adds a \"Gatinhos-Travessos\" Trap from the deck to the hand. If sent to the Graveyard, deals 250 damage."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosDionisio.png"
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosDionisio.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosDionisioVideo.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           },
           {
             "title": "Gatinhos-Travessos Erébo",
-            "content":[
-              "Effect"
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Once per turn, Special Summons a \"Gatinhos-Travessos\" from the Graveyard."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosErebo.png"
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosErebo.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosEreboVideo.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           },
           {
             "title": "Gatinhos-Travessos Thor",
-            "content":[
-              "Effect"
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Once per turn, can Tribute a \"Gatinhos-Travessos\" to destroy one of the opponent's cards."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosThor.png"
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosThor.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosThorVideo.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           },
           {
             "title": "Gatinhos-Travessos Hórus",
-            "content":[
-              "Effect"
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "When Normal Summoned, looks at the top 3 cards of the deck and adds a \"Gatinhos-Travessos\" to the hand. It can also attack twice per turn."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosHorus.png"
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosHorus.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/effect-monsters/GatinhosTravessosHorusVideo.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           }
         ]
       },
-       {
-        "title": "Pendulum Cards Design",
-        "primaryArea": "game-design",
-        "relatedAreas": [],
-        "skills":[
-          "gameplay-design"
-        ],
-        "summary": "cards",
-        "tabs":[
+      {
+        "title": "Pendulum Monsters",
+        "primaryArea": "programming",
+        "relatedAreas": ["game-design"],
+        "summary": "2 Level 8 Pendulum Monsters, summoned by Tributing 2 Gatinhos Travessos.",
+        "tabs": [
           {
             "title": "Helena, dos Gatos Lendários",
-            "content":[
-              "Effect"
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Can only be summoned by Tributing 2 \"Gatinhos-Travessos\" and deals 1000 damage at the end of the turn. In the Pendulum Zone, all \"Gatinhos-Travessos\" gain 500 ATK."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/pendulums/HelenaGatosLendarios.png"
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/pendulums/HelenaGatosLendarios.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/pendulums/HelenaGatosLendariosVideo.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           },
           {
             "title": "Selene, dos Gatos Lendários",
-            "content":[
-              "Effect"
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Can only be summoned by Tributing 2 \"Gatinhos-Travessos\" and gains 1000 Life Points at the end of the turn. In the Pendulum Zone, gains 500 Life Points for each \"Gatinhos-Travessos\" you control."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/pendulums/SeleneGatosLendarios.png"
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/pendulums/SeleneGatosLendarios.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/pendulums/SeleneGatosLendariosVideo.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           }
         ]
       },
       {
-        "title": "Spell Cards Design",
-        "primaryArea": "game-design",
-        "relatedAreas": [],
-        "skills":[
-          "gameplay-design"
-        ],
-        "summary": "cards",
-        "tabs":[
-          {
-            "title": "Gatinhos-Travessos, Renascimento",
-            "content":[
-              "Effect"
-            ],
-            "media": [
-              {
-                "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosRenascimento.png"
-              }
-            ]
-          },
-          {
-            "title": "Gatinhos-Travessos, Evolucao",
-            "content":[
-              "Effect"
-            ],
-            "media": [
-              {
-                "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosEvolucao.png"
-              }
-            ]
-          },
-          {
-            "title": "Gatinhos-Travessos, Miau Miau",
-            "content":[
-              "Effect"
-            ],
-            "media": [
-              {
-                "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosMiauMiau.png"
-              }
-            ]
-          },
-          {
-            "title": "Gatinhos-Travessos, da Noite",
-            "content":[
-              "Effect"
-            ],
-            "media": [
-              {
-                "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosDaNoite.png"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Trap Cards Design",
-        "primaryArea": "game-design",
-        "relatedAreas": [],
-        "skills":[
-          "gameplay-design"
-        ],
-        "summary": "cards",
-        "tabs":[
-          {
-            "title": "Gatinhos-Travessos, Traquinagem",
-            "content":[
-              "Effect"
-            ],
-            "media": [
-              {
-                "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosTraquinagem.png"
-              }
-            ]
-          },
-          {
-            "title": "Gatinhos-Travessos, Super Fofos",
-            "content":[
-              "Effect"
-            ],
-            "media": [
-              {
-                "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosSuperFofos.png"
-              }
-            ]
-          },
-          {
-            "title": "Gatinhos-Travessos, ao Ataque",
-            "content":[
-              "Effect"
-            ],
-            "media": [
-              {
-                "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosAoAtaque.png"
-              }
-            ]
-          },
-          {
-            "title": "Gatinhos-Travessos, Poder Felino",
-            "content":[
-              "Effect"
-            ],
-            "media": [
-              {
-                "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosPoderFelino.png"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "title": "Synchro Cards Design",
-        "primaryArea": "game-design",
-        "relatedAreas": [],
-        "skills":[
-          "gameplay-design"
-        ],
-        "summary": "cards",
-        "tabs":[
+        "title": "Synchro Monsters",
+        "primaryArea": "programming",
+        "relatedAreas": ["game-design"],
+        "summary": "The deck's Synchro Monsters.",
+        "tabs": [
           {
             "title": "Gatinhos-Travessos Afrodite",
-            "content":[
-              "Effect"
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Once per turn, can banish one card from the hand and one from the Graveyard to deal 1000 damage for each banished card."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/synchro/GatinhosTravessosAfrodite.png"
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/synchro/GatinhosTravessosAfrodite.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/synchro/GatinhosTravessosAfroditeVideo.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           },
           {
             "title": "Gatinhos-Travessos Zeus",
-            "content":[
-              "Effect"
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Gains 100 ATK for each \"Gatinhos-Travessos\" in the Graveyard. Once per turn, can banish up to 3 of them from the Graveyard to destroy the same number of the opponent's cards, but it can't attack that turn."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/synchro/GatinhosTravessosZeus.png"
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/synchro/GatinhosTravessosZeus.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/synchro/GatinhosTravessosZeusVideo.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           }
         ]
       },
       {
-        "title": "Xyz Cards Design",
-        "primaryArea": "game-design",
-        "relatedAreas": [],
-        "skills":[
-          "gameplay-design"
-        ],
-        "summary": "cards",
-        "tabs":[
+        "title": "Xyz Monsters",
+        "primaryArea": "programming",
+        "relatedAreas": ["game-design"],
+        "summary": "The deck's Xyz Monsters.",
+        "tabs": [
           {
             "title": "Gatinhos-Travessos Tártaro",
-            "content":[
-              "Effect"
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "When summoned, adds a \"Gatinhos-Travessos\" from the deck to the hand. \"Gatinhos-Travessos\" monsters can attack twice per turn, and once per turn it can double the ATK of all of them. Deals 500 damage at the end of the turn."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/xyz/GatinhosTravessosTartaro.png"
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/xyz/GatinhosTravessosTartaro.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/xyz/GatinhosTravessosTartaroVideo.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           },
           {
             "title": "Gatinhos-Travessos Hades",
-            "content":[
-              "Effect"
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Can be summoned on top of another Rank 2 Xyz Monster. Uses its materials to summon a \"Gatinhos-Travessos\" from the Graveyard and to negate and destroy the opponent's effects, and can turn a \"Gatinhos-Travessos\" in the hand into material."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/xyz/GatinhosTravessosHades.png"
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/xyz/GatinhosTravessosHades.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/xyz/GatinhosTravessosHadesVideo.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           },
           {
             "title": "Gatinhos-Travessos Rá",
-            "content":[
-              "Effect"
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Once per turn, uses a material to destroy a card and deal 1000 damage. While it has materials, it can't be destroyed by battle, and the opponent loses 500 Life Points every time they activate an effect."
             ],
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/xyz/GatinhosTravessosRa.png"
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/xyz/GatinhosTravessosRa.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/xyz/GatinhosTravessosRaVideo.mp4",
+                "border": false,
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Spells",
+        "primaryArea": "programming",
+        "relatedAreas": ["game-design"],
+        "summary": "4 Spells that summon and protect the kittens on the field.",
+        "tabs": [
+          {
+            "title": "Gatinhos-Travessos, Renascimento",
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Summons a \"Gatinhos-Travessos\" from the Graveyard and deals 500 damage."
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosRenascimento.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosRenascimentoVideo.mp4",
+                "border": false,
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos, Evolução",
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Summons a \"Gatinhos-Travessos\" monster from the Extra Deck using monsters you control as material."
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosEvolucao.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosEvolucaoVideo.mp4",
+                "border": false,
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos, Miau Miau",
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Choose a \"Gatinhos-Travessos\" you control and summon another one with a different name from the deck."
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosMiauMiau.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosMiauMiauVideo.mp4",
+                "border": false,
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos da Noite",
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "\"Gatinhos-Travessos\" monsters gain 250 ATK and can't be targeted for attacks. Once per turn, if this card would be destroyed, you can destroy a \"Gatinhos-Travessos\" instead."
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosDaNoite.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/spells/GatinhosTravessosDaNoiteVideo.mp4",
+                "border": false,
+                "autoplay": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Traps",
+        "primaryArea": "programming",
+        "relatedAreas": ["game-design"],
+        "summary": "4 Traps to destroy cards, negate effects, deal damage and protect the kittens.",
+        "tabs": [
+          {
+            "title": "Gatinhos-Travessos, Traquinagem",
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Once per turn, returns a \"Gatinhos-Travessos\" to the hand and destroys a card on the field."
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosTraquinagem.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosTraquinagemVideo.mp4",
+                "border": false,
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos, ao Ataque",
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "When the opponent activates an effect, if you control a \"Gatinhos-Travessos\", negates the effect and destroys the card."
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosAoAtaque.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosAoAtaqueVideo.mp4",
+                "border": false,
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos, Super Fofos",
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Deals 250 damage for each \"Gatinhos-Travessos\" card on your field."
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosSuperFofos.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosSuperFofosVideo.mp4",
+                "border": false,
+                "autoplay": true
+              }
+            ]
+          },
+          {
+            "title": "Gatinhos-Travessos, Poder Felino",
+            "skills": ["gameplay-programming", "gameplay-design"],
+            "content": [
+              "Once per turn, choose a \"Gatinhos-Travessos\" you control to be unaffected by the opponent's effects that turn."
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosPoderFelino.png",
+                "border": false
+              },
+              {
+                "type": "video",
+                "src": "assets/side-projects/gatinhos-travessos-mod-edopro/cards/traps/GatinhosTravessosPoderFelinoVideo.mp4",
+                "border": false,
+                "autoplay": true
               }
             ]
           }
@@ -375,7 +573,24 @@
       }
     ],
     "learnings": [
-      "Keeping a consistent style across many small assets."
+      {
+        "title": "Lua Programming",
+        "items": [
+          "It was the first time I programmed in Lua, using the language to create each card's effect."
+        ]
+      },
+      {
+        "title": "Modding",
+        "items": [
+          "I made my first mod, adding new content to an existing game while following the simulator's rules."
+        ]
+      },
+      {
+        "title": "Card Game Design",
+        "items": [
+          "It was the first time I designed for a card game, thinking about how cards from the same archetype work together."
+        ]
+      }
     ]
   },
   "gallery": [
@@ -386,28 +601,23 @@
     },
     {
       "type": "image",
-      "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot1.png",
-      "caption": "Screenshot 1"
+      "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot1.png"
     },
     {
       "type": "image",
-      "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot2.png",
-      "caption": "Screenshot 2"
+      "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot2.png"
     },
     {
       "type": "image",
-      "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot3.png",
-      "caption": "Screenshot 3"
+      "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot3.png"
     },
     {
       "type": "image",
-      "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot4.png",
-      "caption": "Screenshot 3"
+      "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot4.png"
     },
     {
       "type": "image",
-      "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot5.png",
-      "caption": "Screenshot 3"
+      "src": "assets/side-projects/gatinhos-travessos-mod-edopro/screenshots/Screenshot5.png"
     }
   ]
 }

@@ -56,7 +56,7 @@ function createLinkBlock(block) {
     anchor.href = href;
     anchor.textContent = block.label ?? getLinkLabel(href);
 
-    if (isExternalUrl(href)) {
+    if (isExternalUrl(href) || /\.pdf$/i.test(href)) {
         anchor.target = "_blank";
         anchor.rel = "noopener noreferrer";
     }
