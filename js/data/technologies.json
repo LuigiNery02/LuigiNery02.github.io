@@ -157,6 +157,20 @@
         }
     },
     {
+        "id": "dragonbones",
+        "name": "DragonBones",
+        "category": "software",
+        "area": "animation",
+        "icon": "assets/icons/dragon-bones.png",
+        "order": 5,
+        "xp": {
+            "enabled": true,
+            "initialProjects": 1,
+            "baseProjectsPerLevel": 2,
+            "increasePerLevel": 1
+        }
+    },
+    {
         "id": "cubase",
         "name": "Cubase",
         "category": "software",

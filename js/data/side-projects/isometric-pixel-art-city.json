@@ -1,0 +1,89 @@
+{
+  "id": "isometric-pixel-art-city",
+  "title": "Isometric Pixel Art City",
+  "cardTitle": "Isometric\nPixel Art City",
+  "cover": "assets/side-projects/isometric-pixel-art-city/cover.webp",
+  "classification": {
+    "type": "academic",
+    "subtype": ""
+  },
+  "organization": {
+    "name": ""
+  },
+  "general": {
+    "year": 2020,
+    "status": "completed",
+    "technologies": [
+      "photoshop"
+    ],
+    "platforms": [],
+    "teamSize": 1
+  },
+  "playLinks": [],
+  "order": 6,
+  "details": {
+    "about": [
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "A college assignment where I drew an **isometric pixel art city**.",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I did the work on my own, from the line art to the final coloring."
+    ],
+    "contributions": [
+      {
+        "title": "Isometric City",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "summary": "Line art and coloring of the pixel art city, in Photoshop.",
+        "tabs": [
+          {
+            "title": "Line Art",
+            "skills": [
+              "pixel-art"
+            ],
+            "content": [
+              "**Goal:** define the shapes of the city in isometric perspective before adding color."
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/isometric-pixel-art-city/PixelArtCityLineart.png",
+                "border": false
+              }
+            ]
+          },
+          {
+            "title": "Colors",
+            "skills": [
+              "pixel-art"
+            ],
+            "content": [
+              "The final result of the city."
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/isometric-pixel-art-city/PixelArtCityColor.png",
+                "border": false
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "learnings": [
+      {
+        "title": "Isometric Pixel Art",
+        "items": [
+          "I learned to draw in isometric perspective in pixel art."
+        ]
+      }
+    ]
+  },
+  "gallery": []
+}

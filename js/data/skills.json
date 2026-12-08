@@ -231,6 +231,34 @@
     }
   },
   {
+    "id": "concept-art",
+    "name": "Concept Art",
+    "area": "art",
+    "icon": "assets/icons/2d-art.svg",
+    "subarea": "2d-art",
+    "order": 2,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "pixel-art",
+    "name": "Pixel Art",
+    "area": "art",
+    "icon": "assets/icons/2d-art.svg",
+    "subarea": "2d-art",
+    "order": 2,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
     "id": "visual-effects",
     "name": "Visual Effects",
     "area": "art",
@@ -405,6 +433,19 @@
   {
     "id": "3d-animation",
     "name": "3D Animation",
+    "area": "animation",
+    "icon": "assets/icons/animation.svg",
+    "order": 3,
+    "xp": {
+      "enabled": true,
+      "initialProjects": 1,
+      "baseProjectsPerLevel": 2,
+      "increasePerLevel": 1
+    }
+  },
+  {
+    "id": "2d-animation",
+    "name": "2D Animation",
     "area": "animation",
     "icon": "assets/icons/animation.svg",
     "order": 3,

@@ -15,6 +15,7 @@
     "status": "completed",
     "technologies": [
       "unity",
+      "photoshop",
       "zbrush",
       "blender",
       "substance-painter",
@@ -56,8 +57,31 @@
         "title": "Main Character",
         "primaryArea": "art",
         "relatedAreas": [],
-        "summary": "Modeling and texturing of the dwarf.",
+        "summary": "Concept art, modeling and texturing of the dwarf.",
         "tabs": [
+          {
+            "title": "Concept Art",
+            "skills": [
+              "concept-art",
+              "digital-illustration"
+            ],
+            "content": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Turnaround:** before modeling, I drew the dwarf from the side, front and back, to use as a reference for the modeling."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/side-projects/67-bits-test/concept-art/CharacterTurnaround.png",
+                "border": false
+              }
+            ]
+          },
           {
             "title": "Modeling and Texturing",
             "skills": [
@@ -71,7 +95,7 @@
                 "type": "list",
                 "ordered": false,
                 "items": [
-                  "**Dwarf:** I modeled and textured a medieval-style dwarf, designed to be seen from above, like in mobile games."
+                  "**Dwarf:** I modeled the dwarf following the turnaround and then textured it."
                 ]
               }
             ],

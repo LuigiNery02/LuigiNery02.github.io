@@ -1,0 +1,100 @@
+{
+  "id": "naruto-2d-animation",
+  "title": "Naruto 2D Animation",
+  "cardTitle": "Naruto\n2D Animation",
+  "cover": "assets/side-projects/naruto-2d-animation/cover.webp",
+  "classification": {
+    "type": "personal",
+    "subtype": ""
+  },
+  "organization": {
+    "name": ""
+  },
+  "general": {
+    "year": 2021,
+    "status": "completed",
+    "technologies": [
+      "photoshop",
+      "dragonbones",
+      "premiere"
+    ],
+    "platforms": [],
+    "teamSize": 1
+  },
+  "playLinks": [],
+  "order": 5,
+  "details": {
+    "about": [
+      {
+        "type": "heading",
+        "text": "Overview"
+      },
+      "A **2D animation** study, where I made a Naruto fan art recreating a scene from the anime.",
+      {
+        "type": "heading",
+        "text": "My Role"
+      },
+      "I did the whole process on my own: I drew the character split into parts, built the rig and animated the walk, and then edited the video with the scenery."
+    ],
+    "contributions": [
+      {
+        "title": "Character and Scenery",
+        "primaryArea": "art",
+        "relatedAreas": [],
+        "skills": [
+          "digital-illustration"
+        ],
+        "summary": "Drawing of Naruto in Photoshop, split into parts so it could be animated, and painting of the scenery he walks through."
+      },
+      {
+        "title": "Rig and Animation",
+        "primaryArea": "animation",
+        "relatedAreas": [],
+        "summary": "Character rig and a looping walk animation.",
+        "tabs": [
+          {
+            "title": "Rig and Animation",
+            "skills": [
+              "rigging",
+              "2d-animation",
+              "character-animation"
+            ],
+            "content": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Rig:** I set up the character's bones in DragonBones, using the parts drawn in Photoshop.",
+                  "**Walk:** I animated a looping walk cycle."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "video",
+                "src": "assets/side-projects/naruto-2d-animation/NarutoWalkCycle.mp4",
+                "autoplay": true,
+                "border": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Video Editing",
+        "primaryArea": "video-editing",
+        "relatedAreas": [],
+        "summary": "Video put together in Premiere, with the scenery moving behind the character to make it look like he is walking."
+      }
+    ],
+    "learnings": [
+      {
+        "title": "Rigged 2D Animation",
+        "items": [
+          "I learned to prepare a drawing in separate parts and animate it with bones."
+        ]
+      }
+    ]
+  },
+  "gallery": []
+}
