@@ -48,7 +48,7 @@
       },
       {
         "name": "itch.io",
-        "url": "https://luiginery3d.itch.io",
+        "url": "https://luigi-nery-game-assets.itch.io",
         "icon": "fa-brands fa-itch-io"
       },
       {
@@ -118,6 +118,13 @@
     "name": "Web Development",
     "color": "#3FBFB4",
     "group": "additional-skills",
-    "order": 9
+    "order": 9,
+    "links": [
+      {
+        "name": "Frontend Portfolio",
+        "url": "https://luigineryportfolio.netlify.app",
+        "icon": "fa-solid fa-globe"
+      }
+    ]
   }
 ]
