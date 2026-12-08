@@ -2,7 +2,7 @@
   "id": "legion-setup-auto-battle",
   "title": "Legion Setup: Auto Battle",
   "cardTitle": "Legion Setup:\nAuto Battle",
-  "cover": "assets/projects/legion-setup-auto-battle/cover.jpg",
+  "cover": "assets/projects/legion-setup-auto-battle/cover.webp",
   "classification": {
     "type": "professional",
     "subtype": "freelance"
@@ -701,7 +701,6 @@
               {
                 "type": "image",
                 "src": "assets/projects/legion-setup-auto-battle/round-system/RoundSystem.png",
-                "autoplay": true,
                 "border": false
               }
             ]

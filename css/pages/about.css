@@ -104,6 +104,11 @@
     opacity: 0.9;
 }
 
+.about-slide-content .rich-link-block {
+    display: inline-block;
+    margin: 0 10px 10px 0;
+}
+
 .about-resume-slot:empty {
     display: none;
 }
@@ -256,8 +261,6 @@
 
     .about-slide-text {
         max-width: 760px;
-        max-height: clamp(260px, calc(100svh - 665px), 640px);
-        overflow-y: auto;
         padding-top: 8px;
     }
 

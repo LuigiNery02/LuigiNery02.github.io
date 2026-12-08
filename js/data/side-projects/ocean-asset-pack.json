@@ -1,7 +1,7 @@
 {
     "id": "ocean-asset-pack",
     "title": "Ocean Asset Pack",
-    "cover": "assets/side-projects/ocean-pack-3d-asset/cover.jpg",
+    "cover": "assets/side-projects/ocean-pack-3d-asset/cover.webp",
     "classification": {
         "type": "personal",
         "subtype": ""
@@ -74,7 +74,7 @@
                         "media": [
                             {
                                 "type": "image",
-                                "src": "assets/side-projects/ocean-pack-3d-asset/cover.jpg",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/cover.webp",
                                 "border": false
                             },
                             {
@@ -186,7 +186,7 @@
                         "media": [
                             {
                                 "type": "image",
-                                "src": "assets/side-projects/ocean-pack-3d-asset/sea-creatures/cover.jpg",
+                                "src": "assets/side-projects/ocean-pack-3d-asset/sea-creatures/cover.webp",
                                 "border": false
                             },
                             {

@@ -531,8 +531,8 @@ function checkSiteContent(siteContent, projectsIndex, sideProjectsIndex, data) {
 
     checkReferences(file, siteContent.sideProjects ?? [], sideProjectsIndex, "sideProjects");
 
-    if ((siteContent.sideProjects ?? []).length !== 2) {
-        warning(file, `The Home layout is designed for 2 "sideProjects" (currently ${(siteContent.sideProjects ?? []).length}).`);
+    if ((siteContent.sideProjects ?? []).length !== 4) {
+        warning(file, `The Home layout is designed for 4 "sideProjects" (currently ${(siteContent.sideProjects ?? []).length}).`);
     }
 
     Object.entries(siteContent.skills ?? {}).forEach(([areaId, ids]) => {

@@ -2,51 +2,43 @@
   "slides": [
     {
       "photo": "assets/website/LuigiGamesLogo.png",
-      "title": "[Placeholder] Who I Am",
+      "title": "Who I Am",
       "content": [
-        "[Placeholder] Write a short introduction about yourself: who you are, what you do and what drives you.",
-        "[Placeholder] You can use **bold**, *italic* and lists in any slide."
+        "Hi, I'm Luigi! I'm a game developer from the state of São Paulo, Brazil.",
+        "I work across many areas of game development, and my main tools are **Unity** and **C#**.",
+        "Here you'll find the games I've worked on and what my role was in each one."
       ]
     },
     {
-      "photo": "assets/projects/nova-heights/cover.png",
-      "title": "[Placeholder] My Journey",
+      "photo": "assets/projects/nova-heights/cover.webp",
+      "title": "My Journey",
       "content": [
-        "[Placeholder] Talk about how you started making games and your background."
-      ]
-    },
-    {
-      "photo": "assets/website/LuigiGamesLogo.png",
-      "title": "[Placeholder] Outside of Work",
-      "content": [
-        "[Placeholder] Hobbies, interests and what inspires you.",
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "[Placeholder] Interest one",
-            "[Placeholder] Interest two"
-          ]
-        }
+        "It all started in 2020, when I began the Game Design course at Universidade Anhembi Morumbi.",
+        "In college I worked on several team projects, and the last one was **Nova Heights**, my final course project.",
+        "That was also when I started developing my own games by myself, putting into practice what I was learning in class."
       ]
     },
     {
       "photo": "assets/website/LuigiGamesLogo.png",
-      "title": "[Placeholder] Support My Work",
+      "title": "Music",
       "content": [
-        "[Placeholder] If you enjoy my games and want to help me keep creating, you can support me on one of the platforms below.",
-        "[Placeholder] Supporters get **early access** to builds, *behind-the-scenes* devlogs and a say in what comes next.",
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            "[Placeholder] **Patreon** — monthly support with exclusive rewards",
-            "[Placeholder] **Ko-fi** — a one-time tip, like buying me a coffee",
-            "[Placeholder] **itch.io** — pay what you want for my games"
-          ]
-        },
-        { "type": "link", "label": "[Placeholder] Patreon", "href": "https://www.patreon.com/" },
-        { "type": "link", "label": "[Placeholder] Ko-fi", "href": "https://ko-fi.com/" }
+        "Music has been part of my life since I was 8, when I learned to play the violin and read sheet music.",
+        "That start is what, years later, led me to compose the music for my own games.",
+        "If you're curious to see more of my musical side, take a look at my Instagram.",
+        { "type": "link", "label": "Instagram", "href": "https://www.instagram.com/" }
+      ]
+    },
+    {
+      "photo": "assets/website/LuigiGamesLogo.png",
+      "title": "Support My Work",
+      "content": [
+        "If you enjoy my games and want to help me keep creating, you can support me on one of the platforms below. You can also leave a contribution when downloading my games on itch.io, or buy one of my asset packs on itch.io or CGTrader.",
+        { "type": "link", "label": "Patreon", "href": "https://www.patreon.com/" },
+        { "type": "link", "label": "Ko-fi", "href": "https://ko-fi.com/" },
+        { "type": "link", "label": "Apoia.se", "href": "https://apoia.se/" },
+        { "type": "link", "label": "My games on itch.io", "href": "https://luiginery.itch.io" },
+        { "type": "link", "label": "My assets on itch.io", "href": "https://luigi-nery-game-assets.itch.io" },
+        { "type": "link", "label": "My assets on CGTrader", "href": "https://www.cgtrader.com/designers/luiginery3d" }
       ]
     }
   ],

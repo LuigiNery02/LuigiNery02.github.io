@@ -11,7 +11,7 @@
     "start": "2025-12",
     "end": "2026-08",
     "area": "programming",
-    "image": "assets/projects/legion-setup-auto-battle/cover.jpg",
+    "image": "assets/projects/legion-setup-auto-battle/cover.webp",
     "projectId": "legion-setup-auto-battle"
   },
   {
@@ -26,7 +26,7 @@
     "start": "2025-04",
     "end": "2025-08",
     "area": "programming",
-    "image": "assets/projects/afk-game-vertical-slice/cover.png",
+    "image": "assets/projects/afk-game-vertical-slice/cover.webp",
     "projectId": "afk-game-vertical-slice"
   }
 ]

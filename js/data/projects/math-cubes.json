@@ -1,7 +1,7 @@
 {
   "id": "math-cubes",
   "title": "Math Cubes",
-  "cover": "assets/projects/math-cubes/cover.png",
+  "cover": "assets/projects/math-cubes/cover.webp",
   "classification": {
     "type": "personal",
     "subtype": ""
@@ -304,10 +304,39 @@
         "title": "Push Notifications",
         "primaryArea": "programming",
         "relatedAreas": [],
-        "skills": [
-          "systems-programming"
-        ],
-        "summary": "Local notifications on Android that reach the player even with the game closed, reminding them to come back and play and letting them know when the daily reward is available, in Portuguese or English."
+        "summary": "Local notifications on Android that reach the player even with the game closed, reminding them to come back and play and letting them know when the daily reward is available, in Portuguese or English.",
+        "tabs": [
+          {
+            "title": "Push Notifications",
+            "skills": [
+              "systems-programming"
+            ],
+            "content": [
+              "**Goal:** bring the player back to the game even after closing it.",
+              {
+                "type": "heading",
+                "text": "Implementation"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Local notifications:** I used Unity's Mobile Notifications package.",
+                  "**Play reminder:** when the player closes the game, a notification is scheduled for 3 hours later, calling them back.",
+                  "**Daily reward:** when the reward is claimed, a notification is scheduled for 24 hours later, letting the player know the next one is available.",
+                  "**Language:** the title and message follow the language chosen in the game, Portuguese or English."
+                ]
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/math-cubes/push-notifications/PushNotifications.jpg",
+                "border": false
+              }
+            ]
+          }
+        ]
       },
       {
         "title": "Shop",

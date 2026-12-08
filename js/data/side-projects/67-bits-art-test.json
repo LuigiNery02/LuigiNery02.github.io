@@ -1,7 +1,7 @@
 {
   "id": "67-bits-art-test",
   "title": "67 Bits Art Test",
-  "cover": "assets/side-projects/67-bits-test/cover.jpg",
+  "cover": "assets/side-projects/67-bits-test/cover.webp",
   "classification": {
     "type": "test",
     "subtype": ""
@@ -188,7 +188,7 @@
             "media": [
               {
                 "type": "image",
-                "src": "assets/side-projects/67-bits-test/cover.jpg",
+                "src": "assets/side-projects/67-bits-test/cover.webp",
                 "border": false
               },
               {

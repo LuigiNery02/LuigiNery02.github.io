@@ -1,7 +1,7 @@
 {
   "id": "who-am-i",
   "title": "Who Am I?",
-  "cover": "assets/projects/who-am-i/cover.png",
+  "cover": "assets/projects/who-am-i/cover.webp",
   "classification": {
     "type": "personal",
     "subtype": ""
