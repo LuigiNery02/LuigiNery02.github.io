@@ -2,7 +2,7 @@
 
 My game development portfolio, with my projects, side projects, skills and experience. Each project page shows what I did in it, split by area (programming, game design, art, animation, audio and more), with videos, images and playable builds.
 
-**[See Page](https://luiginery02.github.io)**
+**[See Page](https://luiginery.com)**
 
 ## Built With
 
