@@ -1,7 +1,7 @@
 {
   "slides": [
     {
-      "photo": "assets/website/LuigiGamesLogo.png",
+      "photo": "assets/website/profile-photo.webp",
       "title": "Who I Am",
       "content": [
         "Hi, I'm Luigi! I'm a game developer from the state of São Paulo, Brazil.",
@@ -10,7 +10,7 @@
       ]
     },
     {
-      "photo": "assets/projects/nova-heights/cover.webp",
+      "photo": "assets/website/about-journey.webp",
       "title": "My Journey",
       "content": [
         "It all started in 2020, when I began the Game Design course at Universidade Anhembi Morumbi.",
@@ -19,7 +19,7 @@
       ]
     },
     {
-      "photo": "assets/website/LuigiGamesLogo.png",
+      "photo": "assets/website/about-music.webp",
       "title": "Music",
       "content": [
         "Music has been part of my life since I was 8, when I learned to play the violin and read sheet music.",
@@ -29,7 +29,7 @@
       ]
     },
     {
-      "photo": "assets/website/LuigiGamesLogo.png",
+      "photo": "assets/website/about-support.webp",
       "title": "Support My Work",
       "content": [
         "If you enjoy my games and want to help me keep creating, you can support me on one of the platforms below. You can also leave a contribution when downloading my games on itch.io, or buy one of my asset packs on itch.io or CGTrader.",
