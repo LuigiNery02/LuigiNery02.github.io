@@ -24,8 +24,11 @@
       "content": [
         "Music has been part of my life since I was 8, when I learned to play the violin and read sheet music.",
         "That start is what, years later, led me to compose the music for my own games.",
-        "If you're curious to see more of my musical side, take a look at my Instagram.",
-        { "type": "link", "label": "Instagram", "href": "https://www.instagram.com/" }
+        "If you're curious to see more of my musical side, take a look at the links below.",
+        { "type": "link", "label": "Instagram", "href": "https://www.instagram.com/luiginery.mp3" },
+        { "type": "link", "label": "TikTok", "href": "https://www.tiktok.com/@luiginery.mp3" },
+        { "type": "link", "label": "SoundCloud", "href": "https://soundcloud.com/luiginery" },
+        { "type": "link", "label": "YouTube", "href": "https://www.youtube.com/@luiginery" }
       ]
     },
     {
@@ -33,9 +36,9 @@
       "title": "Support My Work",
       "content": [
         "If you enjoy my games and want to help me keep creating, you can support me on one of the platforms below. You can also leave a contribution when downloading my games on itch.io, or buy one of my asset packs on itch.io or CGTrader.",
-        { "type": "link", "label": "Patreon", "href": "https://www.patreon.com/" },
-        { "type": "link", "label": "Ko-fi", "href": "https://ko-fi.com/" },
-        { "type": "link", "label": "Apoia.se", "href": "https://apoia.se/" },
+        { "type": "link", "label": "Patreon", "href": "https://patreon.com/LuigiNery" },
+        { "type": "link", "label": "Ko-fi", "href": "https://ko-fi.com/luiginery" },
+        { "type": "link", "label": "Apoia.se", "href": "https://apoia.se/luiginery" },
         { "type": "link", "label": "My games on itch.io", "href": "https://luiginery.itch.io" },
         { "type": "link", "label": "My assets on itch.io", "href": "https://luigi-nery-game-assets.itch.io" },
         { "type": "link", "label": "My assets on CGTrader", "href": "https://www.cgtrader.com/designers/luiginery3d" }
