@@ -109,6 +109,11 @@
     margin: 0 10px 10px 0;
 }
 
+.about-slide-content .rich-link-button {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
 .about-resume-slot:empty {
     display: none;
 }

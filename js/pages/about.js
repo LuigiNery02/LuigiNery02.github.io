@@ -30,7 +30,12 @@ function createContact(contact) {
 
     const value = document.createElement("span");
     value.classList.add("about-contact-value", "secondary-texts");
-    value.textContent = contact.value;
+    contact.value.split("@").forEach((part, index) => {
+        if (index > 0) {
+            value.append(document.createElement("wbr"), "@");
+        }
+        value.append(part);
+    });
 
     text.append(label, value);
     link.append(icon, text);
