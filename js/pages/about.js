@@ -70,12 +70,12 @@ function createResume(resume) {
     card.classList.add("about-resume", "secondary-texts");
 
     const icon = document.createElement("i");
-    icon.className = "fa-solid fa-file-arrow-down";
+    icon.className = "fa-solid fa-file-lines";
     icon.setAttribute("aria-hidden", "true");
 
     const label = document.createElement("span");
     label.classList.add("about-resume-label");
-    label.textContent = resume.label ?? "Download CV";
+    label.textContent = resume.label ?? "Resume";
 
     const options = document.createElement("div");
     options.classList.add("about-resume-options");
@@ -84,8 +84,9 @@ function createResume(resume) {
         const link = document.createElement("a");
         link.classList.add("about-resume-option");
         link.href = file.href;
-        link.setAttribute("download", "");
-        link.setAttribute("aria-label", `${label.textContent} (${file.label})`);
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.setAttribute("aria-label", `${label.textContent} (${file.label}, PDF)`);
         link.textContent = file.label;
 
         if (file.language) {

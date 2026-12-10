@@ -76,7 +76,7 @@
     }
   ],
   "resume": {
-    "label": "Download CV",
+    "label": "Resume",
     "files": [
       { "label": "EN", "href": "assets/website/cv-en.pdf", "language": "en" },
       { "label": "PT-BR", "href": "assets/website/cv-pt-br.pdf", "language": "pt-BR" }
