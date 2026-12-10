@@ -1,6 +1,6 @@
 {
   "id": "lost-planet-project",
-  "title": "Lost Planet (Temp Name)",
+  "title": "Lost Planet (Working Title)",
   "cover": "assets/projects/lost-planet-project/cover.webp",
   "classification": {
     "type": "personal",
@@ -40,7 +40,43 @@
       },
       "Lost Planet is a project that began in February 2024 with a team of four developers. The game is planned to be released on Steam and aims for high quality."
     ],
-    "contributions": [],
+    "contributions": [
+      {
+        "title": "Data-Driven Enemies",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Enemy system where enemies are built from a configuration file (ScriptableObject) and controlled by behaviour trees, with no need to write new code.",
+        "skills": ["ai-programming", "systems-programming", "gameplay-programming"]
+      },
+      {
+        "title": "Health and Damage System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "A single health system used by the player, enemies and ships, with several properties.",
+        "skills": ["gameplay-programming", "systems-programming"]
+      },
+      {
+        "title": "Save and Checkpoints",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "JSON save system where each system saves its own data.",
+        "skills": ["systems-programming", "gameplay-programming"]
+      },
+      {
+        "title": "Aim Assist",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Aim assist that picks the enemy most likely to be the target and gradually pulls the aim toward it.",
+        "skills": ["gameplay-programming", "input-programming"]
+      },
+      {
+        "title": "Trinket System",
+        "primaryArea": "programming",
+        "relatedAreas": [],
+        "summary": "Equippable abilities with a point cost that change the way the player plays.",
+        "skills": ["gameplay-programming", "systems-programming"]
+      }
+    ],
     "learnings": []
   },
   "gallery": []
