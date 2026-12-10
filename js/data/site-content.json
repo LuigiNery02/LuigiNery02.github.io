@@ -31,6 +31,7 @@
         ]
     },
     "game": {
+        "enabled": false,
         "title": "Get to Know Me Through a Game",
         "src": "games/sliding-puzzle/index.html",
         "aspectRatio": "16 / 10"

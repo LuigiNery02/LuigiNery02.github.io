@@ -104,7 +104,7 @@ async function initializeHome() {
 }
 
 function renderGame(game) {
-    if (!game?.src) {
+    if (!game?.src || game.enabled === false) {
         return;
     }
 

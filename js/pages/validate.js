@@ -561,7 +561,11 @@ function checkSiteContent(siteContent, projectsIndex, sideProjectsIndex, data) {
             checkFile(file, game.cover, "game.cover");
         }
 
-        if (game.aspectRatio !== undefined && !/^\d+(\.\d+)?\s*\/\s*\d+(\.\d+)?$/.test(game.aspectRatio)) {
+        if (game.enabled !== undefined && typeof game.enabled !== "boolean") {
+            error(file, `game: "enabled" must be true or false.`);
+        }
+
+        if (game.aspectRatio !== undefined &&!/^\d+(\.\d+)?\s*\/\s*\d+(\.\d+)?$/.test(game.aspectRatio)) {
             error(file, `game: "aspectRatio" must look like "16 / 10".`);
         }
     }
