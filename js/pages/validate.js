@@ -555,7 +555,9 @@ function checkSiteContent(siteContent, projectsIndex, sideProjectsIndex, data) {
             error(file, `game: "title" is missing.`);
         }
 
-        checkFile(file, game.src, "game.src");
+        if (game.enabled !== false) {
+            checkFile(file, game.src, "game.src");
+        }
 
         if (game.cover !== undefined) {
             checkFile(file, game.cover, "game.cover");
