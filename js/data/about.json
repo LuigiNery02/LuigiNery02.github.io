@@ -73,6 +73,14 @@
       "value": "luiginery.itch.io",
       "href": "https://luiginery.itch.io",
       "icon": "fa-brands fa-itch-io"
+    },
+    {
+      "group": "profiles",
+      "order": 2,
+      "label": "Google Play",
+      "value": "LuigiGames",
+      "href": "https://play.google.com/store/apps/developer?id=LuigiGames",
+      "icon": "fa-brands fa-google-play"
     }
   ],
   "resume": {
