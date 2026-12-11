@@ -591,7 +591,48 @@
         "skills": [
           "publishing"
         ],
-        "summary": "I handled all the documentation needed to publish the game on the Play Store, ran quality and security tests, and recruited 20 testers, adjusting the game based on their feedback."
+        "summary": "I handled all the documentation needed to publish the game on the Play Store, ran quality and security tests, and recruited 20 testers, adjusting the game based on their feedback.",
+        "tabs": [
+          {
+            "title": "Play Store Publishing",
+            "skills": [
+              "publishing"
+            ],
+            "content": [
+              {
+                "type": "heading",
+                "text": "Process"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Documentation:** I filled in everything the Play Store requires for publishing: the store listing, content rating, data safety and ads declaration.",
+                  "**Store listing:** I prepared the icon, banner, screenshots and trailer for the game's page.",
+                  "**Testing:** I ran quality and security tests and recruited 20 testers, adjusting the game based on their feedback.",
+                  "**Maintenance:** I updated the game to meet the Play Store's current requirements, such as the API level required by Google."
+                ]
+              },
+              {
+                "type": "link",
+                "label": "View on Google Play",
+                "href": "https://play.google.com/store/apps/details?id=com.luigigames.mathcubes"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/math-cubes/play-store-publishing/PlayStorePage.png"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "View on Google Play",
+            "href": "https://play.google.com/store/apps/details?id=com.luigigames.mathcubes"
+          }
+        ]
       },
       {
         "title": "Landing Page",
@@ -601,6 +642,39 @@
           "frontend-development"
         ],
         "summary": "I created a landing page for the game.",
+        "tabs": [
+          {
+            "title": "Landing Page",
+            "skills": [
+              "frontend-development"
+            ],
+            "content": [
+              {
+                "type": "heading",
+                "text": "Process"
+              },
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Landing page:** I created a responsive page to promote the game, with links to the Play Store and itch.io. I used HTML and CSS."
+                ]
+              },
+              {
+                "type": "link",
+                "label": "Landing Page",
+                "href": "https://mathcubeslandingpage.netlify.app"
+              }
+            ],
+            "media": [
+              {
+                "type": "image",
+                "src": "assets/projects/math-cubes/landing-page/LandingPage.webp",
+                "border": false
+              }
+            ]
+          }
+        ],
         "links": [
           {
             "label": "Landing Page",
