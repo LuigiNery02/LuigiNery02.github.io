@@ -34,6 +34,18 @@
         "enabled": false,
         "title": "Get to Know Me Through a Game",
         "src": "games/portfolio-journey/index.html",
-        "aspectRatio": "16 / 10"
+        "aspectRatio": "16 / 10",
+        "shelves": {
+            "projects": [
+                "professional",
+                "personal",
+                "academic"
+            ],
+            "side-projects": [
+                "personal",
+                "academic",
+                "test"
+            ]
+        }
     }
 }

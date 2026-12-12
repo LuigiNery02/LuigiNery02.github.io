@@ -72,6 +72,25 @@ function checkFile(file, path, description) {
     );
 }
 
+function checkGameCover(file, coverPath) {
+    if (!isText(coverPath) || /\.png$/i.test(coverPath)) {
+        return;
+    }
+
+    const pngPath = coverPath.replace(/\.[^./]+$/, ".png");
+
+    fileChecks.push(
+        fetch(pngPath, { method: "HEAD" })
+            .then(response => response.ok)
+            .catch(() => false)
+            .then(exists => {
+                if (!exists) {
+                    warning(file, `Game cover: "${pngPath}" not found. The game can't read "${coverPath}", so create a PNG copy with convert-covers.ps1.`);
+                }
+            })
+    );
+}
+
 function checkReferences(file, ids, list, description) {
     if (!Array.isArray(ids)) {
         error(file, `${description} must be a list.`);
@@ -232,6 +251,7 @@ function checkProject(file, project, indexEntry, collection, data) {
     }
 
     checkFile(file, project.cover, "Cover");
+    checkGameCover(file, project.cover);
 
     if (!isText(project.classification?.type)) {
         error(file, `"classification.type" is required.`);
