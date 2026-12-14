@@ -91,6 +91,25 @@ function checkGameCover(file, coverPath) {
     );
 }
 
+function checkGameIcon(file, iconPath, label) {
+    if (!isText(iconPath) || !/\.svg$/i.test(iconPath)) {
+        return;
+    }
+
+    const pngPath = iconPath.replace(/\.svg$/i, ".png");
+
+    fileChecks.push(
+        fetch(pngPath, { method: "HEAD" })
+            .then(response => response.ok)
+            .catch(() => false)
+            .then(exists => {
+                if (!exists) {
+                    warning(file, `${label}: game icon "${pngPath}" not found. The game can't read SVG, so create a PNG copy with convert-icons.ps1.`);
+                }
+            })
+    );
+}
+
 function checkReferences(file, ids, list, description) {
     if (!Array.isArray(ids)) {
         error(file, `${description} must be a list.`);
@@ -437,6 +456,7 @@ function checkTechnologies(technologies, areas) {
 
         if (technology.icon) {
             checkFile(file, technology.icon, `${label} icon`);
+            checkGameIcon(file, technology.icon, label);
         }
 
         checkXp(file, label, technology.xp);
@@ -488,6 +508,7 @@ function checkSkillDefinitions(skillDefinitions, areas, technologies) {
             error(file, `${label}: icon must be text (an image path or a Font Awesome class).`);
         } else if (skill.icon?.includes("/")) {
             checkFile(file, skill.icon, `${label} icon`);
+            checkGameIcon(file, skill.icon, label);
         }
 
         checkXp(file, label, skill.xp);
