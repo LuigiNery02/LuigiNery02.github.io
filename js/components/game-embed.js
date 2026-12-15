@@ -44,18 +44,11 @@ export function createGameEmbed(game) {
     const bar = createElement("div", "game-embed-bar");
     const hint = createElement("span", "game-embed-hint secondary-texts", "Runs best on desktop");
 
-    const fullscreen = createElement("button", "game-embed-button secondary-texts");
-    fullscreen.type = "button";
-    fullscreen.disabled = true;
-    fullscreen.append(createIcon("fa-solid fa-expand"), document.createTextNode("Fullscreen"));
-
-    bar.append(hint, fullscreen);
+    bar.appendChild(hint);
     embed.append(stage, bar);
 
-    let frame;
-
     cover.addEventListener("click", () => {
-        frame = createElement("iframe", "game-embed-frame");
+        const frame = createElement("iframe", "game-embed-frame");
         frame.src = game.src;
         frame.title = game.title;
         frame.allow = "fullscreen; autoplay; gamepad";
@@ -64,14 +57,6 @@ export function createGameEmbed(game) {
 
         stage.appendChild(frame);
         cover.remove();
-        fullscreen.disabled = false;
-    });
-
-    fullscreen.addEventListener("click", () => {
-        if (frame?.requestFullscreen) {
-            frame.requestFullscreen();
-            frame.focus();
-        }
     });
 
     return embed;
