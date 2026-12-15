@@ -2074,14 +2074,20 @@ a.experience-preview-image[href]:focus-visible img {
 }
 
 .skill-modal-header {
-    display: flex;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas:
+        "icon heading close"
+        "icon level close";
     align-items: center;
-    gap: 16px;
-    padding: 20px 24px;
+    column-gap: 14px;
+    row-gap: 4px;
+    padding: 16px;
     border-bottom: 1px solid var(--secondary-color);
 }
 
 .skill-modal-icon {
+    grid-area: icon;
     width: 56px;
     height: 56px;
     font-size: 28px;
@@ -2097,6 +2103,7 @@ a.experience-preview-image[href]:focus-visible img {
 }
 
 .skill-modal-heading {
+    grid-area: heading;
     display: flex;
     flex-direction: column;
     flex: 1;
@@ -2105,7 +2112,8 @@ a.experience-preview-image[href]:focus-visible img {
 
 .skill-modal-title {
     margin: 0;
-    font-size: 26px;
+    font-size: 22px;
+    overflow-wrap: anywhere;
 }
 
 .skill-modal-subtitle {
@@ -2114,11 +2122,16 @@ a.experience-preview-image[href]:focus-visible img {
 }
 
 .skill-modal-level {
-    font-size: 24px;
+    grid-area: level;
+    justify-self: start;
+    flex-shrink: 0;
+    font-size: 18px;
     color: var(--area-color, var(--primary-color));
 }
 
 .skill-modal-close {
+    grid-area: close;
+    align-self: start;
     flex-shrink: 0;
     width: 40px;
     height: 40px;
@@ -2132,6 +2145,26 @@ a.experience-preview-image[href]:focus-visible img {
 
 .skill-modal-close:hover {
     background-color: rgba(255, 255, 255, 0.08);
+}
+
+@media (min-width: 805px) {
+    .skill-modal-header {
+        display: flex;
+        gap: 16px;
+        padding: 20px 24px;
+    }
+
+    .skill-modal-title {
+        font-size: 26px;
+    }
+
+    .skill-modal-level {
+        font-size: 24px;
+    }
+
+    .skill-modal-close {
+        align-self: center;
+    }
 }
 
 .skill-modal-body {

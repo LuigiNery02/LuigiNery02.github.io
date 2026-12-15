@@ -42,9 +42,9 @@
                 "academic"
             ],
             "side-projects": [
+                "test",
                 "personal",
-                "academic",
-                "test"
+                "academic"
             ]
         }
     }

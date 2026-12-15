@@ -10,6 +10,7 @@
 .skills-overview {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+    grid-auto-rows: 1fr;
     align-content: start;
     gap: 20px;
     padding-inline: 20px;
