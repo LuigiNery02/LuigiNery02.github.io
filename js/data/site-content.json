@@ -31,7 +31,7 @@
         ]
     },
     "game": {
-        "enabled": false,
+        "enabled": true,
         "title": "Get to Know Me Through a Game",
         "src": "games/portfolio-journey/index.html",
         "aspectRatio": "16 / 10",
